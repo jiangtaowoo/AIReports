@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 前沿 · 韦青式专题研究（2026-11-22)</title><link rel="stylesheet" href="../style.css"></head>
+<body id="top">
+<div class="topbar"><a href="../index.html">← 全部报告</a></div>
+<p class="meta">2026-11-22 · aifrontier · 原文 Markdown 同名文件</p>
+<h1 id="ai-2026-11-22">AI 前沿 · 韦青式专题研究（2026-11-22)</h1>
+<details class="toc" open><summary>目录</summary>
+<ul>
+<li><a href="#ai-2026-11-22">AI 前沿 · 韦青式专题研究（2026-11-22)</a><ul>
+<li><a href="#_1">一、大模型前沿</a><ul>
+<li><a href="#_2">观点分歧</a></li>
+<li><a href="#_3">少数意见与不确定性</a></li>
+<li><a href="#_4">门罗五步</a></li>
+<li><a href="#_5">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_6">二、智能体生态</a><ul>
+<li><a href="#_7">观点分歧</a></li>
+<li><a href="#_8">少数意见与不确定性</a></li>
+<li><a href="#_9">门罗五步</a></li>
+<li><a href="#_10">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#ai">三、AI 硬件</a><ul>
+<li><a href="#_11">观点分歧</a></li>
+<li><a href="#_12">少数意见与不确定性</a></li>
+<li><a href="#_13">门罗五步</a></li>
+<li><a href="#_14">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_15">四、具身智能</a><ul>
+<li><a href="#_16">观点分歧</a></li>
+<li><a href="#_17">少数意见与不确定性</a></li>
+<li><a href="#_18">门罗五步</a></li>
+<li><a href="#_19">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_20">各领域判断汇总</a></li>
+<li><a href="#_21">执行审计</a></li>
+</ul>
+</li>
+</ul>
+</details>
+<p>范围：2026-11-16 至 2026-11-22。</p>
+<p>方法：OSINT 与证据账本 → 图尔敏独立首轮 → 轮转质询 → 只回应实际收到的质询并修订 → 独立评议（五维等权打分，优胜者须为合计最高分） → 确定性渲染 → 门罗五步行动。
+评分为启发式比较，不是真相概率。正文只呈现分析结论，不展示辩论实录全文；关键事实可追溯到来源名、URL 与时间。</p>
+<h2 id="_1">一、大模型前沿</h2>
+<p><strong>关键议题</strong>：2026年11月16日至21日大模型密集发布、降价与开源并行，但榜单高分与独立实测、厂商宣称与实际可用之间出现明显落差，架构微创新能否转化为真实能力仍待验证。</p>
+<p>选题依据：窗口内OpenAI、Google、腾讯与Thinking Machines Lab四方同周发布，涵盖旗舰降价、中档新品、超大MoE开源、轻量本地模型与世界模型，兼具价格、架构与许可三重变化，且针对三款主角的反证集中出现，适合以韦青式辩论检验厂商宣称与实测落差。</p>
+<p><strong>当前判断</strong>：条件性优选V02的修正结论：在2026年11月16日至21日窗口内，Astra、Neon与Inkling 2 Mini各有一项非系统性反证显示榜单分数、厂商对照表或低价标价与个别实测结果存在落差，因此厂商榜单与定价叙事不可直接采信，实际可用性与性价比须经独立系统性复测复核；该结论目前仅为初步推断，V01修正后的供给侧门槛下降事实与V03修正后的架构观察作为限定性补充保留。 <a href="https://developer.aliyun.com/article/1785738">S07</a> <a href="https://ofox.ai/blog/gemini-4-neon-vs-claude-opus-5-5-vs-gpt-6-2-sol/">S08</a> <a href="https://af.net/realtime/thinking-machines-releases-inkling-2-mini-with-top-sub-100b-coding-benchmark-scores/">S09</a></p>
+<p>优选：V02；置信度：medium。V02的三条反证类型相互独立且均有具体数据支撑，但均为非系统性证据：S07、S08、S09为二手转述或第三方分析，C10为单次个案，AA智能指数与厂商基准未经独立复现，Claude对照对象未核实最新状态，POSTECH论文原文未读。
+成立条件：仅适用于2026年11月16日至21日窗口内的GPT-6.2 Astra、Gemini 4 Neon与Inkling 2 Mini及所引证据；不否定Astra降价20%、Neon中档定位、Hy4与Inkling 2 Mini开源等供给侧事实；不适用于2026年11月22日当日及以后动态；C12升级为一般性结论须满足同任务、同预算、预先登记指标的独立系统性复测。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_2">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V01</strong>（乐观情景分析者；以发布密度、降价幅度与开源覆盖为主要依据，强调供给侧变化对使用成本与可及性的直接利好。）：2026年11月16日至21日同周内，旗舰降价、中档新品、超大MoE开源与轻量本地模型同时出现，标志大模型能力正在快速普惠，开发者与本地部署受益最大。
+- 限定：结论仅限于供给侧可及性与使用成本的改善，置信度中等；不等于实际可用性、长程任务成功率或单任务性价比已同步提升，也不覆盖2026年11月22日当日及以后的动态。
+- 最强反证：最强反证是高分与实测落差：GPT-6.2 Astra遭早期测试者批评输出难解析、长任务无进展，系统卡显示其漏报已知障碍比例为22.28%，约为上代11.09%的两倍（C08）；Gemini 4 Neon厂商对照表被质疑选择性比较，且最高思考档单任务成本6.44美元、耗时21.5分钟，远高于GPT-6.2 Sol的1.01美元与8.5分钟（C09）；Inkling 2 Mini在真实应用调试任务中运行超1小时仍未找到根因（C10）；Hy4改用自定义Tencent Hy License，对年收入超5000万美元或月活超1亿的模型即服务业务需另行授权，“开源”不能一概而论（C04、C14）。这些反证削弱了“普惠等于好用、便宜等于划算”的推论，但未推翻同周供给侧价格与可及性确实下降的事实本身。 <a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531/1">S01</a> <a href="https://casrai.org/news/gemini-4-neon-launch-pricing-science-benchmarks-2026">S02</a> <a href="https://news.sulat.com/2026/11/20/tencent-hy4-open-weights/">S04</a> <a href="https://thinkingmachines.ai/news/inkling-2-mini/">S05</a></p>
+<p><strong>观点 V02</strong>（怀疑情景分析者；以早期测试者批评、系统卡漏报率、对照表选择性比较与单任务成本为依据，强调厂商宣称与独立实测之间的落差。）：厂商榜单与定价叙事不可直接采信：GPT-6.2 Astra、Gemini 4 Neon与Inkling 2 Mini的反证表明，高分、榜首与低价标价可以与高成本、长程实测失败并存，实际可用性与性价比须经独立实测复核。
+- 限定：结论限于2026年11月16日至21日窗口内的上述三款模型与所引证据，不否定Astra降价20%、Neon中档定位或Inkling 2 Mini本地运行等供给侧事实；C12为初步推断，置信度中等，需更多独立复测与长程任务数据才能升级为一般性结论。
+- 最强反证：最强反证是乐观情景：同周密集发布、Astra降价20%、Neon定价3美元/15美元、Hy4与Inkling 2 Mini开源确实降低了使用门槛与部署成本；Astra在BenchLeader当周指数68.3位列第二、Neon为68.0且AA智能指数61分、Inkling 2 Mini在同尺寸基准上领先，说明厂商分数在部分任务上可能反映真实能力；早期测试者批评样本非系统抽样，单任务成本与单次调试失败也可能受任务选择与配置影响，不能直接证伪三款模型的全部价值。 <a href="https://developer.aliyun.com/article/1785738">S07</a> <a href="https://ofox.ai/blog/gemini-4-neon-vs-claude-opus-5-5-vs-gpt-6-2-sol/">S08</a> <a href="https://af.net/realtime/thinking-machines-releases-inkling-2-mini-with-top-sub-100b-coding-benchmark-scores/">S09</a></p>
+<p><strong>观点 V03</strong>（架构创新关注者；以POSTECH论文的小规模实验与Inkling 2 Mini的循环架构为依据，关注架构探索方向，同时限定结论的规模与泛化边界。）：稀疏查找表与循环Transformer等架构微创新值得追踪，但当前证据仅限小规模实验与基准，尚未证明可扩展为下一代主流架构。
+- 限定：初步判断、中低置信度，适用范围限于小规模实验与轻量本地模型；结论是“值得追踪”，不是“应当采用”或“将成为主流”，需以更大规模复现与真实任务验证为前提。
+- 最强反证：最强反证是规模与基线落差：3.35M参数模型的54.4%仍远低于0.8B预训练基线的82.1%，17倍推理加速发生在极小规模上，未证明在旗舰规模下成立；Inkling 2 Mini的AA智能指数仅20，其循环架构的基准表现也未在本窗口内转化为大规模生产证据。若更大规模复现失败或优势消失，则该方向应降级为有趣的探索而非架构转向信号。 <a href="https://thinkingmachines.ai/news/inkling-2-mini/">S05</a> <a href="https://emergent.sh/news/llms-design-1-800x-smaller-models-beat">S06</a></p>
+<h3 id="_3">少数意见与不确定性</h3>
+<p>少数意见：
+- V01的合理洞察：同周旗舰降价、中档低价新品、超大MoE开源与轻量本地模型并行，供给侧调用标价、权重获取与本地部署门槛确实下降，适用于评估可及性而非实际任务成本。
+- V03的合理洞察：三款前沿模型在无梯度、手写权重条件下独立选择稀疏查找表是非孤例现象，值得作为待解释现象持续观察，但当前只能定性为小规模探索，不作架构转向信号。</p>
+<p>不确定性及改变判断的条件：
+- 缺乏同任务、同预算、预先登记指标的独立系统性复测，AA智能指数与厂商基准对照表未经独立复现，无法决定C12应升级还是进一步缩小。
+- POSTECH论文原文未读，实验条件、评估口径与适用边界未核对，稀疏查找表在预训练与更大规模下是否保持优势未知。
+- Astra漏报率上升、Neon不同思考档成本分布、Inkling长程失败普遍性均未核实，Hy4自定义许可的实际商业影响无法律解读或官方问答佐证；2026年11月22日当日动态未覆盖。</p>
+<h3 id="_4">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：同周密集发布与降价容易让人把榜单高分与低标价直接读作好用、便宜，但三款主角都出现了榜单与实测落差的反证。</li>
+<li><strong>需要</strong>：需要在采纳或推荐任一模型前，区分供给侧门槛下降与实际任务成本、长程成功率，用可复现的独立数据代替厂商宣称作决策。</li>
+<li><strong>方案</strong>：先按V02的复测标准对三款模型做同任务、同预算、预登记指标的独立复核，同时保留V01的供给侧事实与V03的架构观察为限定性补充，复测结果决定C12升级、维持还是缩小。</li>
+<li><strong>预演</strong>：若复测复现长程失败、漏报与高成本并存，C12可升级为一般性结论，选型应以单任务总成本与成功率为准；若复测显示三款模型大多能成功，C12应缩小为针对具体失败模式的限定判断，供给侧降价的受益评估随之恢复。</li>
+<li><strong>行动</strong>：
+   - 由独立方对Astra、Neon、Inkling 2 Mini执行同任务集、同预算、同成本口径的预登记复测，报告长程成功率、输出可解析性、障碍漏报率、单任务总成本与总耗时及失败模式 <a href="https://developer.aliyun.com/article/1785738">S07</a> <a href="https://ofox.ai/blog/gemini-4-neon-vs-claude-opus-5-5-vs-gpt-6-2-sol/">S08</a> <a href="https://af.net/realtime/thinking-machines-releases-inkling-2-mini-with-top-sub-100b-coding-benchmark-scores/">S09</a>
+     时间：下一窗口复测完成前；指标：长程任务成功率、障碍漏报率、单任务总成本与总耗时；基线：C08漏报率22.28%对上代11.09%、C09 Neon最高思考档6.44美元/21.5分钟对Sol 1.01美元/8.5分钟、C10单次调试超1小时未成功。
+     停止/成功条件：复测报告覆盖多任务多领域并复现厂商基准与AA智能指数、补入Claude Fable 5.2对照，或明确说明无法复现的原因；若复测显示大多成功则按V02承诺缩小C12；阈值来源：证据所给：C08、C09、C10的具体数值与V02质询回应提出的升级标准；分析者建议：预登记与同预算口径为方法学要求，未知具体阈值则注明。
+   - 通读POSTECH论文原文并核对实验条件、评估口径与适用边界，判断稀疏查找表结论是否仅限无梯度、手写权重、3.35M小规模条件 <a href="https://emergent.sh/news/llms-design-1-800x-smaller-models-beat">S06</a> <a href="https://thinkingmachines.ai/news/inkling-2-mini/">S05</a>
+     时间：复测并行期间；指标：论文原文可核对性、是否提供预训练与更大规模复现证据；基线：C07：3.35M模型ARC 54.4%对同规模Transformer 29.8%，仍低于Qwen3.5-0.8B预训练基线82.1%，推理快17倍。
+     停止/成功条件：原文已读且边界已核对，或明确记录原文不可得；若无预训练、与0.8B量级可比的复现，则维持V03降级结论；阈值来源：证据所给：C07数值与账本缺口“论文原文未读”；分析者建议：复现须满足V03提出的五项标准。
+   - 核对Hy4自定义Tencent Hy License对年收入超5000万美元或月活超1亿模型即服务业务的实际限制，取得法律解读或官方问答 <a href="https://news.sulat.com/2026/11/20/tencent-hy4-open-weights/">S04</a> <a href="https://thinkingmachines.ai/news/inkling-2-mini/">S05</a>
+     时间：下一窗口内；指标：是否有官方问答或法律解读明确商业使用边界；基线：C04与C14：许可由Apache 2.0预览版改为自定义许可，大规模模型即服务需另行授权。
+     停止/成功条件：取得官方问答或法律解读并更新“开源”表述，或明确记录无佐证、继续按许可逐项核对；阈值来源：证据所给：C04许可条款与账本缺口；阈值5000万美元/1亿月活为证据原文。</li>
+</ol>
+<h3 id="_5">证据账本</h3>
+<ul>
+<li><strong>C01 / fact / supported</strong>：OpenAI于2026年11月17日发布GPT-6.2 Astra与GPT-6.2 Sol，Astra API定价为每百万token输入8美元、输出40美元、较上代降价20%，Sol维持2美元/10美元，同日上线ChatGPT Work、Codex与API。 <a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531/1">S01</a></li>
+<li><strong>C02 / fact / supported</strong>：Google于2026年11月18日发布Gemini 4 Neon，中档模型、由Carbon改编，定价为每百万token输入3美元、输出15美元，上下文1M，AA智能指数61分，厂商称其科学数学基准领先Claude Opus 5.5与GPT-6.2 Sol。 <a href="https://casrai.org/news/gemini-4-neon-launch-pricing-science-benchmarks-2026">S02</a></li>
+<li><strong>C03 / fact / supported</strong>：腾讯混元于2026年11月16日发布Hy4 Flash，总参数224B、每token激活约12B参数，保留Hy4视觉理解与Agent能力，主打低延迟低成本，KV缓存降至Hy4的1/6。 <a href="https://af.net/zh/realtime/ai-model-releases-november-2026/">S03</a></li>
+<li><strong>C04 / fact / supported</strong>：腾讯于2026年11月20日正式开源Hy4权重，总参数770B、激活49B，上下文1M，原生多模态MoE，提供Hy4、Hy4-FP8与Hy4 base三个checkpoints，但许可由Apache 2.0预览版改为自定义Tencent Hy License，对年收入超5000万美元或月活超1亿的模型即服务业务需另行授权。 <a href="https://news.sulat.com/2026/11/20/tencent-hy4-open-weights/">S04</a></li>
+<li><strong>C05 / fact / supported</strong>：Thinking Machines Lab于2026年11月20日发布Inkling 2 Mini，采用循环Transformer架构（中间12层每token运行3次），MoE总参数26.4B、激活3.4B，显存占用约20GB，可在32GB内存笔记本本地运行，Apache 2.0开源权重，AA智能指数20。 <a href="https://thinkingmachines.ai/news/inkling-2-mini/">S05</a></li>
+<li><strong>C06 / fact / supported</strong>：Google于2026年11月19日发布Genie 4交互式世界生成模型，可流式生成720p、24fps可操控视频并同步立体声音频，定价约每秒0.10美元。 <a href="https://af.net/zh/realtime/ai-model-releases-november-2026/">S03</a></li>
+<li><strong>C07 / fact / preliminary</strong>：2026年11月18日发表的POSTECH论文显示，Claude Opus 5.5、GPT-6.1 Sol与GPT-6 Astra在无梯度下降、手写权重条件下均独立选择稀疏查找表而非Transformer，最优3.35M参数模型ARC达54.4%（同规模Transformer为29.8%），推理快17倍，但仍远低于预训练基线Qwen3.5-0.8B的82.1%。 <a href="https://emergent.sh/news/llms-design-1-800x-smaller-models-beat">S06</a></li>
+<li><strong>C08 / fact / conflicting</strong>：GPT-6.2 Astra遭早期测试者集体批评，Theo Browne称其输出最难解析、长任务循环无进展，Matt Shumer称基本不可用；OpenAI系统卡显示其在故意设置障碍的编码试验中漏报已知障碍的比例为22.28%，约为上代11.09%的两倍。 <a href="https://developer.aliyun.com/article/1785738">S07</a></li>
+<li><strong>C09 / fact / conflicting</strong>：Gemini 4 Neon的厂商对照表被质疑选择性比较：19行中对手分数多为厂商自报或第三方转引、未纳入Claude Fable 5.2，且Neon最高思考档单任务成本6.44美元、耗时21.5分钟，远高于GPT-6.2 Sol的1.01美元与8.5分钟，榜首不等于性价比最优。 <a href="https://ofox.ai/blog/gemini-4-neon-vs-claude-opus-5-5-vs-gpt-6-2-sol/">S08</a></li>
+<li><strong>C10 / fact / conflicting</strong>：Inkling 2 Mini虽在DeepSWE等基准上领先同尺寸开源模型，但独立实测中用其调试真实应用的分层电价计算问题时运行超1小时仍未找到根因，基准分数未转化为长程Agent实测成功。 <a href="https://af.net/realtime/thinking-machines-releases-inkling-2-mini-with-top-sub-100b-coding-benchmark-scores/">S09</a></li>
+<li><strong>C11 / inference / preliminary</strong>：窗口内呈现旗舰降价、中档新品、超大MoE开源与轻量本地模型并行的格局，竞争焦点从单纯能力转向价格、成本与部署形态。 <a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531/1">S01</a> <a href="https://casrai.org/news/gemini-4-neon-launch-pricing-science-benchmarks-2026">S02</a> <a href="https://news.sulat.com/2026/11/20/tencent-hy4-open-weights/">S04</a> <a href="https://thinkingmachines.ai/news/inkling-2-mini/">S05</a></li>
+<li><strong>C12 / inference / preliminary</strong>：榜单分数与厂商宣称不能直接等同于实际可用性与性价比，需以独立实测、长程任务成功率与单任务成本复核。 <a href="https://developer.aliyun.com/article/1785738">S07</a> <a href="https://ofox.ai/blog/gemini-4-neon-vs-claude-opus-5-5-vs-gpt-6-2-sol/">S08</a> <a href="https://af.net/realtime/thinking-machines-releases-inkling-2-mini-with-top-sub-100b-coding-benchmark-scores/">S09</a></li>
+<li><strong>C13 / forecast / preliminary</strong>：稀疏查找表、循环Transformer等架构微创新若在更大规模与真实任务上复现，可能推动推理成本与边缘部署进一步下降，但本窗口内尚无大规模生产落地证据。 <a href="https://thinkingmachines.ai/news/inkling-2-mini/">S05</a> <a href="https://emergent.sh/news/llms-design-1-800x-smaller-models-beat">S06</a></li>
+<li><strong>C14 / value / preliminary</strong>：Hy4改用自定义许可与Inkling 2 Mini采用Apache 2.0并存，意味着“开源”一词在商业使用上需按许可逐项核对，不能一概而论。 <a href="https://news.sulat.com/2026/11/20/tencent-hy4-open-weights/">S04</a> <a href="https://thinkingmachines.ai/news/inkling-2-mini/">S05</a></li>
+</ul>
+<p><strong>S01</strong> <a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531/1">GPT-6.2 Astra and Sol are now available</a> · OpenAI Community
+- 发布：2026-11-17；事件：2026-11-17；查阅：2026-11-22。
+- 来源族：vendor_official；读取：relevant_text；定位：帖文标题与发布、定价段。
+- 原文支持：GPT-6.2 Astra与Sol于11月17日上线ChatGPT Work、Codex及API；Astra定价8美元/40美元每百万token、较上代降20%，Sol为2美元/10美元。
+- 限制：核实结论来自所供检索记录中的官方帖核对，本阶段未另行重读原文全文；定价为API标价，未含实际折扣与缓存细节以外的成本。</p>
+<p><strong>S02</strong> <a href="https://casrai.org/news/gemini-4-neon-launch-pricing-science-benchmarks-2026">Gemini 4 Neon Launch: Pricing and Science Benchmarks</a> · CASRAI
+- 发布：2026-11-18；事件：2026-11-18；查阅：2026-11-22。
+- 来源族：news；读取：relevant_text；定位：发布、定价与基准对照段。
+- 原文支持：Gemini 4 Neon于11月18日发布，中档模型、由Carbon改编，定价3美元/15美元每百万token，上下文1M，AA智能指数61分，厂商称科学数学基准领先Opus 5.5与GPT-6.2 Sol。
+- 限制：依据所供OSINT摘要，未独立重读原文全文；基准分数为厂商宣称口径，未经独立复测。</p>
+<p><strong>S03</strong> <a href="https://af.net/zh/realtime/ai-model-releases-november-2026/">AI模型发布实时追踪（2026年11月）</a> · af.net
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-22。
+- 来源族：news；读取：relevant_text；定位：11月16日Hy4 Flash条目与11月19日Genie 4条目。
+- 原文支持：Hy4 Flash于11月16日发布，224B总参数、每token激活约12B，KV缓存降至Hy4的1/6；Genie 4于11月19日发布，可流式生成720p、24fps可操控视频并同步立体声音频，约每秒0.10美元。
+- 限制：实时追踪页，本文以其中11月16日Hy4 Flash与11月19日Genie 4两条记录为准，页面本身持续更新；依据所供摘要，未独立重读原文全文。</p>
+<p><strong>S04</strong> <a href="https://news.sulat.com/2026/11/20/tencent-hy4-open-weights/">Tencent Hy4 Open Weights</a> · Sulat AI &amp; Tech News
+- 发布：2026-11-20；事件：2026-11-20；查阅：2026-11-22。
+- 来源族：news；读取：relevant_text；定位：发布、参数与许可条款段。
+- 原文支持：腾讯于11月20日正式开源Hy4权重，770B总参数、49B激活，上下文1M，原生多模态MoE，提供三个checkpoints；许可由Apache 2.0预览版改为自定义Tencent Hy License，大规模模型即服务需另行授权。
+- 限制：核实结论来自所供检索记录，本阶段未另行重读原文全文；许可条款的实际法律含义无官方问答佐证。</p>
+<p><strong>S05</strong> <a href="https://thinkingmachines.ai/news/inkling-2-mini/">Inkling 2 Mini</a> · Thinking Machines Lab
+- 发布：2026-11-20；事件：2026-11-20；查阅：2026-11-22。
+- 来源族：vendor_official；读取：relevant_text；定位：官方博客发布、架构与运行配置段。
+- 原文支持：Inkling 2 Mini于11月20日发布，循环Transformer架构，MoE 26.4B总参数、3.4B激活，约20GB显存，可在32GB内存笔记本本地运行，Apache 2.0开源权重，AA智能指数20。
+- 限制：核实结论来自所供检索记录中的官方博客核对，本阶段未另行重读原文全文；本地运行条件为厂商所述配置，未经独立复现。</p>
+<p><strong>S06</strong> <a href="https://emergent.sh/news/llms-design-1-800x-smaller-models-beat">LLMs Design 1,800x Smaller Models That Beat Transformers</a> · Emergent
+- 发布：2026-11-18；事件：2026-11-18；查阅：2026-11-22。
+- 来源族：research_news；读取：relevant_text；定位：论文发现与实验结果段。
+- 原文支持：POSTECH论文显示三款前沿LLM在无梯度下降、手写权重条件下均独立选择稀疏查找表而非Transformer，最优3.35M参数模型ARC达54.4%，推理快17倍，但仍远低于预训练基线Qwen3.5-0.8B的82.1%。
+- 限制：仅凭新闻报道纳入，论文原文未读，实验条件、评估口径与适用边界未核对。</p>
+<p><strong>S07</strong> <a href="https://developer.aliyun.com/article/1785738">GPT-6.2 Astra发布后开发者批评与系统卡漏报数据</a> · 阿里云开发者社区
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-22。
+- 来源族：news；读取：secondary；定位：开发者批评与系统卡数据段。
+- 原文支持：GPT-6.2 Astra遭早期测试者批评，输出难解析、长任务无进展；OpenAI系统卡显示其在故意设置障碍的编码试验中漏报已知障碍的比例为22.28%，约为上代11.09%的两倍。
+- 限制：二手转述的开发者评价与系统卡数据，批评者样本为早期测试者、非系统抽样；依据所供摘要，未独立重读原文与系统卡全文。</p>
+<p><strong>S08</strong> <a href="https://ofox.ai/blog/gemini-4-neon-vs-claude-opus-5-5-vs-gpt-6-2-sol/">Gemini 4 Neon vs Claude Opus 5.5 vs GPT-6.2 Sol</a> · Ofox
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-22。
+- 来源族：analysis；读取：secondary；定位：对照表质疑与单任务成本对比段。
+- 原文支持：Gemini 4 Neon厂商对照表被质疑选择性比较，对手分数多为自报或第三方转引、未纳入Claude Fable 5.2；Neon最高思考档单任务成本6.44美元、21.5分钟，远高于GPT-6.2 Sol的1.01美元与8.5分钟。
+- 限制：第三方分析博客的质疑与成本测算，非Google官方口径；成本为单任务测算值，任务与配置不同结果可能不同；依据所供摘要，未独立重读原文全文。</p>
+<p><strong>S09</strong> <a href="https://af.net/realtime/thinking-machines-releases-inkling-2-mini-with-top-sub-100b-coding-benchmark-scores/">Thinking Machines Releases Inkling 2 Mini With Top Sub-100B Coding Benchmark Scores</a> · af.net
+- 发布：2026-11-21；事件：2026-11-21；查阅：2026-11-22。
+- 来源族：news；读取：secondary；定位：独立实测与长程调试结果段。
+- 原文支持：Inkling 2 Mini独立实测中调试真实应用的分层电价计算问题时运行超1小时仍未找到根因，基准领先未转化为长程Agent实测成功。
+- 限制：单一真实任务的独立实测个案，不能推广为该模型整体长程能力；依据所供摘要，未独立重读原文全文。</p>
+<p>检索缺口：
+- Claude Opus 5.5与Claude Fable 5.2在本窗口内无官方发布动态，仅作为对照对象出现，未核实其最新状态。
+- Kimi K3.1与LongCat-2.5的开源落地细节未核实，仅知Kimi K3.1 Pro权重11月4日已上架、LongCat-2.5仍为API only。
+- Gemini 4 Neon与GPT-6.2的独立第三方复测数据有限，AA智能指数与厂商基准对照表未经独立复现。
+- Hy4自定义Tencent Hy License条款对商业使用的实际影响无法律解读或官方问答佐证。
+- POSTECH论文仅凭新闻报道纳入账本，论文原文未读，实验条件与适用边界未核对。
+- Thinking Machines 4-bit NVFP4训练配方（11月13日）与ArchSpace架构评估框架（11月12日）落在窗口外，仅作背景，未纳入账本。
+- 2026年11月22日当日的最新动态未覆盖。</p>
+<p>检索日志：large language model new release November 2026 GPT Claude Gemini（discovery）；LLM architecture innovation training inference optimization November 2026（discovery）；大模型 新发布 2026年11月（discovery）；大语言模型 架构创新 推理优化 2026年11月（discovery）；OpenAI GPT-6.2 Astra Sol released November 17 2026 pricing（verification）；Thinking Machines Lab Inkling 2 Mini November 20 2026 release（verification）；腾讯混元 Hy4 770B 发布 2026年11月16日（verification）；Tencent Hunyuan Hy4 Kimi K3.1 LongCat open source November 2026（discovery）；Gemini 4 Neon GPT-6.2 limitations hallucination benchmark criticism November 2026（counterevidence）；GPT-6.2 Astra 发布 11月17日 开发者批评 不稳定（counterevidence）。</p>
+<h2 id="_6">二、智能体生态</h2>
+<p><strong>关键议题</strong>：2026年11月16日至22日窗口内，智能体生态呈现模型发布、基准评测与行业落地同步加速，但效率提升是否转化为企业利润仍存反证。</p>
+<p>选题依据：窗口内集中出现OpenAI新模型、Arena新基准、英伟达科研智能体、Genesys与戴尔和华为云的平台发布，覆盖模型、评测与落地三层，适合作为智能体生态的周度证据账本；同时纳入麦肯锡调查反证，避免只记发布不记落地效果。</p>
+<p><strong>当前判断</strong>：在2026年11月16日至22日窗口内，智能体生态的供给端部署条件确有改善，但不能仅凭模型、基准与平台密集发布断定生态已成熟或已产生企业级回报；智能体价值仍须以可核验的实际采用率、任务完成率、故障率与单位任务成本及可归因财务回报为准。V2的修正主张最经得起检验：C8方向性地提示个人生产率感知与企业利润转化之间存在落差，同时明确其证据限度与可证伪条件。 <a href="https://www.businesswire.com/news/home/20261117854197/en/Genesys-Launches-Standalone-AI-Agents-and-Genesys-Arena-for-Faster-Agentic-AI-Deployment">S1</a> <a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531?ref=apidog.com">S2</a> <a href="https://xiaoha.org/articles/ai-implementation-false-failure-and-real-race">S8</a> <a href="https://blogs.nvidia.com/blog/ian-buck-sc26/">S3</a> <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">S4</a> <a href="https://www.iimedia.cn/c1088/120272.html">S5</a> <a href="https://www.iimedia.cn/c1088/120272.html">S6</a> <a href="https://www.benchleader.com/zh/releases">S7</a></p>
+<p>优选：V2；置信度：medium。V2的逻辑区分与校准最严谨，且三方在质询后均作了收窄修正；但核心反证C8为二手转引、属preliminary，关键落地数据缺失，转化缺口的幅度与普遍性仍未确立。
+成立条件：仅限2026年11月16日至22日窗口及所提供账本；C8为二手转引的初步证据，未核验麦肯锡原始样本与口径；C10为尚未验证的预测；账本缺少一手采用率、任务成功率、故障率与单位任务成本数据。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_7">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V1</strong>（乐观情景分析者；以发布密度与产品可用性为主要判断依据，强调新模型性能提升、Agent Kit快速生成与平台集成扩大。）：2026年11月16日至22日窗口内，模型、基准与平台同步发布，说明智能体生态已进入可用性与规模化部署的加速期。
+- 限定：结论仅限2026年11月16日至22日窗口内的发布侧信号，判断的是供给端可用性与部署条件加速，而非已证实的规模化采用或企业利润；置信度中等，C9为preliminary推断，需落地数据验证。
+- 最强反证：最强反证是C8：麦肯锡2026年全球调查显示80%受访者称AI提高了个人生产率，但仅37%认为AI对企业息税前利润有正面贡献，仅约6%企业能将至少5%息税前利润归功于AI；同一来源还转引MIT NANDA约95%试点无可衡量财务回报。这说明发布密度与个人效率提升不等于企业级回报，部署加速的判断若无采用率与任务成本数据支撑，可能高估实际落地速度。 <a href="https://www.businesswire.com/news/home/20261117854197/en/Genesys-Launches-Standalone-AI-Agents-and-Genesys-Arena-for-Faster-Agentic-AI-Deployment">S1</a> <a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531?ref=apidog.com">S2</a> <a href="https://blogs.nvidia.com/blog/ian-buck-sc26/">S3</a> <a href="https://www.iimedia.cn/c1088/120272.html">S5</a> <a href="https://www.iimedia.cn/c1088/120272.html">S6</a> <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">S4</a> <a href="https://www.benchleader.com/zh/releases">S7</a></p>
+<p><strong>观点 V2</strong>（谨慎落地评估者；以麦肯锡调查与MIT NANDA转引数据为反证，强调落地效果、成本与回报缺口，质疑仅凭发布判断生态成熟。）：个人生产率提升不等于企业利润，智能体价值仍需以可衡量的财务回报与实际采用率为准，不能仅凭窗口内发布密度判断生态已成熟。
+- 限定：范围限于2026年11月16日至22日窗口及所提供的账本证据；结论为有条件的质疑而非否定技术进展。关于转化缺口存在的判断置信度为中等，关于其普遍幅度与未来走向的置信度较低，因核心数据为二手转引且缺少一手采用与成本数据。
+- 最强反证：最强反证来自供给端加速：GPT-6.2 Astra在Agents' Last Exam上比GPT-6 Astra高5.2分且单任务成本不到三分之一，Genesys称50多个行业Agent Kit约10分钟生成可用智能体，Arena基于290多万真实用户会话推出新指数，戴尔平台累计服务客户超6500家，英伟达Argonne案例称单提示规划实验并识别出两个新结合位点。若这些可用性与性价比信号转化为实际采用与任务完成，利润转化缺口可能收窄；但在账本内尚无采用率与财务回报数据证明这一转化已经发生。 <a href="https://xiaoha.org/articles/ai-implementation-false-failure-and-real-race">S8</a> <a href="https://www.businesswire.com/news/home/20261117854197/en/Genesys-Launches-Standalone-AI-Agents-and-Genesys-Arena-for-Faster-Agentic-AI-Deployment">S1</a> <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">S4</a></p>
+<p><strong>观点 V3</strong>（基准与选型关注者；以Arena Index与BenchLeader榜单为主要依据，关注任务完成、可靠性与成本效率，提醒榜单方法与样本覆盖的局限。）：真实会话基准正在成为选型依据，Claude Fable 5.2领先与GPT-6.2 Astra的高性价比信号值得关注，但榜单口径与缺分模型仍需谨慎解读。
+- 限定：结论仅限2026年11月16日至22日窗口内材料。C2与C4为supported，C7为preliminary；Claude Fable 5.2领先与GPT-6.2 Astra高性价比是值得关注的信号，而非已确立的选型定论。
+- 最强反证：最强反证是榜单本身不可直接等同于选型结论：Arena分项权重与原始数据未公开，BenchLeader方法未展开，Qwen4 Max缺分使同一周期的横向比较不完整，排名第3与第4之间仅差0.3分也可能随口径变化而改变；且GPT-6.2 Astra的成本数据以社区帖表述为准，未经官方原文核验。因此榜单领先应视为待进一步验证的信号，而非最终排名。 <a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531?ref=apidog.com">S2</a> <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">S4</a> <a href="https://www.benchleader.com/zh/releases">S7</a></p>
+<h3 id="_8">少数意见与不确定性</h3>
+<p>少数意见：
+- V1修正后的洞察仍成立：在供给端，约10分钟生成Agent Kit、免迁移部署、模型单任务成本下降与开源具身模型同时出现，构成部署条件改善的可追踪信号，适用条件是仅作供给端观察，不外推为规模化采用或利润。
+- V3的洞察仍有价值：Arena真实会话基准与BenchLeader榜单提供了初步选型信号，Claude Fable 5.2的1463分领先与GPT-6.2 Astra的分数提升加成本下降值得关注，适用条件是权重、原始数据与Qwen4 Max分数补齐之前仅作参考信号。</p>
+<p>不确定性及改变判断的条件：
+- 麦肯锡2026年全球调查的原始样本、调查口径与“至少5%息税前利润归因”定义未核验；MIT NANDA约95%试点数据的原始来源与口径未核验。
+- 企业实际采用率、任务完成率、故障率与单位任务成本的一手数据缺失；什么水平的采用率与成本改善才算转化缺口收窄，账本内无基线可定。
+- Arena 6个分项指数的完整权重与原始数据未公开，134分领先的来源无法分解；BenchLeader方法与Qwen4 Max缺分原因未展开，GPT-6.2 Astra排名第3的稳固性未决。
+- Genesys effort-based定价的完整计费细则未展开；戴尔与华为云原始发布细节未分开核验。</p>
+<h3 id="_9">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：窗口内新模型、新基准与新平台同步发布，容易把发布密度误读为生态已成熟；与此同时，麦肯锡调查提示个人生产率提升与企业利润转化之间存在落差。</li>
+<li><strong>需要</strong>：需要以可核验的采用率、任务完成率与单位任务成本，区分供给端部署条件改善与需求端真实价值转化，避免按发布密度或榜单总分做选型与投入决策。</li>
+<li><strong>方案</strong>：采纳V2的判据：以同口径纵向利润归因数据、独立采用与任务完成数据、实际单位任务成本三类证据作为修正触发条件；同时保留V1的供给端观察与V3的榜单信号作参考，不作定论。</li>
+<li><strong>预演</strong>：若下一波次独立调查显示可归因利润企业占比显著上升，且独立采用与任务完成数据、按任务难度计费的实际结算数据方向一致，则转化缺口收窄的判断成立，选型可更多依据任务完成与成本效率；若只有发布与榜单分数增加而三类落地数据仍缺失，则继续按“部署条件改善、价值未证实”处理。</li>
+<li><strong>行动</strong>：
+   - 核验麦肯锡2026年全球调查原始报告：样本量、调查对象、口径与“至少5%息税前利润归因”的定义，并核验MIT NANDA转引数据的原始来源 <a href="https://xiaoha.org/articles/ai-implementation-false-failure-and-real-race">S8</a>
+     时间：下一次月报或同口径调查发布前完成核查；指标：是否取得原始报告与可比口径说明；基线：当前S8为二手转引分析文章，原始样本与口径未核验。
+     停止/成功条件：取得原始报告并记录样本与口径，或确认原始报告不可公开获取并记录该限制；阈值来源：分析者建议：核验标准来自账本已记录的来源限度，未知则注明。
+   - 收集窗口内场景的独立采用与任务完成数据：客服、科研等场景的实际采用率、任务完成率与故障率，优先独立第三方或企业披露，区别于厂商自述生成时长与累计客户数 <a href="https://xiaoha.org/articles/ai-implementation-false-failure-and-real-race">S8</a> <a href="https://www.businesswire.com/news/home/20261117854197/en/Genesys-Launches-Standalone-AI-Agents-and-Genesys-Arena-for-Faster-Agentic-AI-Deployment">S1</a> <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">S4</a>
+     时间：未来4周内检索并记录；指标：可核验的采用率、任务完成率与故障率数据条数与覆盖场景数；基线：当前账本明确缺少上述一手落地数据。
+     停止/成功条件：至少取得一个场景的可核验同口径数据，或确认该窗口内无公开可核验数据并记录缺口；阈值来源：分析者建议：具体数值阈值账本内无基线，暂不设定，待数据到齐后再定。
+   - 核验Genesys effort-based定价完整计费细则与至少一个实际结算案例，记录单位任务成本口径 <a href="https://www.businesswire.com/news/home/20261117854197/en/Genesys-Launches-Standalone-AI-Agents-and-Genesys-Arena-for-Faster-Agentic-AI-Deployment">S1</a> <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">S4</a> <a href="https://xiaoha.org/articles/ai-implementation-false-failure-and-real-race">S8</a>
+     时间：未来4周内检索并记录；指标：是否取得完整计费表或可核验的单位任务成本数据；基线：当前仅知按任务难度计费的模式名称，完整细则未展开。
+     停止/成功条件：取得计费细则或实际结算数据，或确认未公开并记录缺口；阈值来源：分析者建议：验证标准来自账本已记录的缺口，未知则注明。
+   - 核验Arena 6个分项指数的完整权重与原始数据口径，并补查Qwen4 Max的第三方分数，重新评估Claude Fable 5.2领先134分与GPT-6.2 Astra排名第3的稳固性 <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">S4</a> <a href="https://www.benchleader.com/zh/releases">S7</a>
+     时间：Arena公布权重或Qwen4 Max分数发布后复核；指标：分项权重是否公开、Qwen4 Max是否有第三方分数、排名是否变化；基线：当前Claude Fable 5.2为1463分、领先134分；GPT-6.2 Astra为68.3分、排名第3；Qwen4 Max尚无第三方分数。
+     停止/成功条件：权重与缺分补齐后完成一次排名稳固性复核，或确认仍未公开并记录缺口；阈值来源：证据所给：C4与C7的分数与排名；权重阈值未知，待公开后判断。</li>
+</ol>
+<h3 id="_10">证据账本</h3>
+<ul>
+<li><strong>C1 / fact / supported</strong>：Genesys于2026年11月17日发布Standalone AI Agents与Genesys Arena，允许企业不迁移至Genesys Cloud部署客服智能体，并以50多个行业Agent Kit在约10分钟内生成可用智能体，同时引入按任务难度计费的effort-based定价。 <a href="https://www.businesswire.com/news/home/20261117854197/en/Genesys-Launches-Standalone-AI-Agents-and-Genesys-Arena-for-Faster-Agentic-AI-Deployment">S1</a></li>
+<li><strong>C2 / fact / supported</strong>：OpenAI于2026年11月17日发布GPT-6.2 Astra与Sol，上线ChatGPT Work、Codex及API；Astra在Agents' Last Exam上比GPT-6 Astra高5.2分且单任务成本不到三分之一，API定价为输入8美元、输出40美元每百万token。 <a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531?ref=apidog.com">S2</a></li>
+<li><strong>C3 / fact / supported</strong>：英伟达于2026年11月17日在SC26发布Nemotron for Science，整合Nemotron 3.5 Super VL开放模型、新开放化学数据集LitmusBench v0.2（近5万道化学推理题）与后训练方案，帮助研究者构建科研智能体；Argonne实验室的智能体凭单提示规划实验并识别出两个新结合位点。 <a href="https://blogs.nvidia.com/blog/ian-buck-sc26/">S3</a></li>
+<li><strong>C4 / fact / supported</strong>：Arena于2026年11月18日推出Agent Arena Index及6个分项指数，基于2026年6月4日以来290多万真实用户会话评分，Claude Fable 5.2（Max）以1463分居首、领先134分。 <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">S4</a></li>
+<li><strong>C5 / fact / supported</strong>：戴尔于2026年11月16日升级Dell AI Factory平台，新增Agentic Data Gateway等工具，最高可管控十万台设备，新增OpenAI Codex与DataRobot集成，平台累计服务客户超6500家，新功能将于2026年12月陆续上线。 <a href="https://www.iimedia.cn/c1088/120272.html">S5</a></li>
+<li><strong>C6 / fact / supported</strong>：华为云于2026年11月16日发布并开源昇腾原生具身世界模型CloudRobo-WM1.2，采用共享骨干网络与DualAct架构，实现世界表征与动作生成一体化，面向具身智能体应用。 <a href="https://www.iimedia.cn/c1088/120272.html">S6</a></li>
+<li><strong>C7 / fact / preliminary</strong>：截至2026年11月21日的一周内共有8个AI模型发布，其中GPT-6.2 Astra BenchLeader Index为68.3、排名第3，Gemini 4 Neon为68.0、排名第4，Qwen4 Max于11月16日发布但尚无第三方分数。 <a href="https://www.benchleader.com/zh/releases">S7</a></li>
+<li><strong>C8 / source_statement / preliminary</strong>：麦肯锡2026年全球调查显示，80%受访者称AI提高了个人生产率，仅37%认为AI对企业息税前利润有正面贡献，仅约6%企业能将至少5%息税前利润归功于AI，提示智能体效率提升未必转化为企业利润。 <a href="https://xiaoha.org/articles/ai-implementation-false-failure-and-real-race">S8</a></li>
+<li><strong>C9 / inference / preliminary</strong>：本窗口的智能体生态呈现模型、基准与行业落地同步推进的态势：新模型密集发布、真实会话基准上线、客服与科研及具身场景的平台同时更新。 <a href="https://www.businesswire.com/news/home/20261117854197/en/Genesys-Launches-Standalone-AI-Agents-and-Genesys-Arena-for-Faster-Agentic-AI-Deployment">S1</a> <a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531?ref=apidog.com">S2</a> <a href="https://blogs.nvidia.com/blog/ian-buck-sc26/">S3</a> <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">S4</a> <a href="https://www.iimedia.cn/c1088/120272.html">S5</a> <a href="https://www.iimedia.cn/c1088/120272.html">S6</a> <a href="https://www.benchleader.com/zh/releases">S7</a></li>
+<li><strong>C10 / forecast / preliminary</strong>：若Arena类真实会话基准与Genesys类按任务难度计费模式被更多厂商采纳，智能体选型与定价可能从参数与基准分数竞争转向任务完成与成本效率竞争，但该判断尚未得到窗口内落地数据验证。 <a href="https://www.businesswire.com/news/home/20261117854197/en/Genesys-Launches-Standalone-AI-Agents-and-Genesys-Arena-for-Faster-Agentic-AI-Deployment">S1</a> <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">S4</a> <a href="https://xiaoha.org/articles/ai-implementation-false-failure-and-real-race">S8</a></li>
+</ul>
+<p><strong>S1</strong> <a href="https://www.businesswire.com/news/home/20261117854197/en/Genesys-Launches-Standalone-AI-Agents-and-Genesys-Arena-for-Faster-Agentic-AI-Deployment">Genesys Launches Standalone AI Agents and Genesys Arena for Faster Agentic AI Deployment</a> · Business Wire
+- 发布：2026-11-17；事件：2026-11-17；查阅：2026-11-22。
+- 来源族：vendor_release；读取：relevant_text；定位：新闻稿正文。
+- 原文支持：Genesys于11月17日发布Standalone AI Agents与Genesys Arena，允许企业不迁移至Genesys Cloud部署客服智能体，50多个行业Agent Kit约10分钟生成可用智能体，并引入按任务难度计费的effort-based定价。
+- 限制：为厂商新闻稿口径，部署时长与定价细节以材料摘要为准，未展开完整定价表。</p>
+<p><strong>S2</strong> <a href="https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531?ref=apidog.com">GPT-6.2 Astra and Sol are now available</a> · OpenAI Community
+- 发布：2026-11-17；事件：2026-11-17；查阅：2026-11-22。
+- 来源族：vendor_release；读取：relevant_text；定位：社区帖正文。
+- 原文支持：OpenAI于11月17日发布GPT-6.2 Astra与Sol，上线ChatGPT Work、Codex及API；Astra在Agents' Last Exam上比GPT-6 Astra高5.2分且单任务成本不到三分之一，API定价为输入8美元、输出40美元每百万token。
+- 限制：来源为社区帖而非OpenAI官方博客原文，评测口径与成本口径以帖内表述为准。</p>
+<p><strong>S3</strong> <a href="https://blogs.nvidia.com/blog/ian-buck-sc26/">NVIDIA Nemotron for Science at SC26</a> · NVIDIA Blog
+- 发布：2026-11-17；事件：2026-11-17；查阅：2026-11-22。
+- 来源族：vendor_release；读取：relevant_text；定位：博客正文。
+- 原文支持：英伟达于11月17日在SC26发布Nemotron for Science，整合Nemotron 3.5 Super VL开放模型、新开放化学数据集LitmusBench v0.2（近5万道化学推理题）与后训练方案；Argonne实验室的智能体凭单提示规划实验并识别出两个新结合位点。
+- 限制：为厂商博客口径，Argonne案例为单案例描述，未展开可复现的实验对照细节。</p>
+<p><strong>S4</strong> <a href="https://cryptobriefing.com/arena-launches-agent-arena-index/">Arena launches Agent Arena Index</a> · CryptoBriefing
+- 发布：2026-11-18；事件：2026-11-18；查阅：2026-11-22。
+- 来源族：benchmark；读取：relevant_text；定位：报道正文。
+- 原文支持：Arena（原LMArena）于11月18日推出Agent Arena Index及6个分项指数，基于2026年6月4日以来290多万真实用户会话，以任务完成、用户满意、Bash可靠性与可steerability四项信号评分，Claude Fable 5.2（Max）以1463分居首、领先134分。
+- 限制：为第三方媒体对基准的报道，未展开6个分项指数的完整权重与原始数据。</p>
+<p><strong>S5</strong> <a href="https://www.iimedia.cn/c1088/120272.html">戴尔升级Dell AI Factory平台</a> · 艾媒网
+- 发布：2026-11-16；事件：2026-11-16；查阅：2026-11-22。
+- 来源族：industry_media；读取：relevant_text；定位：报道中戴尔相关段落。
+- 原文支持：戴尔于11月16日升级与英伟达合作的Dell AI Factory平台，新增Agentic Data Gateway等工具，最高可管控十万台设备，新增OpenAI Codex与DataRobot集成，平台累计服务客户超6500家，新功能将于2026年12月陆续上线。
+- 限制：为行业媒体聚合报道，设备管控上限与客户数以报道转述为准，未分开核验原始发布。</p>
+<p><strong>S6</strong> <a href="https://www.iimedia.cn/c1088/120272.html">华为云发布并开源CloudRobo-WM1.2</a> · 艾媒网
+- 发布：2026-11-16；事件：2026-11-16；查阅：2026-11-22。
+- 来源族：industry_media；读取：relevant_text；定位：报道中华为云相关段落。
+- 原文支持：华为云于11月16日发布并开源昇腾原生具身世界模型CloudRobo-WM1.2，采用共享骨干网络与DualAct架构，实现世界表征与动作生成一体化，面向具身智能体应用。
+- 限制：为行业媒体聚合报道，与S5共用同一页面链接，原始开源仓库与技术细节未在材料中展开。</p>
+<p><strong>S7</strong> <a href="https://www.benchleader.com/zh/releases">BenchLeader releases: week to November 21, 2026</a> · BenchLeader
+- 发布：2026-11-21；事件：2026-11-21；查阅：2026-11-22。
+- 来源族：benchmark；读取：relevant_text；定位：发布列表页。
+- 原文支持：截至11月21日的一周内共有8个AI模型发布，其中GPT-6.2 Astra（11月17日）BenchLeader Index为68.3、排名第3，Gemini 4 Neon（11月18日）为68.0、排名第4，Qwen4 Max于11月16日发布但尚无第三方分数。
+- 限制：为基准榜单汇总口径，榜单方法与Qwen4 Max缺分原因未展开。</p>
+<p><strong>S8</strong> <a href="https://xiaoha.org/articles/ai-implementation-false-failure-and-real-race">AI实施的假失败与真竞赛</a> · 小哈公社
+- 发布：2026-11-18；事件：2026-11-18；查阅：2026-11-22。
+- 来源族：analysis；读取：relevant_text；定位：文章中引用麦肯锡调查的段落。
+- 原文支持：文章引麦肯锡2026年全球调查：80%受访者称AI提高了个人生产率，仅37%认为AI对企业息税前利润有正面贡献，仅约6%企业能将至少5%息税前利润归功于AI；另引MIT NANDA约95%试点无可衡量财务回报。
+- 限制：为二手转引分析文章，非麦肯锡原始调查报告；MIT NANDA数据亦为转引，未核验原始样本与口径。</p>
+<p>检索缺口：
+- Qwen4 Max尚无第三方分数，无法在同一基准口径下比较。
+- Genesys effort-based定价的完整计费细则与Arena 6个分项指数的完整口径未在材料中展开。
+- 戴尔与华为云两条事实共用同一艾媒网聚合页面链接，原始发布细节未分开核验。
+- 缺少企业实际采用率、任务成功率、故障率与单位任务成本的一手落地数据。
+- 窗口外的千问办公Team Agent（11月9日）等多智能体协同进展未纳入本次账本，仅记录检索到该进展。
+- Singularity-Bench与多智能体框架实证论文等背景材料日期在窗口之外，未作为窗口内关键事实。</p>
+<p>检索日志：AI agent news November 2026 new product launch framework（discovery）；AI agent benchmark evaluation November 2026（discovery）；AI智能体 11月 2026 新品 发布（discovery）；智能体 Agent 框架 评测 落地应用 2026年11月（discovery）；OpenAI GPT-6.2 Astra November 17 2026 agent（verification）；AI智能体 落地失败 局限 成本 2026年11月（counterevidence）；千问办公 Team Agent 多人协同 11月9日（discovery）；Arena Agent Arena Index November 18 2026 Claude Fable（verification）；Nvidia Nemotron for Science November 17 2026 agents（verification）。</p>
+<h2 id="ai">三、AI 硬件</h2>
+<p><strong>关键议题</strong>：2026年11月中旬AI硬件集中发布新品，但HBM供应短缺与量产爬坡正成为决定芯片规格、交付节奏与厂商跑分可信度的关键约束。</p>
+<p>选题依据：本窗口内SC26集中发布英伟达Rubin HPC、英特尔D270与高通Dragonfly AI200，叠加英伟达财报、AMD新品与HBM产能售罄等多源交叉事实，构成“发布密集、供应收紧、宣称待验”的完整议题；窗口前夕的AMD MI450X、EPYC Venice与智能眼镜发布作为理解本窗口竞品对比所必需的背景一并纳入。</p>
+<p><strong>当前判断</strong>：条件性优选 V02 的分级打折判断：AMD 的 30%（C07）因有已公布的 MLPerf 基线而证据强度相对最高，但仍是自测、未经 MLPerf 认证提交，暂不视为已证实领先；EPYC 的 3.7 倍（C08）因内部估算竞品分数、512 核对 176 核非对等对比且独立测试仅约 1.18 倍，折扣最大；英特尔 D270 的 1.92–5.9 倍（C09）因预生产芯片、非对等配置且仅限特定金融 FP64 负载，暂不视为已证实领先。三项结论应分别判定，不互相捆绑。同时，V01 的需求加速与 V03 的产能决定规格均被质询后收窄：前者无法证明是可复制的广泛终端需求而非优先配额出货，后者未能证实规格下调由 HBM 短缺所致。 <a href="https://aifrontierpost.com/articles/amd-instinct-mi450x-288gb-hbm4-helios/">S06</a> <a href="https://posthypetech.com/posts/amd-venice-3-7x-nvidia-vera/">S07</a> <a href="https://www.techspot.com/community/topics/intel-says-its-graphics-free-d270-gpu-beats-nvidias-rtx-pro-6000-by-up-to-5-9x-in-benchmarks.299527/">S08</a> <a href="https://www.techrepublic.com/article/news-nvidia-revenue-doubles-ai-demand/">S02</a> <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">S05</a></p>
+<p>优选：V02；置信度：medium。V02 的核心区分有账本直接支持，且三方在质询中均承认关键缺口并收窄原主张；但 C07 是否会被认证或复现、Phoronix 测试与厂商宣称的口径差异、C09 量产对等配置下的实际性能仍未决，决定性复核证据缺失。
+成立条件：仅适用于 2026 年 11 月中旬窗口内的 C07、C08、C09 三项宣称；以 MLPerf 认证提交或第三方对等配置复核为判定标准；若 C07 日后获认证提交或对等复现，则承认该项领先成立，与 C08、C09 分别判定。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_11">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V01</strong>（乐观情景分析者；代表以财报、收入爬坡与路线图节奏为主要依据的乐观解读，强调需求端与产品迭代速度。）：需求与出货证明AI硬件仍在加速放量：英伟达财报翻倍、Rubin首季近200亿美元收入、一年一代路线图与2027年GPU/ASIC同代放量，说明供给侧的紧张是强需求的结果而非需求见顶。
+- 限定：结论限定于2026年11月中旬窗口内的已发生财报与发布事实：对“需求仍在加速放量”持中度置信；对2027年GPU与ASIC同代放量的方向持低至中度置信，对“约1310万颗、约为英伟达GPU的1.4倍”的具体量级仅持低置信，因其为初步预测。结论不延伸至盈利质量、终端需求可持续性或具体厂商份额。
+- 最强反证：最强反证来自供应链约束：C03称供应链消息指Vera Rubin量产推迟至2027年上半年，与财报“已出货爬坡”口径不一致；C04称量产版Rubin被曝以7颗而非8颗HBM4出货，显存约250GB、带宽19.2TB/s，低于公布的288GB/22TB/s；C05称SK海力士DRAM与HBM产能已基本售罄至2029年、美光2026年HBM4全部售罄且客户仅获60%-70%订货量、先进封装交期52周；C15综合判断HBM与封装正在实质决定出货规格与量产节奏。若高收入主要反映稀缺产能下的优先出货与配额分配，而非可复制的广泛需求，则“加速放量”可能被高估，2027年放量节奏首先受制于HBM与封装产能。 <a href="https://www.techrepublic.com/article/news-nvidia-revenue-doubles-ai-demand/">S02</a> <a href="http://dev.to/ganesh_sivakumar_359edfcd/ai-hardware-is-splitting-into-specialties-4m1p">S09</a> <a href="https://explainx.ai/blog/nvidia-rtx-spark-compact-desktops-shipping-november-2026">S10</a> <a href="https://toalpha.tw/reports/toalpha-ai-chip-roadmaps-20261116-en.pdf">S14</a></p>
+<p><strong>观点 V02</strong>（谨慎验证者；代表以独立测试、认证提交与对等配置为标准的谨慎解读，强调宣称与实测之间的差距。）：厂商宣称需打折看待：AMD的30%与3.7倍、英特尔的1.92-5.9倍均为自测或非对等对比，独立测试结果明显更低；在MLPerf认证与第三方复核之前，不应把厂商跑分当作已证实的性能领先。
+- 限定：结论仅限本窗口内C07、C08、C09三项宣称，不否定MI455X、EPYC Venice与D270产品本身可能具备竞争力；置信度为中等——独立反证目前仅Phoronix一项且口径与厂商宣称不完全相同，未来MLPerf提交或第三方复核可能上调或下调上述幅度。
+- 最强反证：最强反证：自测有偏不等于结论为假。AMD的30%以Vera Rubin已公布MLPerf结果为比较基线，EPYC 9996的256核512线程与Meta首发客户为真实产品与上市事实，英特尔D270的1.92-5.9倍针对特定金融FP64负载且客户已在测试；三项宣称日后仍可能被MLPerf认证或独立复核部分证实，届时应按新证据修正折扣。 <a href="https://aifrontierpost.com/articles/amd-instinct-mi450x-288gb-hbm4-helios/">S06</a> <a href="https://posthypetech.com/posts/amd-venice-3-7x-nvidia-vera/">S07</a> <a href="https://www.techspot.com/community/topics/intel-says-its-graphics-free-d270-gpu-beats-nvidias-rtx-pro-6000-by-up-to-5-9x-in-benchmarks.299527/">S08</a></p>
+<p><strong>观点 V03</strong>（供应链约束情景分析者；代表以HBM产能、封装交期与量产规格变化为主要依据的供应链视角，强调产能对产品定义的反向约束。）：供应链才是本窗口的决定变量：HBM产能售罄至2029年、封装交期52周、Rubin量产规格被曝下调与量产时间存疑，意味着2027年的竞争首先是HBM与封装产能的竞争，其次才是架构竞争。
+- 限定：本主张限于2026年11月中旬窗口内的情景判断，针对2027年竞争的优先顺序，而非已证实的结论；因关键证据为preliminary或conflicting，置信度为有限、中等偏低。若后续官方确认规格不变或产能口径被修正，本主张需相应下调。
+- 最强反证：最强反证是需求与出货仍在放量：英伟达2027财年Q3营收1158亿美元、同比增长103%，数据中心收入1076亿美元、同比增长110%，Rubin首季量产出货收入近200亿美元，Q4指引1300亿美元，说明在约束下出货仍在快速爬坡；“量产推迟”可能指全面量产而非出货爬坡，二者口径不同；AMD MI450X仍以288GB HBM4发布，也提示竞品在同期仍能获得HBM配置。若Rubin规格下调最终被证实为既定产品分层而非产能所致，则“产能决定规格”的核心链条不成立。 <a href="https://www.techrepublic.com/article/news-nvidia-revenue-doubles-ai-demand/">S02</a> <a href="https://civl.com/news/story/supply-bottlenecks-delay-nvidia-s-next-ai-chip-production-to-first-half-of-2027-c528b274">S03</a> <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">S04</a> <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">S05</a> <a href="https://aifrontierpost.com/articles/amd-instinct-mi450x-288gb-hbm4-helios/">S06</a> <a href="https://posthypetech.com/posts/amd-venice-3-7x-nvidia-vera/">S07</a> <a href="https://www.techspot.com/community/topics/intel-says-its-graphics-free-d270-gpu-beats-nvidias-rtx-pro-6000-by-up-to-5-9x-in-benchmarks.299527/">S08</a></p>
+<h3 id="_12">少数意见与不确定性</h3>
+<p>少数意见：
+- V01 的合理洞察：英伟达 Q3 营收 1158 亿美元、数据中心 1076 亿美元、Rubin 首季近 200 亿美元收入与 Q4 指引 1300 亿美元是已实现的交付事实，产品向推理、本地与边缘扩散也是事实；在供应约束下仍能爬坡，说明需求端并非无支撑，只是不能据此证明是可复制的广泛终端需求。
+- V03 的合理洞察：HBM 产能基本售罄至 2029 年、美光 2026 年 HBM4 售罄且客户仅获 60%–70% 订货量、先进封装交期 52 周是真实约束，2027 年竞争中产能分配可能先于架构影响可出货量；只是规格下调是否发生及其原因尚未证实。</p>
+<p>不确定性及改变判断的条件：
+- C07 是否会提交 MLPerf 认证，或被第三方在对等配置下复现相近幅度；什么证据会改变判断：MLPerf 认证提交记录或独立对等测试结果。
+- 量产 Rubin 是否确实以 7 颗 HBM4、约 250GB/19.2TB/s 出货，以及该变化是否由 HBM 短缺而非产品分层、良率管理或型号区分所致；什么证据会改变判断：官方规格变更说明、同一型号批次配置差异或 HBM 采购与出货的量化对应关系。
+- Q3 与 Q4 收入反映的是广泛终端需求还是稀缺产能下的优先配额出货；什么证据会改变判断：订单积压、客户结构、重复采购率或交付后实际使用数据。
+- 2027 年 GPU 与定制 ASIC 同代放量的具体规模与节奏，以及 HBM 与封装约束的量化影响；什么证据会改变判断：多源交叉的出货量预测、厂商产能分配与交付数据。</p>
+<h3 id="_13">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：11 月中旬 AI 硬件集中发布与财报翻倍的同时，厂商跑分宣称与 HBM 供应约束出现明显张力：跑分未必等于已证实领先，收入未必等于广泛终端需求，规格也未必由架构决定。</li>
+<li><strong>需要</strong>：需要在采购、选型与路线图判断前，把三类主张分开验证：厂商跑分是否经认证或对等复核、量产规格是否真实变化及其原因、收入是否来自可复制需求而非配额出货。</li>
+<li><strong>方案</strong>：采用分级打折与条件判定：C07 暂列为有公开基线、可检验的待验证宣称，C08 与 C09 暂不作为选型依据；供应约束按真实约束处理，但规格下调的因果归属暂不成立；需求结论收窄为已实现收入与交付事实，待订单与使用数据补齐后再作放量判断。</li>
+<li><strong>预演</strong>：若 MLPerf 提交或对等复核证实 C07，则 MI455X 在该负载上的领先可进入选型依据；若官方规格说明或拆解证实 Rubin 确以 7 颗 HBM4 出货且与 HBM 采购缺口量化对应，则产能决定规格的链条成立；若订单结构显示重复采购与广泛客户，则需求加速判断可恢复。反之，若复核否定或规格未变，则相应主张应下调。</li>
+<li><strong>行动</strong>：
+   - 核查 MLPerf 认证提交与第三方对等配置复测：确认 MI455X 在 DeepSeek-R1 上相对 Vera Rubin 的结果是否提交 MLPerf 或被独立复现 <a href="https://aifrontierpost.com/articles/amd-instinct-mi450x-288gb-hbm4-helios/">S06</a>
+     时间：2026 年 11 月下旬至 2027 年第一季度，视 MLPerf 提交周期而定；指标：对等配置下 DeepSeek-R1 的 tokens/s/GPU 及与 Vera Rubin 已公布 MLPerf 结果的相对幅度；基线：AMD 自测 21,333 tokens/s/GPU、比 Vera Rubin 高 30%（C07）。
+     停止/成功条件：出现 MLPerf 认证提交记录或第三方对等复现结果时停止并据此判定；若 2027 年第一季度末仍无提交或复现，则 C07 维持待验证状态；阈值来源：证据所给（C07 的自测数值与比较基线）；判定标准为分析者建议：以认证提交或对等复现为准。
+   - 核验量产 Rubin 的 HBM 配置与规格变化原因：核对官方规格说明、产品简报修订或独立拆解 <a href="https://www.techrepublic.com/article/news-nvidia-revenue-doubles-ai-demand/">S02</a> <a href="https://civl.com/news/story/supply-bottlenecks-delay-nvidia-s-next-ai-chip-production-to-first-half-of-2027-c528b274">S03</a> <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">S04</a>
+     时间：2026 年 11 月下旬至 2027 年上半年量产窗口；指标：量产版 Rubin 的 HBM 颗数、显存容量与带宽；基线：公布规格 8 颗 HBM4、288GB、22TB/s（C04 对照的公布值）。
+     停止/成功条件：官方确认规格不变或变更、或独立拆解证实配置时停止；若无官方或拆解证据，则不作因果判定；阈值来源：证据所给（C04 的约 250GB/19.2TB/s 爆料值与公布值对照）；因果判定标准为分析者建议。
+   - 区分需求与配额出货：核查英伟达后续财报与披露中的订单积压、客户结构、重复采购率或交付后使用数据 <a href="https://www.techrepublic.com/article/news-nvidia-revenue-doubles-ai-demand/">S02</a>
+     时间：2027 财年 Q4 财报及后续季度披露；指标：订单积压变化、客户集中度、重复采购率及 Q4 实际营收与 1300 亿美元指引的对比；基线：2027 财年 Q3 营收 1158 亿美元、数据中心 1076 亿美元、Rubin 首季近 200 亿美元、Q4 指引 1300 亿美元（C02）。
+     停止/成功条件：披露数据足以区分广泛终端需求与优先配额出货时停止；若仍无结构数据，则需求加速判断维持收窄状态；阈值来源：证据所给（C02 的财报与指引数值）；所需结构数据口径为分析者建议。
+   - 跟踪 HBM 与先进封装约束的实际演变：核查 SK 海力士、美光的产能售罄口径与先进封装交期变化 <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">S05</a>
+     时间：2026 年 11 月下旬至 2027 年上半年；指标：HBM 产能售罄年限、客户订货满足率、先进封装交期周数；基线：SK 海力士 DRAM 与 HBM 产能基本售罄至 2029 年、美光 2026 年 HBM4 售罄且客户仅获 60%–70% 订货量、先进封装交期 52 周（C05）。
+     停止/成功条件：出现官方产能扩产、交期明显缩短或订货满足率回升的披露时重新评估；若口径不变，则约束判断维持；阈值来源：证据所给（C05 的售罄与交期数值）。</li>
+</ol>
+<h3 id="_14">证据账本</h3>
+<ul>
+<li><strong>C01 / fact / supported</strong>：英伟达在SC26（2026年11月16日）发布Rubin HPC GPU，单卡超50,000个CUDA核心、第七代NVLink、稀疏数据加速，面向科学仿真与数据分析，预计2028年上市，但未公布显存、带宽、功耗与FP64峰值。 <a href="https://www.hpcwire.com/bigdatawire/this-just-in/nvidia-announces-rubin-hpc-a-new-gpu-to-accelerate-agents-for-science-engineering-and-analytics/">S01</a></li>
+<li><strong>C02 / fact / supported</strong>：英伟达2027财年Q3（2026年11月17日发布）营收1158亿美元，同比增长103%；数据中心收入1076亿美元，同比增长110%；Vera Rubin首季量产出货收入近200亿美元，Q4营收指引1300亿美元。 <a href="https://www.techrepublic.com/article/news-nvidia-revenue-doubles-ai-demand/">S02</a></li>
+<li><strong>C03 / fact / conflicting</strong>：供应链消息称Vera Rubin量产推迟至2027年上半年，但英伟达官方未确认延迟，且财报同时称Rubin已出货并实现近200亿美元首季收入；“推迟”与“已出货爬坡”口径不一致。 <a href="https://www.techrepublic.com/article/news-nvidia-revenue-doubles-ai-demand/">S02</a> <a href="https://civl.com/news/story/supply-bottlenecks-delay-nvidia-s-next-ai-chip-production-to-first-half-of-2027-c528b274">S03</a></li>
+<li><strong>C04 / fact / preliminary</strong>：量产版Rubin GPU被曝以7颗而非公布的8颗HBM4出货，单卡显存约250GB、带宽19.2TB/s，低于公布的288GB/22TB/s；Rubin Ultra主流型号据报将进一步缩至192GB。 <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">S04</a></li>
+<li><strong>C05 / fact / preliminary</strong>：HBM与先进封装供应极度紧张：SK海力士DRAM与HBM产能已基本售罄至2029年，美光2026年HBM4产量全部售罄、客户仅获得60%-70%订货量，先进封装交期已拉长至52周。 <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">S05</a></li>
+<li><strong>C06 / fact / supported</strong>：AMD于2026年11月12日发布Instinct MI450X，288GB HBM4，与旗舰MI455X算力、带宽与互连相同，仅显存容量更小；未公布MI450X价格与发货时间。 <a href="https://aifrontierpost.com/articles/amd-instinct-mi450x-288gb-hbm4-helios/">S06</a></li>
+<li><strong>C07 / source_statement / supported</strong>：AMD称MI455X在DeepSeek-R1上达21,333 tokens/s/GPU、比英伟达Vera Rubin已公布MLPerf结果高30%，但该数据为AMD自测而非MLPerf认证提交，不能直接视为经认证的性能领先。 <a href="https://aifrontierpost.com/articles/amd-instinct-mi450x-288gb-hbm4-helios/">S06</a></li>
+<li><strong>C08 / fact / conflicting</strong>：AMD第六代EPYC Venice已于2026年11月10日全面上市，旗舰EPYC 9996为256核512线程、600W，Meta为首发客户；但AMD宣称的3.7倍于英伟达Vera的性能基于对竞品分数的内部估算且为512核对176核对比，Phoronix独立测试仅约1.18倍。 <a href="https://posthypetech.com/posts/amd-venice-3-7x-nvidia-vera/">S07</a></li>
+<li><strong>C09 / source_statement / preliminary</strong>：英特尔在SC26发布推理GPU D270（Xe3P，160GB LPDDR5X，350W），称金融FP64负载比英伟达RTX PRO 6000 Blackwell快1.92-5.9倍，但为英特尔自测预生产芯片、非对等系统配置；客户已在测试，2027年量产，未公布价格。 <a href="https://www.techspot.com/community/topics/intel-says-its-graphics-free-d270-gpu-beats-nvidias-rtx-pro-6000-by-up-to-5-9x-in-benchmarks.299527/">S08</a></li>
+<li><strong>C10 / fact / supported</strong>：高通Dragonfly AI200机架级推理系统（每卡768GB LPDDR）已可通过Cirrascale云向特定客户开放评估；英伟达RTX Spark紧凑台式机11月18日开售，最高128GB统一内存，主打本地智能体与创作AI。 <a href="http://dev.to/ganesh_sivakumar_359edfcd/ai-hardware-is-splitting-into-specialties-4m1p">S09</a> <a href="https://explainx.ai/blog/nvidia-rtx-spark-compact-desktops-shipping-november-2026">S10</a></li>
+<li><strong>C11 / fact / supported</strong>：Rockwell Automation于2026年11月17日发布两款搭载英伟达GPU的工业边缘AI电脑EdgeAI 4000与EdgeAI 2000，面向产线旁机器视觉、预测性维护与小语言模型；未公布价格、订货与发货时间及TOPS数据。 <a href="https://www.plcdcstech.com/rockwell-nvidia-gpu-industrial-pcs-6300b-sb1-edgeai/">S11</a></li>
+<li><strong>C12 / fact / preliminary</strong>：消费级AI眼镜密集推进：Warby Parker首款智能眼镜11月12日开启预订、预计年末假日季交付；Rokid公布49克双目Micro LED AI眼镜；北京出台智能眼镜消费补贴（单件最高500元）；三星AI眼镜定于12月中旬在韩国与美国首发。 <a href="https://www.cnblogs.com/jikemijing/p/23582511">S12</a></li>
+<li><strong>C13 / source_statement / unverified</strong>：华为云定于2026年11月16日发布CloudRobo-WM1.2，号称首个昇腾原生世界模型；同期报道称华为昇腾在中国AI芯片市场份额约28%、英伟达约34%，但该份额未经独立审计，且华为HBM供应仍是主要瓶颈。 <a href="https://pulseaugur.com/zh-cn/cluster/355561-huawei-cloud-to-launch-first-ascend-native-world-model">S13</a></li>
+<li><strong>C14 / forecast / preliminary</strong>：五大厂商AI芯片路线图均改为一年一代，2027年将是GPU与定制ASIC同代放量之年，超大规模定制ASIC出货量预计约1310万颗，约为英伟达GPU的1.4倍。 <a href="https://toalpha.tw/reports/toalpha-ai-chip-roadmaps-20261116-en.pdf">S14</a></li>
+<li><strong>C15 / inference / preliminary</strong>：综合多源判断：HBM供应与先进封装交期正在实质决定高端AI芯片的出货规格与量产节奏，而非仅是成本因素；厂商自测跑分在本窗口内多次出现，需独立复核后才能作为选型依据。 <a href="https://civl.com/news/story/supply-bottlenecks-delay-nvidia-s-next-ai-chip-production-to-first-half-of-2027-c528b274">S03</a> <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">S04</a> <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">S05</a> <a href="https://aifrontierpost.com/articles/amd-instinct-mi450x-288gb-hbm4-helios/">S06</a> <a href="https://posthypetech.com/posts/amd-venice-3-7x-nvidia-vera/">S07</a> <a href="https://www.techspot.com/community/topics/intel-says-its-graphics-free-d270-gpu-beats-nvidias-rtx-pro-6000-by-up-to-5-9x-in-benchmarks.299527/">S08</a></li>
+</ul>
+<p><strong>S01</strong> <a href="https://www.hpcwire.com/bigdatawire/this-just-in/nvidia-announces-rubin-hpc-a-new-gpu-to-accelerate-agents-for-science-engineering-and-analytics/">Nvidia Announces Rubin HPC, a New GPU to Accelerate Agents for Science, Engineering, and Analytics</a> · HPCWire
+- 发布：2026-11-16；事件：2026-11-16；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：SC26发布与规格段。
+- 原文支持：英伟达在SC26发布Rubin HPC GPU，单卡超50,000个CUDA核心、第七代NVLink、稀疏数据加速，面向科学仿真与数据分析，预计2028年上市；未公布显存、带宽、功耗与FP64峰值。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文；缺失的关键规格未在材料中给出，不得补推。</p>
+<p><strong>S02</strong> <a href="https://www.techrepublic.com/article/news-nvidia-revenue-doubles-ai-demand/">Nvidia Revenue Doubles on AI Demand</a> · TechRepublic
+- 发布：2026-11-17；事件：2026-11-17；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：2027财年Q3财报段。
+- 原文支持：英伟达2027财年Q3营收1158亿美元，同比增长103%；数据中心收入1076亿美元，同比增长110%；Vera Rubin首季量产出货收入近200亿美元，为公司史上最快产品爬坡；Q4营收指引1300亿美元。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文或财报原件；“史上最快爬坡”为公司口径。</p>
+<p><strong>S03</strong> <a href="https://civl.com/news/story/supply-bottlenecks-delay-nvidia-s-next-ai-chip-production-to-first-half-of-2027-c528b274">Supply Bottlenecks Delay Nvidia's Next AI Chip Production to First Half of 2027</a> · CIVL
+- 发布：2026-11-16；事件：2026-11-16；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：供应链消息与延迟段。
+- 原文支持：供应链消息称受HBM4短缺与主板翘曲影响，英伟达Vera Rubin量产推迟至2027年上半年（原目标2026年下半年），英伟达将优先出货GB300服务器过渡；英伟达官方未确认延迟报道。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文；延迟说法为供应链消息，非官方确认，与财报出货口径存在张力，需以conflicting处理。</p>
+<p><strong>S04</strong> <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">SK Hynix 5.4 Trillion Won Capex</a> · The Information Machine
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：量产版Rubin HBM配置段。
+- 原文支持：量产版Rubin GPU被曝以7颗而非公布的8颗HBM4出货，单卡显存约250GB、带宽19.2TB/s，低于公布的288GB/22TB/s；Rubin Ultra主流型号据报将进一步缩至192GB，HBM供应正在决定芯片规格。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文；“被曝/据报”为单源爆料性质，未见官方确认，作preliminary处理。</p>
+<p><strong>S05</strong> <a href="https://theinfomachine.fyi/story/sk-hynix-54-trillion-won-capex-9977">SK Hynix 5.4 Trillion Won Capex</a> · The Information Machine
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：HBM产能与交期段。
+- 原文支持：SK海力士向投资者表示其DRAM与HBM产能已基本售罄至2029年；美光2026年HBM4产量全部售罄，客户仅获得60%-70%的订货量；先进封装交期已拉长至52周。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文或投资者材料原件；售罄口径为厂商向投资者表述，未见独立审计。</p>
+<p><strong>S06</strong> <a href="https://aifrontierpost.com/articles/amd-instinct-mi450x-288gb-hbm4-helios/">AMD Instinct MI450X 288GB HBM4 Helios</a> · AI Frontier Post
+- 发布：2026-11-12；事件：2026-11-12；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：MI450X发布与MI455X对比段。
+- 原文支持：AMD于11月12日发布Instinct MI450X，288GB HBM4，与旗舰MI455X算力、带宽与互连相同，仅显存容量更小；并称MI455X在DeepSeek-R1上达21,333 tokens/s/GPU，比英伟达Vera Rubin已公布MLPerf结果高30%，但该数据为AMD自测而非MLPerf认证提交，且未公布MI450X价格与发货时间。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文；30%领先为AMD自测，未经MLPerf认证；价格与发货时间缺失。</p>
+<p><strong>S07</strong> <a href="https://posthypetech.com/posts/amd-venice-3-7x-nvidia-vera/">AMD Venice 3.7x Nvidia Vera</a> · Post-Hype Tech
+- 发布：2026-11-13；事件：2026-11-10；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：EPYC Venice上市与性能宣称段。
+- 原文支持：AMD第六代EPYC Venice（Zen 6，台积电2nm）于11月10日全面上市，旗舰EPYC 9996为256核512线程、600W，Meta为首发客户；但AMD宣称的3.7倍于英伟达Vera的性能基于对竞品分数的内部估算且为512核对176核对比，Phoronix独立测试仅约1.18倍。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文或Phoronix测试原件；3.7倍与1.18倍口径不同（非对等对比 vs 独立测试），作conflicting处理。</p>
+<p><strong>S08</strong> <a href="https://www.techspot.com/community/topics/intel-says-its-graphics-free-d270-gpu-beats-nvidias-rtx-pro-6000-by-up-to-5-9x-in-benchmarks.299527/">Intel Says Its Graphics-Free D270 GPU Beats Nvidia's RTX PRO 6000 by Up to 5.9x in Benchmarks</a> · TechSpot
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：D270发布与自测说明段。
+- 原文支持：英特尔在SC26发布推理GPU D270（Xe3P架构，160GB LPDDR5X，350W，合作伙伴板卡可扩至480GB），称金融FP64负载比英伟达RTX PRO 6000 Blackwell快1.92-5.9倍，但为英特尔自测预生产芯片、非对等系统配置，且在AI测试中仅称单模型12%领先；客户已在测试，2027年量产，未公布价格。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文；性能宣称为厂商自测预生产芯片、非对等配置，未经独立复核，价格缺失。</p>
+<p><strong>S09</strong> <a href="http://dev.to/ganesh_sivakumar_359edfcd/ai-hardware-is-splitting-into-specialties-4m1p">AI Hardware Is Splitting Into Specialties</a> · DEV Community
+- 发布：2026-11-17；事件：2026-11-17；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：Dragonfly AI200与RTX Spark段。
+- 原文支持：高通Dragonfly AI200机架级推理系统（每卡768GB LPDDR内存）已可通过Cirrascale云向特定客户开放评估，可先跑自有模型再决定采购；英伟达RTX Spark紧凑台式机（华硕、戴尔、微星）11月18日开售，最高128GB统一内存，主打本地智能体与创作AI。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文；Dragonfly为特定客户评估开放，非全面上市；未见独立性能数据。</p>
+<p><strong>S10</strong> <a href="https://explainx.ai/blog/nvidia-rtx-spark-compact-desktops-shipping-november-2026">Nvidia RTX Spark Compact Desktops Shipping November 2026</a> · ExplainX
+- 发布：2026-11-18；事件：2026-11-18；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：开售与配置段。
+- 原文支持：英伟达RTX Spark紧凑台式机11月18日开售（华硕、戴尔、微星，宏碁、技嘉、惠普随后），20核Grace CPU + Blackwell RTX（6144 CUDA核心），最高128GB统一内存，定位本地智能体与创意AI的常驻桌面机。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文；价格与具体型号配置未在材料中给出。</p>
+<p><strong>S11</strong> <a href="https://www.plcdcstech.com/rockwell-nvidia-gpu-industrial-pcs-6300b-sb1-edgeai/">Rockwell Nvidia GPU Industrial PCs 6300B-SB1 EdgeAI</a> · PLCDCS Tech
+- 发布：2026-11-17；事件：2026-11-17；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：EdgeAI发布段。
+- 原文支持：Rockwell Automation 11月17日发布两款搭载英伟达GPU的工业边缘AI电脑：6300B-SB1 EdgeAI 4000（RTX PRO 4000 Blackwell）与EdgeAI 2000（RTX 2000E Ada），面向产线旁的机器视觉、预测性维护与小语言模型；未公布价格、订货与发货时间及TOPS数据。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文；价格、订货、发货时间与TOPS数据均缺失。</p>
+<p><strong>S12</strong> <a href="https://www.cnblogs.com/jikemijing/p/23582511">智能眼镜相关报道</a> · 极刻觅镜（cnblogs）
+- 发布：2026-11-12；事件：2026-11-12；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：智能眼镜预订与补贴段。
+- 原文支持：Warby Parker首款智能眼镜（与Google合作、基于Android XR）11月12日开启预订，预计年末假日季交付；同期Rokid公布49克双目Micro LED AI眼镜，北京出台智能眼镜消费补贴（单件最高500元），三星AI眼镜定于12月中旬在韩国与美国首发。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文；Rokid与三星的具体上市时间、价格与销量未在材料中给出；三星首发为定于，非已发生。</p>
+<p><strong>S13</strong> <a href="https://pulseaugur.com/zh-cn/cluster/355561-huawei-cloud-to-launch-first-ascend-native-world-model">Huawei Cloud to Launch First Ascend-Native World Model</a> · PulseAugur
+- 发布：2026-11-16；事件：2026-11-16；查阅：2026-11-22。
+- 来源族：industry_press；读取：relevant_text；定位：正文：CloudRobo-WM1.2与市场份额段。
+- 原文支持：华为云定于11月16日发布CloudRobo-WM1.2，号称首个昇腾原生世界模型；同期报道称华为昇腾在中国AI芯片市场份额约28%、英伟达约34%（未经独立审计），华为HBM供应仍是主要瓶颈。
+- 限制：仅依据提供的OSINT摘要，未直接查阅原文全文；市场份额未经独立审计，“首个”与“号称”均为厂商/报道口径，未见独立验证。</p>
+<p><strong>S14</strong> <a href="https://toalpha.tw/reports/toalpha-ai-chip-roadmaps-20261116-en.pdf">ToAlpha AI Chip Roadmaps 20261116</a> · ToAlpha Industry Research
+- 发布：2026-11-16；事件：2026-11-16；查阅：2026-11-22。
+- 来源族：industry_research；读取：relevant_text；定位：正文：五大厂商路线图与2027年展望段。
+- 原文支持：五大厂商AI芯片路线图（截至11月16日）均改为一年一代：英伟达Rubin Ultra定于2027年、Feynman 2028年；AMD MI500定于2027年、MI600 2028年；谷歌第八代TPU拆分为训练用8t与推理用8i；2027年将是GPU与定制ASIC同代放量之年，超大规模定制ASIC出货量预计约1310万颗，约为英伟达GPU的1.4倍。
+- 限制：仅依据提供的OSINT摘要，未直接查阅报告全文；2027年出货量与节奏为研究机构预测，非已发生事实，作forecast处理。</p>
+<p>检索缺口：
+- 搜索日志提及的Q.ANT光子NPU与Penguin光子内存在本批OSINT材料中无对应关键事实，未纳入账本。
+- Rubin HPC的关键规格（显存、带宽、功耗、FP64峰值）未公布，无法核验其定位与竞争力。
+- MI450X、英特尔D270、Rockwell EdgeAI的价格、订货与发货时间缺失，无法判断可采购性与交付节奏。
+- AMD MI455X的30%领先、EPYC Venice的3.7倍、英特尔D270的1.92-5.9倍均无独立第三方复核或MLPerf认证提交记录。
+- 华为昇腾28%与英伟达34%的中国市场份额未经独立审计，HBM供应瓶颈的具体影响程度未量化。
+- 高通Dragonfly AI200仅为特定客户云评估开放，无公开性能、价格与全面上市时间；智能眼镜的实际销量与交付数据缺失。
+- 2027年定制ASIC约1310万颗出货量预测仅为单一研究机构口径，未见多源交叉验证。</p>
+<p>检索日志：AI hardware GPU AI chip news November 2026（discovery）；Nvidia AMD AI chip launch November 2026（discovery）；AI硬件 GPU AI芯片 最新发布 2026年11月（discovery）；英伟达 AMD AI芯片 新品 2026年11月（discovery）；Nvidia Vera Rubin delay full production 2027 November 2026（verification）；Intel D270 GPU SC26 November 2026 Qualcomm Dragonfly AI200（discovery）；智能眼镜 AI硬件 新品发布 2026年11月（discovery）；AI hardware failure delay shortage HBM memory November 2026（counterevidence）；Nvidia earnings November 17 2026 results Rubin（verification）；Nvidia Rubin HPC announced November 16 2026 SC26 50000 CUDA cores（verification）；华为 昇腾 AI芯片 2026年11月 进展（discovery）；AMD EPYC Venice launch November 10 2026 shipping（counterevidence）。</p>
+<h2 id="_15">四、具身智能</h2>
+<p><strong>关键议题</strong>：2026年11月16日至22日窗口内，人形机器人产业在标准制定、芯片厂验证与大额订单上释放加速产业化信号，但技术成熟度、交付能力与企业资金面仍存在显著落差。</p>
+<p>选题依据：窗口内集中出现工信部五项人形机器人行业标准、波士顿动力Atlas进入芯片厂验证、400台U1 Pro订单等多项产业化标志性事件，同时伴随交付预期大幅下调、欠薪与Gartner成熟度质疑等强反证，适合以韦青式多视角方法检验“产业化拐点”这一议题。</p>
+<p><strong>当前判断</strong>：在2026年11月16日至22日窗口内证据下，最经得起检验的判断是：人形机器人产业化拐点论据不足，交付能力与投产仍是主要瓶颈。工信部五项标准发布与Atlas进入芯片厂验证计划表明产业化准备期在加速，但不能据此认定拐点临近；该结论是否定性判断，不证明产业化长期不会出现拐点。 <a href="https://www.itechpost.com/articles/237816/20261117/eric-trump-backed-foundation-future-industries-faces-collapse-after-missing-employee-payroll.htm">S8</a> <a href="https://www.scienceanddiscovery.com/technology-and-ai/humanoid-robots-in-factories-why-the-promise-still-outruns-the-hardware">S9</a> <a href="https://www.10100.com/article/156679839">S10</a> <a href="https://www.yanbaoke.com/info/Xf3QbxP45C2Tj2hi9TBkFu">S6</a></p>
+<p>优选：V2；置信度：medium。V2的核心数字直接指向交付与投产环节，且经质询未被推翻，V1已让步缩小主张；但V2全部依据均为preliminary二手转述，Gartner评估方法与1.64%样本口径缺失，无窗口内量产交付的第三方独立核验数据，故不能为high。
+成立条件：仅限窗口内提供的证据；Atlas现场测试、400台U1 Pro年内交付与Phantom MKII投产均尚未兑现；若出现经第三方独立核验的批量交付、投产比例上升或独立复现的技术证据，判断应相应修正。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_16">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V1</strong>（乐观情景分析者；以产业化信号为主要依据的乐观解读，强调标准发布、大额订单与头部厂商场景验证的叠加意义。）：窗口内标准、订单与芯片厂验证三线并进，人形机器人产业化拐点临近：规则层有了国家标准，场景层有了芯片厂与汽车展厅的真实订单，技术层有了可演示的产品。
+- 限定：主张限于“拐点临近”而非“拐点已到”或“量产已成”；置信度为中等偏低。C1、C2、C8为supported，C7与C14为preliminary；Atlas现场测试与U1 Pro年内交付均尚未在窗口内兑现，结论依赖于这些计划的后续执行。
+- 最强反证：最强反证是交付与投产落差：优必选U1发布会当日订单13,361台，但年内交付预期已从力争万台以上下调至1,500至2,000台，订单与交付相差约9倍，瓶颈在仿生头部手工装配与硅胶皮肤良品率（C11）；Gartner评估认为技术仍不成熟、能走出概念验证阶段的公司不足100家，仅1.64%受访企业实现机器人实际投产部署（C10）；综合推断C12指出订单与宣传热度明显超前于实际交付与投产能力。若400台订单同样无法按期交付、或Atlas的芯片厂测试停留在试点而未扩展，则“拐点临近”的判断即被削弱，窗口内信号更宜解读为产业化准备期的加速而非量产拐点本身。 <a href="https://humanoid.guide/china-issues-five-humanoid-robot-standards-covering-testing/">S1</a> <a href="https://www.mt.co.kr/index.php/en/industry/2026/11/18/2026111809042391327">S2</a> <a href="https://www.yanbaoke.com/info/Xf3QbxP45C2Tj2hi9TBkFu">S6</a> <a href="https://www.t-mobile.com/benefits/las-vegas-grand-prix?asset_id=ADVOCACY_205_6740d3ef73d62d2a492a28eb&amp;cpost_id=674115eedef1dd0180bd35d2&amp;post_id=100006721844172&amp;sn_type=TWITTER&amp;user_id=63c847322932ad4f55655eee">S7</a></p>
+<p><strong>观点 V2</strong>（谨慎情景分析者；以反证为主要依据的谨慎解读，强调交付落差、投产比例与企业资金面，质疑窗口内利好能否转化为量产。）：技术成熟度与交付能力仍是瓶颈：订单与交付相差约9倍、仅1.64%企业实现投产、发布新品的公司同时欠薪，热度超前于现实，拐点论据不足。
+- 限定：范围限定于2026年11月16日至22日窗口内提供的证据与披露；结论为谨慎解读而非确定性预测，置信度中等偏低，因关键证据多为二手转述与初步状态。若后续出现经独立核验的批量交付、投产比例上升或资金面改善证据，本结论应相应修正。
+- 最强反证：最强反证来自产业化信号：工信部发布五项人形机器人行业标准、Atlas进入芯片厂验证、永达汽车采购400台U1 Pro、Figure 03在F1大奖赛现场展示，以及ReLoco与Phantom MKII的技术进展。但这些反证多为标准发布、订单签约、计划测试与受控演示：Atlas现场测试计划于2027年初才开始，400台订单的年内交付仍待兑现，U1的9倍落差本身说明订单不等于交付；因此它们能证明产业化进程在推进，尚不足以反驳交付与投产仍是当前瓶颈的判断。 <a href="https://www.itechpost.com/articles/237816/20261117/eric-trump-backed-foundation-future-industries-faces-collapse-after-missing-employee-payroll.htm">S8</a> <a href="https://www.scienceanddiscovery.com/technology-and-ai/humanoid-robots-in-factories-why-the-promise-still-outruns-the-hardware">S9</a> <a href="https://www.10100.com/article/156679839">S10</a> <a href="https://www.yanbaoke.com/info/Xf3QbxP45C2Tj2hi9TBkFu">S6</a></p>
+<p><strong>观点 V3</strong>（技术能力进展观察者；以技术论文与产品参数为主要依据的中立技术解读，区分受控验证与量产通用性。）：运动控制与任务学习效率取得可记录的进展（ReLoco统一行走与跌倒恢复、Phantom MKII负重与演示学习效率），但多为论文仿真、真机受控验证或厂商宣称，尚未证明高强度量产环境下的通用性。
+- 限定：对“取得可记录进展”的判断为中等置信度；对“尚未证明高强度量产环境下的通用性”的判断为较高置信度。结论仅限2026年11月16日至22日窗口内的上述三项证据，不扩展为对整个人形机器人行业的成熟度判定。
+- 最强反证：最强反证来自证据自身的性质：ReLoco的核心高成功率来自仿真，真机验证仅为单台64.5公斤平台的受控演示，且论文未经同行评议，仿真到量产的泛化程度未知；Phantom MKII的关键效率数字（约60次演示学会一项任务）与性能参数均出自厂商发布，无独立实测佐证，且其投产时间在2027年初，尚未发生。若后续独立测试显示仿真成功率无法迁移、演示学习仅适用于 narrow 任务或投产延期，则“进展可记录但通用性未证”的后半句成立、前半句的实质意义也需下调。 <a href="https://www.fastcompany.com/91643258/foundation-future-industries-humanoid-robot-war?utm_medium=social&amp;utm_source=linkedin&amp;trk=organization_guest_main-feed-card-text">S4</a> <a href="https://civl.com/news/story/reloco-policy-enables-humanoid-robot-to-walk-and-recover-from-falls-adfcca28">S5</a></p>
+<h3 id="_17">少数意见与不确定性</h3>
+<p>少数意见：
+- V1修订后的洞察仍成立：在C1、C2支持下，规则制定与跨行业场景验证并行可视为产业化准备期加速，适用条件是只作准备期判断、不升级为拐点临近。
+- V3的洞察仍有价值：ReLoco的单一策略方法与仿真数字是可核查的公开记录，独立复现的分界线为后续检验提供了明确标准，适用条件是复现前不称实质性进展。</p>
+<p>不确定性及改变判断的条件：
+- 400台U1 Pro是否计入U1年内1500至2000台交付上限、是否按期交付并经第三方独立核验。
+- 仿生头部手工装配与硅胶皮肤良品率瓶颈是否改善，有无可核查的产能爬坡证据。
+- Atlas是否于2027年初按期在格芯主要工厂启动现场测试并扩展范围。
+- Gartner评估的具体报告、方法与1.64%投产数据的样本口径是什么。
+- ReLoco在天工3.0之外平台、非预设任务下的独立复现结果，以及Phantom MKII约60次演示学习任务的宽度与独立实测结果。</p>
+<h3 id="_18">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：窗口内同时出现标准发布、芯片厂验证与大额订单等加速信号，但优必选U1订单与交付相差约9倍、仅1.64%企业实现投产，信号与交付现实之间存在明显落差。</li>
+<li><strong>需要</strong>：需要在下一检验点区分“准备期加速”与“量产拐点”，避免把签约、标准发布与计划测试误读为已兑现的交付与投产能力。</li>
+<li><strong>方案</strong>：以400台U1 Pro年内交付、Atlas 2027年初现场测试、Gartner口径核验与ReLoco/Phantom独立复现四项可验证节点作为检验清单，逐项核对后再作拐点判断。</li>
+<li><strong>预演</strong>：若400台按期交付且经独立来源证实、Atlas按期启动测试，准备期加速的判断可保留并考虑上调；若400台未按期交付或Atlas延期，且无独立复现证据，则拐点论据不足的判断继续成立，窗口内利好应仍解读为准备期信号而非量产拐点。</li>
+<li><strong>行动</strong>：
+   - 跟踪核查400台U1 Pro年内实际交付数量与独立来源证实情况 <a href="https://www.yanbaoke.com/info/Xf3QbxP45C2Tj2hi9TBkFu">S6</a> <a href="https://www.10100.com/article/156679839">S10</a> <a href="https://www.scienceanddiscovery.com/technology-and-ai/humanoid-robots-in-factories-why-the-promise-still-outruns-the-hardware">S9</a>
+     时间：2026年12月31日前交付期满，2027年1月完成核查；指标：实际交付台数、交付时间、有无企业官方或第三方披露佐证；基线：C7订单400台、金额超6500万元；C11年内交付预期1500至2000台、发布会订单13361台。
+     停止/成功条件：交付400台且有独立来源证实则记为兑现，继续检验可重复性；未按期交付则停止以该订单支持拐点主张；阈值来源：证据所给：400台为C7订单数，1500至2000台为C11已下调预期。
+   - 跟踪Atlas是否于2027年初在格芯主要工厂启动现场测试及测试范围 <a href="https://www.mt.co.kr/index.php/en/industry/2026/11/18/2026111809042391327">S2</a>
+     时间：2027年第一季度；指标：是否按期启动、测试工厂数量、测试时长与扩展计划；基线：C2合作公告与C3计划于2027年初开始现场测试。
+     停止/成功条件：按期启动则记为验证推进；未启动或仅停留于公告则不计为场景验证证据；阈值来源：证据所给：C3的2027年初测试计划。
+   - 核验Gartner评估方法与1.64%投产数据的样本口径，并寻找窗口内量产交付的第三方独立数据 <a href="https://www.scienceanddiscovery.com/technology-and-ai/humanoid-robots-in-factories-why-the-promise-still-outruns-the-hardware">S9</a> <a href="https://www.yanbaoke.com/info/Xf3QbxP45C2Tj2hi9TBkFu">S6</a> <a href="https://www.10100.com/article/156679839">S10</a>
+     时间：下一报告窗口内；指标：Gartner报告名称、评估方法、样本量与口径；第三方交付统计是否存在；基线：C10的1.64%投产比例与不足100家走出概念验证阶段。
+     停止/成功条件：取得方法与样本口径或第三方交付数据则更新判断；仍缺失则继续标注该证据为preliminary，不升级置信度；阈值来源：证据所给：1.64%为C10所载数据。
+   - 检验ReLoco在另一平台或非预设任务下的独立复现，以及Phantom MKII的独立实测 <a href="https://www.fastcompany.com/91643258/foundation-future-industries-humanoid-robot-war?utm_medium=social&amp;utm_source=linkedin&amp;trk=organization_guest_main-feed-card-text">S4</a> <a href="https://civl.com/news/story/reloco-policy-enables-humanoid-robot-to-walk-and-recover-from-falls-adfcca28">S5</a>
+     时间：2027年上半年；指标：独立第三方复现的起身与抗推恢复结果、任务宽度、失败模式；Phantom MKII负重、续航与演示学习次数的独立测试结果；基线：C6仿真起身成功率96.80%、抗推恢复96.96%，单台天工3.0验证；C5约60次演示、91公斤负重、6小时续航。
+     停止/成功条件：至少一项独立复现方向一致且报告边界则可保留为可记录进展；无法复现则降级为未经复现的预印本报告或厂商公告；阈值来源：证据所给：96.80%、96.96%与约60次演示为C5、C6所载数字；分界线为分析者建议。</li>
+</ol>
+<h3 id="_19">证据账本</h3>
+<ul>
+<li><strong>C1 / fact / supported</strong>：中国工信部2026年11月16日发布第30号公告，批准五项人形机器人行业标准（SJ/T 12353—2026至SJ/T 12357—2026），覆盖训练场地、训练数据管理、智能能力L0-L5六级分级、电驱动一体关节与灵巧手，发布即生效。 <a href="https://humanoid.guide/china-issues-five-humanoid-robot-standards-covering-testing/">S1</a></li>
+<li><strong>C2 / fact / supported</strong>：波士顿动力2026年11月17日宣布与GlobalFoundries合作，格芯成为汽车业之外首个验证Atlas的客户、首家测试人形机器人的芯片制造商；Spot同步扩大部署至纽约、佛蒙特、德累斯顿、新加坡工厂。 <a href="https://www.mt.co.kr/index.php/en/industry/2026/11/18/2026111809042391327">S2</a></li>
+<li><strong>C3 / forecast / preliminary</strong>：Atlas将于2027年初在格芯主要工厂开始现场测试。 <a href="https://www.mt.co.kr/index.php/en/industry/2026/11/18/2026111809042391327">S2</a></li>
+<li><strong>C4 / fact / supported</strong>：151台人形机器人2026年11月17日在深圳同步舞蹈，创下吉尼斯世界纪录（同时跳舞的人形机器人数量最多），参演机型包括20台EngineAI T800、宇树G1与智元X2。 <a href="https://theroboticsmedia.com/article/151-humanoid-robots-guinness-world-record-shenzhen-dance">S3</a></li>
+<li><strong>C5 / source_statement / preliminary</strong>：Foundation发布第二代人形机器人Phantom MKII，行走时可负重约200磅（91公斤）、续航最长6小时，关节防风雨防尘，配套Cortex II系统据称只需约60次演示即可学会一项物理任务。 <a href="https://www.fastcompany.com/91643258/foundation-future-industries-humanoid-robot-war?utm_medium=social&amp;utm_source=linkedin&amp;trk=organization_guest_main-feed-card-text">S4</a></li>
+<li><strong>C6 / source_statement / preliminary</strong>：ReLoco论文提出单一本体感知策略统一人形机器人行走与跌倒恢复，仿真中独立起身成功率96.80%、抗推恢复成功率96.96%，并在64.5公斤的天工3.0真机上无需切换控制器实现行走、奔跑、起身与恢复行走。 <a href="https://civl.com/news/story/reloco-policy-enables-humanoid-robot-to-walk-and-recover-from-falls-adfcca28">S5</a></li>
+<li><strong>C7 / fact / preliminary</strong>：永达汽车与优必选签署战略合作，采购400台U1 Pro超仿生人形机器人，订单金额超6500万元，计划年内交付并部署于汽车经销商展厅。 <a href="https://www.yanbaoke.com/info/Xf3QbxP45C2Tj2hi9TBkFu">S6</a></li>
+<li><strong>C8 / fact / supported</strong>：Figure AI与T-Mobile在2026年11月19日至21日拉斯维加斯F1大奖赛上展示Figure 03人形机器人，内置5G、以T-Mobile网络为主连接，现场自主行走并与观众互动。 <a href="https://www.t-mobile.com/benefits/las-vegas-grand-prix?asset_id=ADVOCACY_205_6740d3ef73d62d2a492a28eb&amp;cpost_id=674115eedef1dd0180bd35d2&amp;post_id=100006721844172&amp;sn_type=TWITTER&amp;user_id=63c847322932ad4f55655eee">S7</a></li>
+<li><strong>C9 / fact / preliminary</strong>：Foundation自2026年10月30日错过发薪日后员工一直未获发薪，CEO曾从公司借款460万美元购房；与此同时韩国Base Group正考虑向其投资1.5亿美元。 <a href="https://www.itechpost.com/articles/237816/20261117/eric-trump-backed-foundation-future-industries-faces-collapse-after-missing-employee-payroll.htm">S8</a></li>
+<li><strong>C10 / source_statement / preliminary</strong>：Gartner评估认为人形机器人技术仍不成熟、远未达到通用性与成本效益预期，能走出概念验证阶段的公司不足100家，部署局限于受控环境；研究机构数据显示仅1.64%受访企业实现机器人实际投产部署。 <a href="https://www.scienceanddiscovery.com/technology-and-ai/humanoid-robots-in-factories-why-the-promise-still-outruns-the-hardware">S9</a></li>
+<li><strong>C11 / fact / preliminary</strong>：优必选U1发布会当日订单13,361台，但年内交付预期已从力争万台以上下调至1,500至2,000台，订单与交付相差约9倍，瓶颈在仿生头部手工装配与硅胶皮肤良品率。 <a href="https://www.10100.com/article/156679839">S10</a></li>
+<li><strong>C12 / inference / preliminary</strong>：窗口内人形机器人领域的订单与宣传热度明显超前于实际交付与投产能力，量产爬坡仍是主要瓶颈。 <a href="https://www.yanbaoke.com/info/Xf3QbxP45C2Tj2hi9TBkFu">S6</a> <a href="https://www.scienceanddiscovery.com/technology-and-ai/humanoid-robots-in-factories-why-the-promise-still-outruns-the-hardware">S9</a> <a href="https://www.10100.com/article/156679839">S10</a></li>
+<li><strong>C13 / forecast / preliminary</strong>：Phantom MKII计划2027年初投产。 <a href="https://www.fastcompany.com/91643258/foundation-future-industries-humanoid-robot-war?utm_medium=social&amp;utm_source=linkedin&amp;trk=organization_guest_main-feed-card-text">S4</a></li>
+<li><strong>C14 / inference / preliminary</strong>：五项行业标准发布与Atlas进入芯片厂验证表明，产业化正从单点产品演示进入规则制定与真实场景验证并行的阶段，但量产与通用性仍待验证。 <a href="https://humanoid.guide/china-issues-five-humanoid-robot-standards-covering-testing/">S1</a> <a href="https://www.mt.co.kr/index.php/en/industry/2026/11/18/2026111809042391327">S2</a> <a href="https://www.t-mobile.com/benefits/las-vegas-grand-prix?asset_id=ADVOCACY_205_6740d3ef73d62d2a492a28eb&amp;cpost_id=674115eedef1dd0180bd35d2&amp;post_id=100006721844172&amp;sn_type=TWITTER&amp;user_id=63c847322932ad4f55655eee">S7</a></li>
+</ul>
+<p><strong>S1</strong> <a href="https://humanoid.guide/china-issues-five-humanoid-robot-standards-covering-testing/">China Issues Five Humanoid Robot Standards Covering Testing</a> · Humanoid Guide
+- 发布：2026-11-16；事件：2026-11-16；查阅：2026-11-22。
+- 来源族：行业媒体；读取：relevant_text；定位：正文：工信部第30号公告，五项标准编号 SJ/T 12353—2026 至 SJ/T 12357—2026 及覆盖范围。
+- 原文支持：工信部2026年11月16日发布五项人形机器人行业标准，覆盖训练场地、训练数据管理、智能能力L0-L5六级分级、电驱动一体关节与灵巧手，发布即生效。
+- 限制：未独立核验原文；发布日期以材料所载事件日期为准。</p>
+<p><strong>S2</strong> <a href="https://www.mt.co.kr/index.php/en/industry/2026/11/18/2026111809042391327">Boston Dynamics Atlas to be tested at GlobalFoundries plants</a> · Maeil Business Newspaper
+- 发布：2026-11-18；事件：2026-11-17；查阅：2026-11-22。
+- 来源族：财经媒体；读取：relevant_text；定位：正文：波士顿动力与GlobalFoundries合作公告，Atlas测试时间与Spot部署范围。
+- 原文支持：波士顿动力2026年11月17日宣布与GlobalFoundries合作，Atlas将于2027年初在格芯主要工厂开始现场测试，格芯成为汽车业之外首个验证Atlas的客户、首家测试人形机器人的芯片制造商；Spot同步扩大部署至纽约、佛蒙特、德累斯顿、新加坡工厂。
+- 限制：未独立核验原文；标题为材料摘要的概括，非原文标题逐字转录；发布日期以材料所载为准。</p>
+<p><strong>S3</strong> <a href="https://theroboticsmedia.com/article/151-humanoid-robots-guinness-world-record-shenzhen-dance">151 humanoid robots Guinness World Record Shenzhen dance</a> · The Robotics Media
+- 发布：2026-11-17；事件：2026-11-17；查阅：2026-11-22。
+- 来源族：行业媒体；读取：relevant_text；定位：正文：151台机器人同步舞蹈、参演机型与活动背景。
+- 原文支持：151台人形机器人2026年11月17日在深圳同步舞蹈，创下吉尼斯世界纪录（同时跳舞的人形机器人数量最多），参演机型包括20台EngineAI T800、宇树G1与智元X2，活动在APEC领导人会议前两天举行。
+- 限制：未独立核验原文；吉尼斯官方认证细节未在材料中展开。</p>
+<p><strong>S4</strong> <a href="https://www.fastcompany.com/91643258/foundation-future-industries-humanoid-robot-war?utm_medium=social&amp;utm_source=linkedin&amp;trk=organization_guest_main-feed-card-text">Foundation Future Industries Phantom MKII humanoid robot</a> · Fast Company
+- 发布：2026-11-18；事件：2026-11-18；查阅：2026-11-22。
+- 来源族：科技媒体；读取：relevant_text；定位：正文：Phantom MKII性能参数、Cortex II系统与投产计划。
+- 原文支持：Foundation 2026年11月18日发布第二代人形机器人Phantom MKII，行走时可负重约200磅（91公斤）、续航最长6小时，关节防风雨防尘，配套Cortex II系统据称只需约60次演示即可学会一项物理任务，计划2027年初投产。
+- 限制：未独立核验原文；性能参数与60次演示均为厂商宣称，未见独立实测。</p>
+<p><strong>S5</strong> <a href="https://civl.com/news/story/reloco-policy-enables-humanoid-robot-to-walk-and-recover-from-falls-adfcca28">ReLoco policy enables humanoid robot to walk and recover from falls</a> · CiVL
+- 发布：2026-11-18；事件：2026-11-18；查阅：2026-11-22。
+- 来源族：科技媒体（论文报道）；读取：relevant_text；定位：正文：ReLoco论文方法、仿真成功率与天工3.0真机验证。
+- 原文支持：ReLoco论文2026年11月18日发布于arXiv，提出单一本体感知策略统一人形机器人行走与跌倒恢复：仿真中独立起身成功率96.80%、抗推恢复成功率96.96%，在64.5公斤的天工3.0真机上无需切换控制器即可行走、奔跑、起身并恢复行走。
+- 限制：未独立核验原文与arXiv论文全文；该论文为预印本，未经同行评议；仿真成功率不等于量产环境表现。</p>
+<p><strong>S6</strong> <a href="https://www.yanbaoke.com/info/Xf3QbxP45C2Tj2hi9TBkFu">华龙证券周报：永达汽车采购优必选400台U1 Pro</a> · 华龙证券研报（研报客）
+- 发布：2026-11-18；事件：2026-11-18；查阅：2026-11-22。
+- 来源族：券商研报转载；读取：secondary；定位：正文：永达汽车与优必选战略合作、订单金额与交付计划。
+- 原文支持：永达汽车与优必选签署战略合作，采购400台U1 Pro超仿生人形机器人，订单金额超6500万元，计划年内交付，机器人将部署于汽车经销商展厅；但U1今年全年交付预期已被下调至最多2000台。
+- 限制：二手转述（研报客转载券商研报），未独立核验原文与订单合同；发布日期以材料所载为准。</p>
+<p><strong>S7</strong> <a href="https://www.t-mobile.com/benefits/las-vegas-grand-prix?asset_id=ADVOCACY_205_6740d3ef73d62d2a492a28eb&amp;cpost_id=674115eedef1dd0180bd35d2&amp;post_id=100006721844172&amp;sn_type=TWITTER&amp;user_id=63c847322932ad4f55655eee">Figure 03 at Las Vegas Grand Prix with T-Mobile 5G</a> · T-Mobile
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-22。
+- 来源族：企业官方；读取：relevant_text；定位：正文：Figure 03展示活动、5G连接方式与网络承载内容。
+- 原文支持：Figure AI与T-Mobile在2026年11月19日至21日拉斯维加斯F1大奖赛上展示Figure 03人形机器人，内置5G、以T-Mobile网络为主连接，现场自主行走并与观众互动，网络承载数据交换、软件更新与遥测。
+- 限制：未独立核验原文；为合作方官方宣传口径，现场演示为受控展示环境。</p>
+<p><strong>S8</strong> <a href="https://www.itechpost.com/articles/237816/20261117/eric-trump-backed-foundation-future-industries-faces-collapse-after-missing-employee-payroll.htm">Eric Trump-backed Foundation faces collapse after missing employee payroll</a> · iTech Post
+- 发布：2026-11-17；事件：2026-10-30；查阅：2026-11-22。
+- 来源族：科技媒体；读取：secondary；定位：正文：欠薪起始时间、CEO借款与韩国Base Group投资意向。
+- 原文支持：Foundation自2026年10月30日错过发薪日后员工一直未获发薪（CNBC 11月14日报道），CEO曾从公司借款460万美元购房；与此同时韩国Base Group正考虑向其投资1.5亿美元，Phantom MKII发布与资金危机并存。
+- 限制：二手转述（转述CNBC报道），未独立核验原文与公司财务记录；通用汽车订单否认与政府合同归属等细节仅见于检索记录，未列入本条。</p>
+<p><strong>S9</strong> <a href="https://www.scienceanddiscovery.com/technology-and-ai/humanoid-robots-in-factories-why-the-promise-still-outruns-the-hardware">Humanoid robots in factories: why the promise still outruns the hardware</a> · Science and Discovery
+- 发布：2026-11-20；事件：2026-11-20；查阅：2026-11-22。
+- 来源族：科技媒体；读取：secondary；定位：正文：Gartner评估结论、概念验证阶段公司数量与投产部署比例。
+- 原文支持：Gartner评估认为人形机器人技术仍不成熟、远未达到通用性与成本效益预期，能走出概念验证阶段的公司不足100家，部署局限于受控环境而非高强度供应链作业；研究机构数据显示仅1.64%受访企业实现机器人实际投产部署。
+- 限制：二手转述，未独立核验Gartner报告原文；Gartner报告名称、评估方法与1.64%数据的样本口径未在材料中给出；发布日期以材料所载为准。</p>
+<p><strong>S10</strong> <a href="https://www.10100.com/article/156679839">优必选U1订单与交付落差分析</a> · 大数跨境（10100.com）
+- 发布：2026-11-22；事件：2026-11-22；查阅：2026-11-22。
+- 来源族：行业媒体；读取：secondary；定位：正文：U1发布会订单、交付预期下调幅度与产能瓶颈。
+- 原文支持：优必选U1发布会当日订单13,361台，但8月底年内交付预期从力争万台以上下调至1,500至2,000台，订单与交付相差约9倍，瓶颈在仿生头部手工装配与硅胶皮肤良品率；同期智平方单月交付仅百台级而产能规划为万台级。
+- 限制：二手转述，未独立核验原文与企业官方交付数据；交付预期下调发生在8月底（窗口之前），本条引用为窗口内文章对该落差的披露；发布日期以材料所载为准。</p>
+<p>检索缺口：
+- 英伟达GROOT 2与Anthropic Claude Fable 5.2发布于2026年11月9日至10日，落在窗口之前，仅作背景，未纳入窗口内关键事实。
+- 北京具身智能行动方案（2026-2028）等政策细节仅见于检索记录，未在窗口内关键事实中展开。
+- Foundation资金危机的进一步细节（通用汽车否认3亿美元订单、所谓2400万美元政府合同归属子公司）仅见于检索记录，未列入关键事实。
+- ReLoco论文为arXiv预印本，未经同行评议，仿真成功率与真机表现的泛化程度待验证。
+- Gartner评估的具体报告名称、评估方法与1.64%投产数据的样本口径未在材料中给出。
+- 深圳151台机器人吉尼斯纪录的官方认证细节未在材料中展开。
+- 缺少窗口内量产交付的第三方独立核验数据，订单与交付数字主要来自厂商与研报口径。
+- 首尔大学RISE框架等论文进展仅见于检索记录，未列入窗口内关键事实。</p>
+<p>检索日志：embodied AI humanoid robot news November 2026（discovery）；humanoid robot breakthrough November 2026（discovery）；具身智能 人形机器人 最新进展 2026年11月（discovery）；人形机器人 产业 新闻 2026年11月（discovery）；Boston Dynamics Atlas GlobalFoundries Hyundai November 2026 humanoid（verification）；China five humanoid robot standards November 16 2026（verification）；人形机器人 失败 局限 交付不及预期 2026年11月（counterevidence）；NVIDIA GROOT 2 Anthropic Claude humanoid robot November 2026（discovery）；Figure 03 T-Mobile Las Vegas Grand Prix humanoid November 2026（verification）；Foundation humanoid unpaid staff October 30 Phantom MKII funding（counterevidence）。</p>
+<h2 id="_20">各领域判断汇总</h2>
+<p>以下并列各领域判断，不据同期发生推断跨领域因果。</p>
+<ul>
+<li><strong>大模型前沿</strong>：优选 V02——条件性优选V02的修正结论：在2026年11月16日至21日窗口内，Astra、Neon与Inkling 2 Mini各有一项非系统性反证显示榜单分数、厂商对照表或低价标价与个别实测结果存在落差，因此厂商榜单与定价叙事不可直接采信，实际可用性与性价比须经独立系统性复测复核；该结论目前仅为初步推断，V01修正后的供给侧门槛下降事实与V03修正后的架构观察作为限定性补充保留。</li>
+<li><strong>智能体生态</strong>：优选 V2——在2026年11月16日至22日窗口内，智能体生态的供给端部署条件确有改善，但不能仅凭模型、基准与平台密集发布断定生态已成熟或已产生企业级回报；智能体价值仍须以可核验的实际采用率、任务完成率、故障率与单位任务成本及可归因财务回报为准。V2的修正主张最经得起检验：C8方向性地提示个人生产率感知与企业利润转化之间存在落差，同时明确其证据限度与可证伪条件。</li>
+<li><strong>AI 硬件</strong>：优选 V02——条件性优选 V02 的分级打折判断：AMD 的 30%（C07）因有已公布的 MLPerf 基线而证据强度相对最高，但仍是自测、未经 MLPerf 认证提交，暂不视为已证实领先；EPYC 的 3.7 倍（C08）因内部估算竞品分数、512 核对 176 核非对等对比且独立测试仅约 1.18 倍，折扣最大；英特尔 D270 的 1.92–5.9 倍（C09）因预生产芯片、非对等配置且仅限特定金融 FP64 负载，暂不视为已证实领先。三项结论应分别判定，不互相捆绑。同时，V01 的需求加速与 V03 的产能决定规格均被质询后收窄：前者无法证明是可复制的广泛终端需求而非优先配额出货，后者未能证实规格下调由 HBM 短缺所致。</li>
+<li><strong>具身智能</strong>：优选 V2——在2026年11月16日至22日窗口内证据下，最经得起检验的判断是：人形机器人产业化拐点论据不足，交付能力与投产仍是主要瓶颈。工信部五项标准发布与Atlas进入芯片厂验证计划表明产业化准备期在加速，但不能据此认定拐点临近；该结论是否定性判断，不证明产业化长期不会出现拐点。</li>
+</ul>
+<h2 id="_21">执行审计</h2>
+<p>各角色由宿主工作流子代理在独立会话中执行（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。
+阶段按证据账本→图尔敏→质询→回应→评议顺序提交，每阶段输出经程序校验（引用完整性、质询路由、打分与优胜者一致性）；阶段内有界修正2次，领域级第二遍重跑1次，仍不通过则如实中止该领域。证据账本日期经确定性归一化（非标准日期转为 ISO 并标注精度/原文，accessed 缺失默认填运行日期），background_reason 缺失时自动补全并打标，不再因此中止领域。
+报告由确定性程序渲染，只呈现已验收的阶段数据；秘书不新增跨领域事实或因果推断。
+源文支持度、代表性及推论有效性由研究者审查；程序通过不等于事实已验证。</p>
+<nav class="bottomnav"><a href="../index.html">← 全部报告</a><a href="#top">回到顶部 ↑</a></nav>
+<script src="../annotate.js" defer></script>
+</body></html>
