@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自智网络 · 韦青式专题研究（2026-11-30)</title><link rel="stylesheet" href="../style.css"></head>
+<body id="top">
+<div class="topbar"><a href="../index.html">← 全部报告</a></div>
+<p class="meta">2026-11-30 · autonet · 原文 Markdown 同名文件</p>
+<h1 id="2026-11-30">自智网络 · 韦青式专题研究（2026-11-30)</h1>
+<details class="toc" open><summary>目录</summary>
+<ul>
+<li><a href="#2026-11-30">自智网络 · 韦青式专题研究（2026-11-30)</a><ul>
+<li><a href="#_1">一、自智网络</a><ul>
+<li><a href="#_2">观点分歧</a></li>
+<li><a href="#_3">少数意见与不确定性</a></li>
+<li><a href="#_4">门罗五步</a></li>
+<li><a href="#_5">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#ai">二、AI 通讯运维应用</a><ul>
+<li><a href="#_6">观点分歧</a></li>
+<li><a href="#_7">少数意见与不确定性</a></li>
+<li><a href="#_8">门罗五步</a></li>
+<li><a href="#_9">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#6g">三、6G 与内生智能</a><ul>
+<li><a href="#_10">观点分歧</a></li>
+<li><a href="#_11">少数意见与不确定性</a></li>
+<li><a href="#_12">门罗五步</a></li>
+<li><a href="#_13">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_14">各领域判断汇总</a></li>
+<li><a href="#_15">执行审计</a></li>
+</ul>
+</li>
+</ul>
+</details>
+<p>范围：2026-11-24 至 2026-11-30。</p>
+<p>方法：OSINT 与证据账本 → 图尔敏独立首轮 → 轮转质询 → 只回应实际收到的质询并修订 → 独立评议（五维等权打分，优胜者须为合计最高分） → 确定性渲染 → 门罗五步行动。
+评分为启发式比较，不是真相概率。正文只呈现分析结论，不展示辩论实录全文；关键事实可追溯到来源名、URL 与时间。</p>
+<h2 id="_1">一、自智网络</h2>
+<p><strong>关键议题</strong>：自智网络在2026年11月呈现分场景L4认证与单域闭环落地加速，但执行层权限、回滚与可解释性缺口仍制约跨域无人值守的规模化。</p>
+<p>选题依据：选题聚焦2026年11月窗口内自智网络L4认证、意图驱动与智能体闭环的集中进展与反证：TM Forum Innovate Asia集中授证、Viettel与中兴的L4实践、华为单域智能体运行数据构成正向证据；微软执行层停滞分析、IETF ICON草案与NextGenInfra反证构成必要的制衡证据，避免只呈现认证数量。</p>
+<p><strong>当前判断</strong>：修正后的V02判断最经得起检验：在通用厂商产品与跨域无人值守场景中，执行层权限、回滚与可解释记录的缺失是当前L4推进的一个有依据的直接约束；但现有材料不足以支持“多数项目会在L4前停滞”的量化判断。分场景L4认证与无线单域闭环的集中达标是事实，但仅能认定为可认证、可单域闭环的场景集合，尚不能认定端到端自主已进入可复制的规模化阶段。 <a href="https://techcommunity.microsoft.com/blog/telecommunications-industry-blog/why-autonomous-networks-stall-before-level-4/4571864">S04</a> <a href="https://www.ietf.org/archive/id/draft-mcw-opsawg-icon-requirements-03.html">S05</a> <a href="https://nextgeninfra.io/2026-ai-networking/">S10</a> <a href="https://www.c114.com.cn">S11</a> <a href="https://inform.tmforum.org/features-and-opinion/tm-forums-innovation-2026-awards-demonstrate-progress-towards-autonomy">S09</a></p>
+<p>优选：V02；置信度：medium。三类来源在执行层机制上定性收敛（微软分析、IETF ICON草案、NextGenInfra市场观察），且V02在质询后主动撤回无分母支撑的“多数”量化判断；但支撑均为观点文章、草案或方法论未公开的报告，缺乏停滞率分母、项目级归因与独立复核，C13、C14仍为初步推断。
+成立条件：适用于2026年11月窗口内、从L2/L3向跨域L4推进的通用厂商产品与跨域无人值守场景；不适用于已收窄边界的单场景单域闭环，也不否认亚洲分场景认证的重复达标；结论随带分母与原因归因的系统性证据、IETF标准进展及认证后长期运行数据而修正。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_2">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V01</strong>（乐观情景分析者；代表以TM Forum认证数量、Viettel满分、中兴三场景与华为运行数据为依据的乐观解读，强调进展的速度与可复制性。）：L4认证与单域闭环已进入可复制的规模化阶段，亚洲领先、分场景达标将逐步扩展为端到端自主。
+- 限定：范围限定为2026年11月窗口内的分场景L4认证与无线单域闭环，地域上以亚洲为先；对“已进入可复制的规模化阶段”持中等置信度，对“分场景达标将逐步扩展为端到端自主”仅为有条件的趋势判断、置信度较低，且不承诺时间表，也不主张跨域无人值守已经实现。
+- 最强反证：最强反证是执行层瓶颈叙事：微软社区文章（C04）指出观察与决策已自动化，但L4卡在执行层——未定义智能体可操作范围、无约定回滚顺序、无事后可解释记录，L2到L3顺利、推向L4时多项目停滞；IETF ICON草案（C05）指出静态护栏无法覆盖LLM智能体的涌现行为，可能导致误配置、策略违规或级联故障；NextGenInfra报告（C11）称通用厂商产品止于预授权动作类，仅少数运营商自建单场景单域闭环可无人值守运行，且当年最佳自动化成果来自确定性自动化而非智能体本身。若执行权限、回滚与可解释记录未被标准化解决（C13、C14），认证数量的增长可能停留在“可认证的场景”层面，无法转化为跨域规模化无人值守运营，本主张的扩展部分即不成立。本方承认该反证直接针对扩展环节，是本立场最薄弱处。 <a href="https://techfocusasia.com/article/957667489-asia-s-world-leadership-in-autonomous-networks-opens-opportunities-for-growth">S01</a> <a href="https://en.vietstock.vn/2026/11/viettel-achieves-worlds-highest-autonomous-network-certification-974-646775.htm">S02</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S03</a> <a href="https://www.analysysmason.com/research/content/perspectives/huawei-openan-framework/">S08</a> <a href="https://inform.tmforum.org/features-and-opinion/tm-forums-innovation-2026-awards-demonstrate-progress-towards-autonomy">S09</a></p>
+<p><strong>观点 V02</strong>（谨慎情景分析者；代表以微软执行层停滞分析、IETF ICON草案、Harness Hub对抗评审与NextGenInfra反证为依据的谨慎解读，强调可控性与可验证性优先于智能体叙事。）：L4的真正瓶颈不在模型能力而在执行层：权限、回滚与可解释记录未解决前，多数项目会在L4前停滞，通用厂商产品仍止于预授权动作。
+- 限定：范围限定为2026年11月窗口内、从L2/L3向L4推进的通用厂商产品与跨域无人值守场景；C13与C14均为初步推断与预测，C08与C11亦为初步状态，整体置信度为中等偏低。结论不否认分场景、分单域的L4认证与闭环落地正在发生，也不主张模型能力已无改进空间，仅主张在当前阶段执行层是更直接的规模化约束。
+- 最强反证：最强反证是L4认证与单域闭环的加速本身：TM Forum累计147项验证、Viettel双场景获L4、中兴三场景自述L4实践，以及华为单域智能体在大规模现网的运行数据，表明在边界收窄的场景内执行层问题可以被工程化解决，未必构成普遍停滞。若微软分析只是个别项目经验、ICON草案最终未被采纳、NextGenInfra样本偏向通用产品，则所谓瓶颈可能只是产品成熟度与商业化节奏问题，而非L4的根本性障碍；确定性自动化加干净事实源的成功也可能是一条绕过智能体执行风险的可行路径，而非停滞的证明。 <a href="https://techcommunity.microsoft.com/blog/telecommunications-industry-blog/why-autonomous-networks-stall-before-level-4/4571864">S04</a> <a href="https://www.ietf.org/archive/id/draft-mcw-opsawg-icon-requirements-03.html">S05</a> <a href="https://www.harness-hub.org/papers/agentic-ai-for-intent-management-and-control-in-autonomous-communication-network">S07</a> <a href="https://nextgeninfra.io/2026-ai-networking/">S10</a> <a href="https://www.c114.com.cn">S11</a> <a href="https://inform.tmforum.org/features-and-opinion/tm-forums-innovation-2026-awards-demonstrate-progress-towards-autonomy">S09</a></p>
+<p><strong>观点 V03</strong>（标准与治理视角分析者；代表以IETF两份草案与ICON需求为依据的标准治理解读，强调架构、协议与护栏应先于规模化部署。）：意图驱动与多智能体协同需要先补齐标准层：可解释意图、跨层跨域协同与全生命周期可观测、可约束、可干预是L4的前提，而非事后补丁。
+- 限定：范围限于2026年11月窗口内材料；结论为中等置信度的标准治理判断，而非已证实的部署必要条件。仅适用于意图驱动与多智能体协同向跨域L4扩展的情形，不否定单场景单域闭环已取得的落地进展。
+- 最强反证：最强反证是规模化先行路径：TM Forum集中授证、Viettel双场景L4、中兴三场景实践与华为单域智能体运行数据表明，单域闭环已在落地，标准可能在实践后演进而非必须先行；且Harness Hub评审指出Ericsson架构的定量增益来自贝叶斯优化与多目标强化学习而非语言模型解释器，提示意图解释层未必是当前性能瓶颈，过度前置标准可能拖慢可复制的单域落地。 <a href="https://www.ietf.org/archive/id/draft-mcw-opsawg-icon-requirements-03.html">S05</a> <a href="https://us.mirror.ionos.com/documents/internet-drafts/draft-jadoon-nmrg-agentic-ai-autonomous-networks-01.html">S06</a> <a href="https://www.harness-hub.org/papers/agentic-ai-for-intent-management-and-control-in-autonomous-communication-network">S07</a> <a href="https://techfocusasia.com/article/957667489-asia-s-world-leadership-in-autonomous-networks-opens-opportunities-for-growth">S01</a> <a href="https://en.vietstock.vn/2026/11/viettel-achieves-worlds-highest-autonomous-network-certification-974-646775.htm">S02</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S03</a> <a href="https://inform.tmforum.org/features-and-opinion/tm-forums-innovation-2026-awards-demonstrate-progress-towards-autonomy">S09</a></p>
+<h3 id="_3">少数意见与不确定性</h3>
+<p>少数意见：
+- V01的合理洞察：TM Forum同一框架下的重复达标与华为超120万小区单域运行数据证明，在收窄边界内L4方法可重复、单域闭环可运行，这是跨域扩展的必要组成单元而非孤立试点，适用条件为分场景、单域、亚洲先行。
+- V03的合理洞察：可解释意图、跨层跨域协同与全生命周期可观测、可约束、可干预是向跨域扩展时值得同步推进的治理方向，适用条件为与单域落地并行演进，而非作为部署的前置必要条件。</p>
+<p>不确定性及改变判断的条件：
+- 从L2/L3推向L4的项目队列分母、停滞率及按权限、回滚、可解释记录与产品成熟度、事实源质量分别归因的项目级数据缺失；什么证据会改变判断：带分母的系统性调研或项目记录。
+- L4认证场景认证后持续无人值守运行的长期稳定性数据缺失；什么证据会改变判断：认证场景的运行时长、可用性与故障率跟踪。
+- TM Forum累计147项验证清单未逐项核对，Viettel 4.0与3.7分评分细则未公开，中国移动38个场景窗口内无新核实来源；什么证据会改变判断：清单、评分细则与窗口内更新。
+- Ericsson三智能体架构定量结果未经独立复现，NextGenInfra样本与评判标准未公开，IETF草案能否成为标准未定；什么证据会改变判断：独立复现、方法论公开与标准采纳记录。</p>
+<h3 id="_4">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：2026年11月L4认证数量与单域闭环数据在增长，但跨域无人值守仍无直接落地实例，执行层三缺口是决定认证能否转化为规模化运营的关键分界。</li>
+<li><strong>需要</strong>：需要先区分两件事：哪些L4是已验证可无人值守运行的场景集合，哪些仍被权限、回滚与可解释记录挡在放行之前；否则认证数量会被误读为端到端自主已实现。</li>
+<li><strong>方案</strong>：以修正后的V02为工作假设：承认单域先行扩大，同时把执行层三项作为跨域放行的门禁逐项核查；以V01的单域证据为进展底线，以V03的标准方向为并行治理议程，但不把草案当作已证实的前提。</li>
+<li><strong>预演</strong>：若执行层门禁逐项补齐并有带分母的证据，跨域L4可从可认证场景逐步扩展为可放行的运营；若门禁长期停留在观点与草案层面，认证数量继续增长而跨域无人值守仍停留在单域集合，V02的约束判断将持续成立。</li>
+<li><strong>行动</strong>：
+   - 由秘书或后续核查方建立从L2/L3推向L4的项目队列：界定分母、场景范围与时间窗，统计停滞率并按权限未定义、回滚顺序未约定、可解释记录缺失、产品成熟度、商业化节奏、事实源质量分别归因 <a href="https://techcommunity.microsoft.com/blog/telecommunications-industry-blog/why-autonomous-networks-stall-before-level-4/4571864">S04</a> <a href="https://www.ietf.org/archive/id/draft-mcw-opsawg-icon-requirements-03.html">S05</a> <a href="https://nextgeninfra.io/2026-ai-networking/">S10</a> <a href="https://www.c114.com.cn">S11</a> <a href="https://inform.tmforum.org/features-and-opinion/tm-forums-innovation-2026-awards-demonstrate-progress-towards-autonomy">S09</a>
+     时间：下一期A股或自智网络周报窗口内完成首次统计；指标：队列分母、停滞项目数与占比、三类执行层原因与非执行层原因各自占比；基线：当前材料无分母、无停滞率、无项目级归因。
+     停止/成功条件：获得可核查的分母与归因数据，或确认该数据无法公开获取并记录为未决；阈值来源：分析者建议：V02质询回应中提出的检验标准，“多数”至少要求超过半数；该阈值非证据所给。
+   - 核查L4认证场景认证后的持续无人值守运行数据：运行时长、可用性、故障率与人工干预次数 <a href="https://techfocusasia.com/article/957667489-asia-s-world-leadership-in-autonomous-networks-opens-opportunities-for-growth">S01</a> <a href="https://en.vietstock.vn/2026/11/viettel-achieves-worlds-highest-autonomous-network-certification-974-646775.htm">S02</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S03</a> <a href="https://inform.tmforum.org/features-and-opinion/tm-forums-innovation-2026-awards-demonstrate-progress-towards-autonomy">S09</a>
+     时间：下一窗口内向TM Forum认证方与Viettel等运营商核查；指标：认证后连续无人值守运行时长与干预次数；基线：当前材料无任何认证后长期稳定性数据。
+     停止/成功条件：获得至少一个场景的持续运行跟踪，或确认无公开跟踪数据并记录为未决；阈值来源：分析者建议：未设数值阈值，因证据未给可比基线。
+   - 跟踪IETF ICON草案与两份智能体网络草案的采纳进展，核查执行层接口是否进入可实施标准或试点 <a href="https://www.ietf.org/archive/id/draft-mcw-opsawg-icon-requirements-03.html">S05</a> <a href="https://us.mirror.ionos.com/documents/internet-drafts/draft-jadoon-nmrg-agentic-ai-autonomous-networks-01.html">S06</a>
+     时间：2026年12月窗口内复查；指标：草案状态变化、试点或采纳记录；基线：2026年11月均为草案状态、无规模落地证据。
+     停止/成功条件：草案获采纳或有规模试点，或仍为草案并记录为未决；阈值来源：证据所给：C05、C06均为草案状态。</li>
+</ol>
+<h3 id="_5">证据账本</h3>
+<ul>
+<li><strong>C01 / fact / supported</strong>：2026年11月19日曼谷TM Forum Innovate Asia上向17家运营商颁发35项以上ANLAV证书；自2025年DTW Ignite以来累计147项验证覆盖35家运营商、19个高价值场景，亚洲占全部验证82%、L4验证87%。 <a href="https://techfocusasia.com/article/957667489-asia-s-world-leadership-in-autonomous-networks-opens-opportunities-for-growth">S01</a></li>
+<li><strong>C02 / fact / supported</strong>：Viettel成为首家越南获TM Forum自智网络L4认证的运营商，覆盖优化与节能优化双场景获证；覆盖优化在最新框架下得满分4.0，高于国际运营商的3.7分，为全球首家在最新标准下双场景达L4的运营商。 <a href="https://en.vietstock.vn/2026/11/viettel-achieves-worlds-highest-autonomous-network-certification-974-646775.htm">S02</a></li>
+<li><strong>C03 / source_statement / supported</strong>：中兴通讯在2026年11月17-19日TM Forum Innovate Asia上蝉联“催化剂创新者领航奖”，其“面向AN-L4的可信多智能体协同—第二阶段”催化剂获新锐影响力奖；中兴称已在无线部署、无线质量优化、个人业务投诉三场景完成L4落地实践。 <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S03</a></li>
+<li><strong>C04 / source_statement / supported</strong>：微软社区2026年11月24日文章指出自智网络在L4前停滞：观察与决策已自动化，卡在执行层，原因有三——未定义智能体可操作范围、无约定回滚顺序、无事后可解释记录；L2到L3进展顺利，推向L4时多项目停滞。 <a href="https://techcommunity.microsoft.com/blog/telecommunications-industry-blog/why-autonomous-networks-stall-before-level-4/4571864">S04</a></li>
+<li><strong>C05 / fact / supported</strong>：IETF 2026年11月发布《自主智能体可观测性、控制与干预架构与需求》（ICON）草案，指出静态护栏假设所有故障模式可预定义，但LLM智能体涌现行为不可完全预判，可能导致误配置、策略违规或级联故障，要求全生命周期可观测、可约束、可干预。 <a href="https://www.ietf.org/archive/id/draft-mcw-opsawg-icon-requirements-03.html">S05</a></li>
+<li><strong>C06 / fact / supported</strong>：IETF 2026年11月发布两份智能体网络草案：Jadoon等人的《自主计算机网络智能体AI架构原则》提出在IP协议栈各层引入可解释意图、分解目标、跨层跨域协同的智能体；Jeong等人的框架则定义意图驱动系统（IBS），用A2A协议实现多智能体协同管理网络、安全与AI服务。 <a href="https://us.mirror.ionos.com/documents/internet-drafts/draft-jadoon-nmrg-agentic-ai-autonomous-networks-01.html">S06</a></li>
+<li><strong>C07 / fact / supported</strong>：Ericsson团队论文《Agentic AI for Intent Management and Control in Autonomous Communication Networks》（arXiv:2611.31223，2026年11月23日）提出解释器（语言模型转意图为优化模板）/优化器（贝叶斯优化调偏好权重）/控制器（多目标强化学习链路自适应）三智能体架构。 <a href="https://www.harness-hub.org/papers/agentic-ai-for-intent-management-and-control-in-autonomous-communication-network">S07</a></li>
+<li><strong>C08 / source_statement / preliminary</strong>：Harness Hub 2026年11月26日对抗评审指出，上述论文的定量增益来自贝叶斯优化+多目标强化学习而非语言模型，解释器在闭环性能中作用为零或仅单个轶事。 <a href="https://www.harness-hub.org/papers/agentic-ai-for-intent-management-and-control-in-autonomous-communication-network">S07</a></li>
+<li><strong>C09 / source_statement / supported</strong>：华为RANSpirit智能体将多场景智能体合并为统一无线单域自主智能体，已服务全球25个网络超120万小区；菲律宾台风场景1700个小区断站时调度约8000个邻区、恢复近5000GB流量，科特迪瓦周断站时长从51小时降至18小时（降64%）。 <a href="https://www.analysysmason.com/research/content/perspectives/huawei-openan-framework/">S08</a></li>
+<li><strong>C10 / fact / supported</strong>：TM Forum 2026年创新奖显示行业从单模型自动化转向智能体闭环运营：Agentic NOC催化剂结合智能体AI、数字孪生与领域模型，目标重大业务中断减少20%；Autonomy Accelerated第四阶段目标L4自主、上市时间加快90%、首次交付正确率99%。 <a href="https://inform.tmforum.org/features-and-opinion/tm-forums-innovation-2026-awards-demonstrate-progress-towards-autonomy">S09</a></li>
+<li><strong>C11 / source_statement / preliminary</strong>：NextGenInfra《2026 AI for Networking》报告的反证结论：通用厂商产品止于预授权动作类，仅少数运营商自建单场景单域闭环可无人值守运行；当年最佳已发表自动化成果来自确定性自动化与干净的事实源，而非智能体本身；Tier-1运营商将本体论视为知识产权，买与建成为2026年分歧线。 <a href="https://nextgeninfra.io/2026-ai-networking/">S10</a></li>
+<li><strong>C12 / inference / preliminary</strong>：L4进展在亚洲集中且以分场景认证和单域闭环为主，尚不能直接等同于跨域无人值守的端到端自主运营。 <a href="https://techfocusasia.com/article/957667489-asia-s-world-leadership-in-autonomous-networks-opens-opportunities-for-growth">S01</a> <a href="https://en.vietstock.vn/2026/11/viettel-achieves-worlds-highest-autonomous-network-certification-974-646775.htm">S02</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S03</a> <a href="https://inform.tmforum.org/features-and-opinion/tm-forums-innovation-2026-awards-demonstrate-progress-towards-autonomy">S09</a></li>
+<li><strong>C13 / inference / preliminary</strong>：执行层权限、回滚与可解释记录的缺失，以及静态护栏无法覆盖LLM涌现行为，是当前L4规模化比模型能力更直接的瓶颈。 <a href="https://techcommunity.microsoft.com/blog/telecommunications-industry-blog/why-autonomous-networks-stall-before-level-4/4571864">S04</a> <a href="https://www.ietf.org/archive/id/draft-mcw-opsawg-icon-requirements-03.html">S05</a> <a href="https://nextgeninfra.io/2026-ai-networking/">S10</a> <a href="https://www.c114.com.cn">S11</a></li>
+<li><strong>C14 / forecast / preliminary</strong>：若执行权限、回滚顺序与事后可解释记录未被标准化解决，更多L2/L3项目在推向L4时仍可能停滞；反之，单场景单域闭环可能先行扩大落地范围。 <a href="https://techcommunity.microsoft.com/blog/telecommunications-industry-blog/why-autonomous-networks-stall-before-level-4/4571864">S04</a> <a href="https://www.ietf.org/archive/id/draft-mcw-opsawg-icon-requirements-03.html">S05</a> <a href="https://inform.tmforum.org/features-and-opinion/tm-forums-innovation-2026-awards-demonstrate-progress-towards-autonomy">S09</a> <a href="https://nextgeninfra.io/2026-ai-networking/">S10</a></li>
+</ul>
+<p><strong>S01</strong> <a href="https://techfocusasia.com/article/957667489-asia-s-world-leadership-in-autonomous-networks-opens-opportunities-for-growth">Asia's world leadership in autonomous networks opens opportunities for growth</a> · TechFocus Asia / TM Forum
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-30。
+- 来源族：industry_media；读取：relevant_text；定位：TechFocus Asia文章正文。
+- 原文支持：TM Forum在曼谷Innovate Asia颁发35项以上ANLAV证书给17家运营商；累计147项验证覆盖35家运营商、19个高价值场景，亚洲占全部验证82%、L4验证87%。
+- 限制：累计口径与亚洲占比依赖材料转述，未逐项核对147项验证清单。</p>
+<p><strong>S02</strong> <a href="https://en.vietstock.vn/2026/11/viettel-achieves-worlds-highest-autonomous-network-certification-974-646775.htm">Viettel achieves world's highest autonomous network certification</a> · Vietstock
+- 发布：2026-11-23；事件：2026-11-23；查阅：2026-11-30。
+- 来源族：industry_media；读取：relevant_text；定位：Vietstock英文报道正文。
+- 原文支持：Viettel成为首家越南获TM Forum自智网络L4认证的运营商，覆盖优化与节能优化双场景获证，覆盖优化在最新框架下得满分4.0，高于国际运营商的3.7分。
+- 限制：评分细则与可比口径未公开，4.0与3.7分的直接比较需谨慎。</p>
+<p><strong>S03</strong> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">中兴通讯蝉联TM Forum“催化剂创新者领航奖”</a> · 中兴通讯
+- 发布：2026-11-23；事件：2026-11-19；查阅：2026-11-30。
+- 来源族：vendor；读取：relevant_text；定位：中兴通讯新闻稿正文。
+- 原文支持：中兴通讯在2026年11月17-19日TM Forum Innovate Asia蝉联“催化剂创新者领航奖”，其“面向AN-L4的可信多智能体协同—第二阶段”催化剂获新锐影响力奖；中兴称已在无线部署、无线质量优化、个人业务投诉三场景完成L4落地实践。
+- 限制：三场景L4落地实践为厂商自述，未见独立第三方验证细节。</p>
+<p><strong>S04</strong> <a href="https://techcommunity.microsoft.com/blog/telecommunications-industry-blog/why-autonomous-networks-stall-before-level-4/4571864">Why Autonomous Networks Stall Before Level 4</a> · Microsoft Tech Community
+- 发布：2026-11-24；事件：2026-11-24；查阅：2026-11-30。
+- 来源族：industry_media；读取：relevant_text；定位：Microsoft Tech Community博客正文。
+- 原文支持：自智网络在L4前停滞：观察与决策已自动化，卡在执行层，原因有三——未定义智能体可操作范围、无约定回滚顺序、无事后可解释记录；L2到L3进展顺利，推向L4时多项目停滞。
+- 限制：为微软社区观点文章，非系统性实证研究，未给出停滞项目样本量。</p>
+<p><strong>S05</strong> <a href="https://www.ietf.org/archive/id/draft-mcw-opsawg-icon-requirements-03.html">Autonomous Agent Observability, Control and Intervention Architecture and Requirements (ICON)</a> · IETF
+- 发布：2026-11-01；事件：2026-11-01；查阅：2026-11-30。
+- 来源族：standards_body；读取：relevant_text；定位：IETF草案摘要与正文。
+- 原文支持：IETF ICON草案指出静态护栏假设所有故障模式可预定义，但LLM智能体涌现行为不可完全预判，可能导致误配置、策略违规或级联故障，要求全生命周期可观测、可约束、可干预。
+- 限制：仅知2026年11月，日期精度为月，填当月1日；草案状态，非已通过标准。</p>
+<p><strong>S06</strong> <a href="https://us.mirror.ionos.com/documents/internet-drafts/draft-jadoon-nmrg-agentic-ai-autonomous-networks-01.html">Agentic AI Architecture Principles for Autonomous Computer Networks</a> · IETF
+- 发布：2026-11-01；事件：2026-11-01；查阅：2026-11-30。
+- 来源族：standards_body；读取：relevant_text；定位：IETF草案正文。
+- 原文支持：Jadoon等人的《自主计算机网络智能体AI架构原则》提出在IP协议栈各层引入可解释意图、分解目标、跨层跨域协同的智能体；Jeong等人的框架定义意图驱动系统（IBS），用A2A协议实现多智能体协同管理网络、安全与AI服务。
+- 限制：仅知2026年11月，日期精度为月，填当月1日；草案状态，非已通过标准；Jeong框架原文链接未在材料中单独给出。</p>
+<p><strong>S07</strong> <a href="https://www.harness-hub.org/papers/agentic-ai-for-intent-management-and-control-in-autonomous-communication-network">Agentic AI for Intent Management and Control in Autonomous Communication Networks</a> · Harness Hub
+- 发布：2026-11-26；事件：2026-11-23；查阅：2026-11-30。
+- 来源族：research_review；读取：relevant_text；定位：Harness Hub论文页评审正文。
+- 原文支持：Ericsson团队论文提出解释器/优化器/控制器三智能体架构；Harness Hub 2026年11月26日对抗评审指出，定量增益来自贝叶斯优化+多目标强化学习而非语言模型，解释器在闭环性能中作用为零或仅单个轶事。
+- 限制：评审为二次评审意见，非原始实验复现；论文定量结果未经独立复现核实。</p>
+<p><strong>S08</strong> <a href="https://www.analysysmason.com/research/content/perspectives/huawei-openan-framework/">Huawei OpenAN framework</a> · Analysys Mason
+- 发布：2026-11-25；事件：2026-11-25；查阅：2026-11-30。
+- 来源族：research；读取：relevant_text；定位：Analysys Mason观点文章正文。
+- 原文支持：华为RANSpirit智能体将多场景智能体合并为统一无线单域自主智能体，已服务全球25个网络超120万小区；菲律宾台风场景1700个小区断站时调度约8000个邻区、恢复近5000GB流量，科特迪瓦周断站时长从51小时降至18小时（降64%）。
+- 限制：为厂商经分析机构转述的运行数据，缺乏独立第三方实测对照。</p>
+<p><strong>S09</strong> <a href="https://inform.tmforum.org/features-and-opinion/tm-forums-innovation-2026-awards-demonstrate-progress-towards-autonomy">TM Forum's Innovation 2026 Awards demonstrate progress towards autonomy</a> · TM Forum Inform
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-30。
+- 来源族：industry_media；读取：relevant_text；定位：TM Forum Inform文章正文。
+- 原文支持：TM Forum 2026年创新奖显示行业从单模型自动化转向智能体闭环运营：Agentic NOC催化剂结合智能体AI、数字孪生与领域模型，目标重大业务中断减少20%；Autonomy Accelerated第四阶段目标L4自主、上市时间加快90%、首次交付正确率99%。
+- 限制：20%、90%、99%均为催化剂项目目标，非已实现结果。</p>
+<p><strong>S10</strong> <a href="https://nextgeninfra.io/2026-ai-networking/">2026 AI for Networking</a> · NextGenInfra
+- 发布：2026-11-01；事件：2026-11-01；查阅：2026-11-30。
+- 来源族：research；读取：relevant_text；定位：NextGenInfra报告页正文。
+- 原文支持：NextGenInfra《2026 AI for Networking》报告的反证结论：通用厂商产品止于预授权动作类，仅少数运营商自建单场景单域闭环可无人值守运行；当年最佳已发表自动化成果来自确定性自动化与干净的事实源，而非智能体本身；Tier-1运营商将本体论视为知识产权，买与建成为2026年分歧线。
+- 限制：仅知2026年11月，日期精度为月，填当月1日；报告样本与方法论未在材料中完整公开。</p>
+<p><strong>S11</strong> <a href="https://www.c114.com.cn">中国移动自智网络白皮书（2026版）相关报道</a> · C114
+- 发布：2026-11-06；事件：2026-11-06；查阅：2026-11-30。
+- 来源族：industry_media；读取：secondary；定位：C114报道转述。
+- 原文支持：中国移动已完成21个L4高价值场景全网推广、17个场景L4试点突破，目标年底38个场景达L4；主导标准230项，TM Forum 13个场景评估中12个全球第一；跨域故障智能体交互准确率超95%、故障处理从周级缩至天级。
+- 限制：窗口前背景，日期在窗口起点之前；未在窗口内复核更新。</p>
+<p><strong>S12</strong> <a href="https://www.tatacommunications.com">IZO data centre dynamic connectivity self-healing network</a> · Tata Communications
+- 发布：2026-03-31；事件：2026-03-31；查阅：2026-11-30。
+- 来源族：vendor；读取：secondary；定位：Tata Communications发布转述。
+- 原文支持：Tata Communications自愈网络IZO数据中心动态连接宣称秒级自动重路由、可用性大于99.99%。
+- 限制：窗口前背景，可用性为厂商宣称，未见独立实测；窗口内无新进展。</p>
+<p>检索缺口：
+- 中国移动38个L4场景进展仅有2026-11-06背景报道，窗口内未检索到新核实来源，未纳入窗口内新事实。
+- Tata Communications自愈网络实际发布于2026-03-31，窗口内未检索到该方案的新进展，仅作背景。
+- Viettel覆盖优化满分4.0的评分细则与可比口径未公开，4.0与3.7分的直接比较需谨慎。
+- Ericsson三智能体论文的定量结果未经独立复现核实，Harness Hub评审为二次评审意见，非原始实验复现。
+- 华为RANSpirit案例为厂商经分析机构转述的运行数据，缺乏独立第三方实测对照。
+- NextGenInfra报告的样本、方法论与“最佳成果”评判标准未在材料中完整公开。
+- TM Forum累计147项验证的完整清单未逐项核对，亚洲82%与L4验证87%的分母口径依赖材料转述。
+- IETF两份草案均为草案状态，非已通过标准，其意图驱动与A2A协同方案尚未有规模落地证据。</p>
+<p>检索日志：autonomous network intent-driven networking November 2026（discovery）；TM Forum autonomous networks level 4 2026（discovery）；自智网络 最新进展 2026年11月（discovery）；意图驱动网络 自愈网络 落地案例 2026（discovery）；autonomous network limitations risks agentic AI telecom November 2026（counterevidence）；TM Forum Innovate Asia 2026 autonomous networks November 19（verification）；中国移动 自智网络 白皮书 2026 L4 38个场景（verification）；self-healing network Tata Communications 99.99% November 2026（verification）。</p>
+<h2 id="ai">二、AI 通讯运维应用</h2>
+<p><strong>关键议题</strong>：2026年11月AI在通信运维现网应用的真实进展与边界：提速是否可度量、L4宣称是否可信、修复环节能否放手。</p>
+<p>选题依据：2026年11月集中出现多家运营商与厂商的现网多智能体运维案例与L4宣称，同时反证显示幻觉风险与低渗透率并存，适合以证据账本区分已验证的提速与待验证的宣称。</p>
+<p><strong>当前判断</strong>：在现有证据账本内，V2的谨慎判断最经得起检验：2026年11月通信运维AI的进展主要集中在检测、诊断、建议与感知环节的提速及受限试点扩围，修复与配置变更等高风险动作仍普遍保留人工批准；L4多为场景级宣称而非全网现实，提速数字多为峰值或单点试点，不宜外推为全网平均收益。 <a href="https://techblog.comsoc.org/2026/11/03/verizon-and-ericsson-advance-ai-native-ran-operations-with-nationwide-eic-rollout/">S5</a> <a href="https://5gworldpro.com/blog/2026/05/26/telecom-network-automation-why-pure-llms-fall-short-and-hybrid-architecture-wins/">S7</a> <a href="https://www.fierce-network.com/sponsored/deterministic-networks-design-why-telecom-operators-cant-afford-guess">S8</a> <a href="https://superpowerdaily.com/posts/kt-uses-ai-to-diagnose-network-faults-but-keeps-repairs-in-human-hands">S1</a> <a href="https://www.theregister.com/networks/2026/11/18/partner-content/5310694">S2</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S3</a> <a href="https://inform.tmforum.org/research-and-analysis/proofs-of-concept/connect-think-experience">S4</a> <a href="https://www.zte.com.cn/global/about/news/china-mobile-and-zte-debut-network-optirover-at-the-2026-world-internet-conference-wuzhen-summit.html">S6</a></p>
+<p>优选：V2；置信度：medium。方向性判断有多重收敛证据支持（C5方法未披露、C7幻觉风险为已支持事实、C1/C4本身保留人工批准），且V2给出场景级可证伪标准；但C8行业分布截至2025年Q4、滞后约一年，2026年11月最新分布未见，乐观案例亦无独立复测，故不能定为高置信度。
+成立条件：仅适用于所供2026年11月证据账本范围；以场景为单位判断，行业级判断需更新的行业分布或统一L4外部认证数据才能调整；若个别场景补齐可核查的平均增益、闭环成功率或可审计执行记录，该场景的“峰值/试点”定性须相应下调。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_6">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V1</strong>（乐观情景分析者；代表以现网案例时效数字与部署规模为依据的乐观解读，承认其依据多为厂商与单方报道，未独立核验。）：11月多家运营商与厂商的现网案例表明多智能体运维已从试点进入可度量的提速阶段，KT检测缩至2-3分钟、中国电信服务超500万用户、OptiRover实现分钟级感知，L4场景正在落地。
+- 限定：有条件成立，置信度中等偏低：仅限于检测、诊断、建议与感知环节的提速及场景级L4落地，不扩展为全网无人干预的闭环修复已实现；若后续独立实测否定上述时效或规模口径，结论应相应下调。
+- 最强反证：最强反证：KT案例本身限定为70台只读、修复仍由人负责；行业基线显示GenAI真正进入现网运维仅16%、79%运营商仍处L0-L1，L4宣称远超部署现实；纯LLM存在幻觉风险，可虚构CLI命令、错报KPI、建议重启正常小区，需工具验证与确定性执行层兜底。若以全网闭环与可审计性为标准，11月进展更应定性为检测诊断环节提速与受限试点扩围，而非L4已普遍落地。 <a href="https://superpowerdaily.com/posts/kt-uses-ai-to-diagnose-network-faults-but-keeps-repairs-in-human-hands">S1</a> <a href="https://www.theregister.com/networks/2026/11/18/partner-content/5310694">S2</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S3</a> <a href="https://www.zte.com.cn/global/about/news/china-mobile-and-zte-debut-network-optirover-at-the-2026-world-internet-conference-wuzhen-summit.html">S6</a></p>
+<p><strong>观点 V2</strong>（谨慎情景分析者；代表以反证数据与未披露测量方法为依据的谨慎解读，强调峰值不等于均值、场景L4不等于全网L4。）：2026年11月通信运维AI的提速数字多为峰值或单点试点，修复与配置变更等高风险动作仍须人工；GenAI触及现网运维仅16%、79%运营商仍处L0-L1，L4宣称远超部署现实，幻觉风险决定扩围上限。
+- 限定：本主张仅限于所供证据账本，置信度为中等：方向性判断（提速集中于诊断环节、修复仍须人工、L4宣称高于部署现实）较可信；但16%与79%在2026年11月的精确占比不可直接断言，需以更新行业调查复核。本主张不否认检测与诊断环节存在可度量的提速与试点扩围。
+- 最强反证：最强反证是乐观侧的现网案例：KT检测缩至2-3分钟且调查报告平均约5分钟、中国电信Super Agent Crew服务超500万用户、OptiRover实现分钟级感知、中兴AIR Net三场景宣称达L4、TM Forum Catalyst目标5分钟内给出可能根因；若这些试点规模化且通过独立实测与可审计验证，谨慎判断可能被高估。此外，Verizon EIC本身是全国部署，峰值存在并不证明平均增益为零；工具调用、数字孪生预演与确定性执行层若落地，也可能抬高幻觉风险决定的扩围上限。薄弱处：本方核心行业分布数据滞后约一年，且未掌握上述乐观案例的独立复测结果，不能以缺口本身证伪其进展。 <a href="https://techblog.comsoc.org/2026/11/03/verizon-and-ericsson-advance-ai-native-ran-operations-with-nationwide-eic-rollout/">S5</a> <a href="https://5gworldpro.com/blog/2026/05/26/telecom-network-automation-why-pure-llms-fall-short-and-hybrid-architecture-wins/">S7</a> <a href="https://www.fierce-network.com/sponsored/deterministic-networks-design-why-telecom-operators-cant-afford-guess">S8</a> <a href="https://superpowerdaily.com/posts/kt-uses-ai-to-diagnose-network-faults-but-keeps-repairs-in-human-hands">S1</a> <a href="https://www.theregister.com/networks/2026/11/18/partner-content/5310694">S2</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S3</a> <a href="https://inform.tmforum.org/research-and-analysis/proofs-of-concept/connect-think-experience">S4</a> <a href="https://www.zte.com.cn/global/about/news/china-mobile-and-zte-debut-network-optirover-at-the-2026-world-internet-conference-wuzhen-summit.html">S6</a></p>
+<p><strong>观点 V3</strong>（工程落地评估者；代表从工程可控性出发的折中视角，认为提速与风险并存时，兜底架构的有无是比L4标签更可靠的判断标准。）：关键不在模型能力而在兜底架构：工具验证、数字孪生预演与确定性执行层决定幻觉风险能否被关进笼子，也决定扩围速度；比起L4标签，兜底架构的有无是更可靠的判断标准。
+- 限定：结论仅适用于所供2026年11月电信运维材料范围内的检测、诊断与建议环节，置信度中等偏低；不适用于已证明全网无人干预闭环修复的情形，也不意味着兜底架构本身已在现网得到规模验证。
+- 最强反证：最强反证是乐观解读：KT检测缩至2-3分钟、中国电信服务超500万用户、OptiRover实现分钟级感知、AIR Net三场景宣称L4，表明多智能体与模型能力本身正在推动提速与扩围，且所供材料未证明这些案例的进展是由兜底架构驱动；若兜底层存在但模型判断持续低质，或兜底架构本身未经规模验证，则“有兜底即能扩围”同样不成立。 <a href="https://5gworldpro.com/blog/2026/05/26/telecom-network-automation-why-pure-llms-fall-short-and-hybrid-architecture-wins/">S7</a> <a href="https://superpowerdaily.com/posts/kt-uses-ai-to-diagnose-network-faults-but-keeps-repairs-in-human-hands">S1</a> <a href="https://www.theregister.com/networks/2026/11/18/partner-content/5310694">S2</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S3</a> <a href="https://inform.tmforum.org/research-and-analysis/proofs-of-concept/connect-think-experience">S4</a> <a href="https://www.zte.com.cn/global/about/news/china-mobile-and-zte-debut-network-optirover-at-the-2026-world-internet-conference-wuzhen-summit.html">S6</a> <a href="https://www.fierce-network.com/sponsored/deterministic-networks-design-why-telecom-operators-cant-afford-guess">S8</a></p>
+<h3 id="_7">少数意见与不确定性</h3>
+<p>少数意见：
+- V1的合理洞察：KT检测2-3分钟、中国电信超500万用户、OptiRover分钟级感知等信号方向一致，检测与感知环节的提速信号值得作为扩围线索跟踪，但须待统一口径的独立实测验证后才能升级为“可度量提速阶段”。
+- V3的合理洞察：兜底架构的完整性与可审计性应作为评判任何L4宣称的首要追问（必要条件），即使本批案例均未披露链条部署情况，这一追问框架仍比只看L4标签更可靠。</p>
+<p>不确定性及改变判断的条件：
+- 2026年11月最新行业分布与L0-L1占比未见更新数据，C8的16%与79%不能直接当作当期精确占比。
+- Verizon EIC的地域范围、测试时长、基线与测量方法未披露，8.9%与8%为峰值，平均增益未知。
+- KT、中国电信、中兴相关案例缺乏独立第三方实测、可复现闭环成功率与可审计的确定性执行记录；统一度量口径（检测起止定义、人工基线对照、样本窗口）缺失。
+- KT、中国电信、中兴AIR Net、OptiRover是否实际部署完整的工具验证—数字孪生预演—确定性执行链、覆盖范围与审计记录如何，未知。
+- TM Forum自智等级L4核查查询失败，未获得结果，L4统一外部认证细节仍缺。</p>
+<h3 id="_8">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：11月多家现网案例同时报告分钟级检测与感知提速，但提速数字口径不一、L4宣称集中出现，修复环节仍由人工把守，幻觉与可审计性风险未消除。</li>
+<li><strong>需要</strong>：需要一把可比较的尺子来区分真实提速与试点宣传：统一的检测耗时定义与人工基线、可复现的平均增益与闭环成功率、以及可审计的兜底执行记录。</li>
+<li><strong>方案</strong>：暂不把场景级L4宣称当作全网落地，按V2的场景级可证伪标准逐案核验：先核对测量口径与平均值，再核对闭环成功率与失败回滚记录，最后核对兜底链与审计日志；任一环节缺失即保留“峰值/试点”定性。</li>
+<li><strong>预演</strong>：若上述核验逐项补齐，个别场景可从“试点信号”升级为“可度量的平均提速与可审计的扩围”，行业级判断则仍需更新的行业分布或统一L4认证数据；若补不齐，扩围应继续停留在只读诊断与受限试点，修复放手仍须等待。</li>
+<li><strong>行动</strong>：
+   - 核验Verizon EIC实测：向公开来源追踪地域范围、测试时长、基线与测量方法，要求报告平均增益及样本量而非仅最高值 <a href="https://techblog.comsoc.org/2026/11/03/verizon-and-ericsson-advance-ai-native-ran-operations-with-nationwide-eic-rollout/">S5</a>
+     时间：下一次A股或AI前沿周报窗口内复查；指标：界定范围内平均吞吐增益及样本量；基线：C5披露的最高值下行8.9%、上行8%，无基线与方法。
+     停止/成功条件：披露可核查口径并报告平均值即下调该场景定性；仍无披露则保留峰值定性并停止重复追问；阈值来源：分析者建议，未见证据给出平均增益阈值。
+   - 核验KT AIO-Net与中国电信Super Agent Crew的独立复测：追踪检测起止定义、样本窗口、人工基线对照、闭环成功率与失败回滚记录 <a href="https://superpowerdaily.com/posts/kt-uses-ai-to-diagnose-network-faults-but-keeps-repairs-in-human-hands">S1</a> <a href="https://www.theregister.com/networks/2026/11/18/partner-content/5310694">S2</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S3</a> <a href="https://inform.tmforum.org/research-and-analysis/proofs-of-concept/connect-think-experience">S4</a> <a href="https://www.zte.com.cn/global/about/news/china-mobile-and-zte-debut-network-optirover-at-the-2026-world-internet-conference-wuzhen-summit.html">S6</a> <a href="https://5gworldpro.com/blog/2026/05/26/telecom-network-automation-why-pure-llms-fall-short-and-hybrid-architecture-wins/">S7</a> <a href="https://www.fierce-network.com/sponsored/deterministic-networks-design-why-telecom-operators-cant-afford-guess">S8</a>
+     时间：下一次相关周报窗口内复查；指标：检测耗时均值、闭环成功率、失败/回滚记录；基线：C1检测2-3分钟、调查报告平均约5分钟（此前人工约10分钟以上），仅70台只读；C2服务超500万用户但无耗时与闭环成功率。
+     停止/成功条件：任一场景补齐可复现指标即下调该场景定性；仍为厂商单方数字则保留试点定性；阈值来源：分析者建议，证据未给出闭环成功率阈值。
+   - 追踪2026年最新行业分布数据（GSMA Intelligence或TM Forum口径），更新GenAI触及现网运维比例与L0-L1占比 <a href="https://www.fierce-network.com/sponsored/deterministic-networks-design-why-telecom-operators-cant-afford-guess">S8</a>
+     时间：下一次月度或相关周报窗口内复查；指标：2026年现网运维渗透率与L0-L1占比；基线：C8的2025年Q4数据：仅16%触及现网运维、79%处L0-L1。
+     停止/成功条件：获得2026年更新调查即以新数据复核行业级判断；未获得则继续标注滞后基线；阈值来源：证据所给基线（2025年Q4），2026年阈值未知。
+   - 核查各案例兜底链披露：KT、中国电信、中兴AIR Net、OptiRover是否部署工具验证、数字孪生预演与确定性执行层，及其覆盖范围与可审计记录 <a href="https://5gworldpro.com/blog/2026/05/26/telecom-network-automation-why-pure-llms-fall-short-and-hybrid-architecture-wins/">S7</a> <a href="https://superpowerdaily.com/posts/kt-uses-ai-to-diagnose-network-faults-but-keeps-repairs-in-human-hands">S1</a> <a href="https://www.theregister.com/networks/2026/11/18/partner-content/5310694">S2</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S3</a> <a href="https://inform.tmforum.org/research-and-analysis/proofs-of-concept/connect-think-experience">S4</a> <a href="https://www.zte.com.cn/global/about/news/china-mobile-and-zte-debut-network-optirover-at-the-2026-world-internet-conference-wuzhen-summit.html">S6</a> <a href="https://www.fierce-network.com/sponsored/deterministic-networks-design-why-telecom-operators-cant-afford-guess">S8</a>
+     时间：下一次相关周报窗口内复查；指标：三环部署情况、覆盖范围、可审计执行日志的有无；基线：C7要求以三环兜底，但本批案例均未披露链条部署情况。
+     停止/成功条件：任一案例披露完整链条与审计记录即按V3追问框架重新评估其扩围可行性；未披露则不得据此判定可安全扩围；阈值来源：证据所给架构要求（C7），覆盖范围阈值未见证据给出。</li>
+</ol>
+<h3 id="_9">证据账本</h3>
+<ul>
+<li><strong>C1 / source_statement / preliminary</strong>：韩国KT与微软的AIO-Net平台用多智能体分析现网异常，故障检测缩至2-3分钟、调查与报告平均约5分钟（此前人工约10分钟以上），但仅覆盖70台关键设备，智能体只允许只读命令、不得执行修复，决策与操作仍由人负责，计划扩至280台。 <a href="https://superpowerdaily.com/posts/kt-uses-ai-to-diagnose-network-faults-but-keeps-repairs-in-human-hands">S1</a></li>
+<li><strong>C2 / source_statement / preliminary</strong>：中国电信与中兴在陕西、上海现网部署Super Agent Crew多智能体无线运维系统，服务超500万用户，智能体覆盖网络优化、故障管理与能效，操作员用自然语言下达意图后由专业智能体协作执行闭环，上海侧重点保障迪士尼等高话务场景。 <a href="https://www.theregister.com/networks/2026/11/18/partner-content/5310694">S2</a></li>
+<li><strong>C3 / source_statement / preliminary</strong>：中兴称其AIR Net高阶自智网络方案以Co-Sight Harness超级智能体框架为核心，在无线部署、无线质量优化、个人业务投诉三场景现网能力均达L4，并于2026年11月17-19日TM Forum亚洲创新峰会（曼谷）再获催化剂创新者领航奖。 <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S3</a></li>
+<li><strong>C4 / source_statement / preliminary</strong>：TM Forum Catalyst项目Connect. Think. Experience以联邦企业知识层加协作AI智能体打通保障、库存、服务、客户与人力系统，目标5分钟内给出可能根因，检测、富化与根因分析对标L4，派单、客户通知与配置变更仍须人工批准（L3）。 <a href="https://inform.tmforum.org/research-and-analysis/proofs-of-concept/connect-think-experience">S4</a></li>
+<li><strong>C5 / source_statement / preliminary</strong>：Verizon与爱立信推进AI原生RAN运维全国部署Ericsson Intelligent Controller（EIC）及rApps，实测AAS Cell Shaper使下行DRB吞吐最高提升8.9%、上行UE吞吐最高提升8%，但未披露地域范围、测试时长、基线与测量方法，不宜解读为全网平均增益。 <a href="https://techblog.comsoc.org/2026/11/03/verizon-and-ericsson-advance-ai-native-ran-operations-with-nationwide-eic-rollout/">S5</a></li>
+<li><strong>C6 / source_statement / preliminary</strong>：中国移动浙江与中兴在2026年世界互联网大会乌镇峰会首发5G-A Network OptiRover，采用网络智能体加机器狗智能体双智能体协同：网络智能体以1分钟粒度感知分析并自动生成优化方案、派发巡检任务，机器狗完成指定区域巡检并回传5G测试数据、高清图像与LiDAR地图。 <a href="https://www.zte.com.cn/global/about/news/china-mobile-and-zte-debut-network-optirover-at-the-2026-world-internet-conference-wuzhen-summit.html">S6</a></li>
+<li><strong>C7 / fact / supported</strong>：纯LLM直接用于电信运维存在运行幻觉风险，会虚构不存在的CLI命令、错报KPI（如PRB利用率报85%实为42%）、建议重启已正常小区，且无工具验证时无法自查；在确定性场景下传统脚本更快、确定且零幻觉，须以工具调用、数字孪生预演与确定性执行层兜底。 <a href="https://5gworldpro.com/blog/2026/05/26/telecom-network-automation-why-pure-llms-fall-short-and-hybrid-architecture-wins/">S7</a></li>
+<li><strong>C8 / source_statement / preliminary</strong>：GenAI真正进入现网运维的比例仍低，仅16%的GenAI部署触及网络运维、其余集中在客服、计费与行政流程（GSMA Intelligence 2025年Q4），79%运营商仍处TM Forum自智等级L0-L1，行业对L4/L5的宣称远超部署现实，信任与可审计性是主要瓶颈。 <a href="https://www.fierce-network.com/sponsored/deterministic-networks-design-why-telecom-operators-cant-afford-guess">S8</a></li>
+<li><strong>C9 / inference / preliminary</strong>：综合判断：11月现网AI运维进展集中在检测、诊断与建议环节提速及试点扩围，修复与配置变更等高风险动作仍普遍保留人工批准，L4多为场景级宣称而非全网现实。此为基于所供材料的推断，未经独立核验。 <a href="https://superpowerdaily.com/posts/kt-uses-ai-to-diagnose-network-faults-but-keeps-repairs-in-human-hands">S1</a> <a href="https://www.theregister.com/networks/2026/11/18/partner-content/5310694">S2</a> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">S3</a> <a href="https://inform.tmforum.org/research-and-analysis/proofs-of-concept/connect-think-experience">S4</a> <a href="https://www.zte.com.cn/global/about/news/china-mobile-and-zte-debut-network-optirover-at-the-2026-world-internet-conference-wuzhen-summit.html">S6</a> <a href="https://5gworldpro.com/blog/2026/05/26/telecom-network-automation-why-pure-llms-fall-short-and-hybrid-architecture-wins/">S7</a> <a href="https://www.fierce-network.com/sponsored/deterministic-networks-design-why-telecom-operators-cant-afford-guess">S8</a></li>
+<li><strong>C10 / forecast / preliminary</strong>：预测：短期内运营商AI运维将继续以只读诊断、意图驱动建议与受限试点扩围为主，全网无人干预的闭环修复仍难落地，信任与可审计性仍是扩围瓶颈。此为预测，非已发生事实。 <a href="https://superpowerdaily.com/posts/kt-uses-ai-to-diagnose-network-faults-but-keeps-repairs-in-human-hands">S1</a> <a href="https://inform.tmforum.org/research-and-analysis/proofs-of-concept/connect-think-experience">S4</a> <a href="https://5gworldpro.com/blog/2026/05/26/telecom-network-automation-why-pure-llms-fall-short-and-hybrid-architecture-wins/">S7</a> <a href="https://www.fierce-network.com/sponsored/deterministic-networks-design-why-telecom-operators-cant-afford-guess">S8</a></li>
+</ul>
+<p><strong>S1</strong> <a href="https://superpowerdaily.com/posts/kt-uses-ai-to-diagnose-network-faults-but-keeps-repairs-in-human-hands">KT Uses AI to Diagnose Network Faults But Keeps Repairs in Human Hands</a> · Superpower Daily（转述微软2026年11月11日KT案例）
+- 发布：2026-11-11；事件：2026-11-11；查阅：2026-11-30。
+- 来源族：运营商现网案例；读取：secondary；定位：全文：KT AIO-Net故障检测时效与只读限制段落。
+- 原文支持：KT与微软AIO-Net用多智能体分析现网异常，故障检测缩至2-3分钟、调查与报告平均约5分钟（此前人工约10分钟以上），仅覆盖70台关键设备，智能体只允许只读命令、不得执行修复，决策与操作仍由人负责，计划扩至280台。
+- 限制：二手转述微软案例，未通读微软原始报道；70台覆盖与5分钟数字为报道值，未见原始测量方法与样本说明。</p>
+<p><strong>S2</strong> <a href="https://www.theregister.com/networks/2026/11/18/partner-content/5310694">中国电信与中兴部署Super Agent Crew多智能体无线运维系统</a> · The Register（ZTE供稿）
+- 发布：2026-11-18；事件：2026-11-18；查阅：2026-11-30。
+- 来源族：运营商现网案例；读取：relevant_text；定位：全文：Super Agent Crew陕西、上海现网部署段落。
+- 原文支持：中国电信与中兴在陕西、上海现网部署Super Agent Crew多智能体无线运维系统，服务超500万用户，智能体覆盖网络优化、故障管理与能效，操作员用自然语言下达意图后由专业智能体协作执行闭环，上海侧重点保障迪士尼等高话务场景。
+- 限制：厂商供稿的合作内容，单一来源；未见独立第三方实测、服务超500万用户的统计口径与闭环成功率。</p>
+<p><strong>S3</strong> <a href="https://www.zte.com.cn/china/about/news/20261123C4.html">中兴通讯再获TM Forum催化剂创新者领航奖</a> · 中兴通讯官网
+- 发布：2026-11-23；事件：2026-11-23；查阅：2026-11-30。
+- 来源族：厂商发布/奖项；读取：relevant_text；定位：全文：TM Forum催化剂创新者领航奖与AIR Net三场景L4段落。
+- 原文支持：中兴在2026年11月17-19日TM Forum亚洲创新峰会（曼谷）再获催化剂创新者领航奖，称其AIR Net高阶自智网络方案以Co-Sight Harness超级智能体框架为核心，在无线部署、无线质量优化、个人业务投诉三场景现网能力均达L4。
+- 限制：厂商官网自述，L4为厂商宣称口径，未见TM Forum统一认证细节与三场景的可复现指标；峰会日期为11月17-19日，奖项消息发布于11月23日。</p>
+<p><strong>S4</strong> <a href="https://inform.tmforum.org/research-and-analysis/proofs-of-concept/connect-think-experience">Connect. Think. Experience</a> · TM Forum Inform
+- 发布：2026-11-13；事件：2026-11-13；查阅：2026-11-30。
+- 来源族：行业项目/标准；读取：relevant_text；定位：全文：项目目标、L4对标与人工批准（L3）段落。
+- 原文支持：TM Forum Catalyst项目Connect. Think. Experience以联邦企业知识层加协作AI智能体打通保障、库存、服务、客户与人力系统，目标5分钟内给出可能根因，检测、富化与根因分析对标L4，派单、客户通知与配置变更仍须人工批准（L3）。
+- 限制：项目介绍页，L4为对标目标与自评口径，未见现网实测数据与外部认证；5分钟为目标值而非已验证均值。</p>
+<p><strong>S5</strong> <a href="https://techblog.comsoc.org/2026/11/03/verizon-and-ericsson-advance-ai-native-ran-operations-with-nationwide-eic-rollout/">Verizon and Ericsson Advance AI-Native RAN Operations with Nationwide EIC Rollout</a> · IEEE ComSoc Technology Blog
+- 发布：2026-11-03；事件：2026-11-03；查阅：2026-11-30。
+- 来源族：运营商现网案例；读取：relevant_text；定位：全文：EIC全国部署与AAS Cell Shaper实测增益段落。
+- 原文支持：Verizon与爱立信推进AI原生RAN运维全国部署Ericsson Intelligent Controller（EIC）及rApps，实测AAS Cell Shaper使下行DRB吞吐最高提升8.9%、上行UE吞吐最高提升8%，但未披露地域范围、测试时长、基线与测量方法，不宜解读为全网平均增益。
+- 限制：8.9%与8%为最高值而非平均值；地域范围、测试时长、基线与测量方法均未披露，无法判断可推广性。</p>
+<p><strong>S6</strong> <a href="https://www.zte.com.cn/global/about/news/china-mobile-and-zte-debut-network-optirover-at-the-2026-world-internet-conference-wuzhen-summit.html">China Mobile and ZTE Debut Network OptiRover at the 2026 World Internet Conference Wuzhen Summit</a> · 中兴通讯官网
+- 发布：2026-11-11；事件：2026-11-11；查阅：2026-11-30。
+- 来源族：运营商现网案例；读取：relevant_text；定位：全文：Network OptiRover双智能体协同段落。
+- 原文支持：中国移动浙江与中兴在2026年世界互联网大会乌镇峰会首发5G-A Network OptiRover，采用网络智能体加机器狗智能体双智能体协同：网络智能体以1分钟粒度感知分析并自动生成优化方案、派发巡检任务，机器狗完成指定区域巡检并回传5G测试数据、高清图像与LiDAR地图。
+- 限制：厂商官网首发消息，单一来源；1分钟粒度为感知能力描述，未见优化效果的量化实测与巡检覆盖规模。</p>
+<p><strong>S7</strong> <a href="https://5gworldpro.com/blog/2026/05/26/telecom-network-automation-why-pure-llms-fall-short-and-hybrid-architecture-wins/">Telecom Network Automation: Why Pure LLMs Fall Short and Hybrid Architecture Wins</a> · 5G World Pro
+- 发布：2026-05-26；事件：2026-05-26；查阅：2026-11-30。
+- 来源族：反证/技术分析；读取：relevant_text；定位：全文：纯LLM幻觉案例与混合架构兜底段落。
+- 原文支持：纯LLM直接用于电信运维存在运行幻觉风险，会虚构不存在的CLI命令、错报KPI（如PRB利用率报85%实为42%）、建议重启已正常小区，且无工具验证时无法自查；在确定性场景下传统脚本更快、确定且零幻觉，须以工具调用、数字孪生预演与确定性执行层兜底。
+- 限制：技术分析文章，所举幻觉案例未注明具体现网来源与发生频率；结论为架构主张而非对照实验证据。</p>
+<p><strong>S8</strong> <a href="https://www.fierce-network.com/sponsored/deterministic-networks-design-why-telecom-operators-cant-afford-guess">Deterministic Network Design: Why Telecom Operators Can't Afford to Guess</a> · Fierce Network
+- 发布：2026-03-01；事件：2026-03-01；查阅：2026-11-30。
+- 来源族：反证/行业数据；读取：relevant_text；定位：全文：GenAI现网渗透率与L0-L1分布段落。
+- 原文支持：GenAI真正进入现网运维的比例仍低，仅16%的GenAI部署触及网络运维、其余集中在客服、计费与行政流程（GSMA Intelligence 2025年Q4），79%运营商仍处TM Forum自智等级L0-L1，行业对L4/L5的宣称远超部署现实，信任与可审计性是主要瓶颈。
+- 限制：数据截至2025年Q4，距2026年11月有时间差；16%与79%为转引的第三方统计，未见原始调查样本与方法。</p>
+<p>检索缺口：
+- Verizon EIC实测的地域范围、测试时长、基线与测量方法未披露，8.9%与8%为峰值，不宜作全网平均解读。
+- KT AIO-Net案例为二手转述，未见微软原始案例全文与280台扩围进展。
+- 中国电信Super Agent Crew、Network OptiRover与AIR Net L4均为厂商供稿或官网宣称，缺乏独立第三方实测与可复现指标。
+- TM Forum Catalyst的L4对标为项目目标与自评口径，未见统一外部认证细节。
+- GSMA 16%与79%处于L0-L1的数据截至2025年Q4，2026年11月最新行业分布未见更新数据。
+- TM Forum自智等级L4核查查询因上游连接重置失败，未获得结果，未用该查询的任何事实。</p>
+<p>检索日志：AI telecom network operations fault diagnosis November 2026（discovery）；大模型 通信网络运维 故障诊断 2026年11月（discovery）；generative AI network optimization telecom operations case study 2026（discovery）；AI 通信运维 应用案例 运营商 2026年11月（discovery）；AI telecom network failure hallucination risk autonomous networks limitation 2026（counterevidence）；中国电信 中兴 超级智能体 无线网络运维 11月18日（verification）；TM Forum autonomous networks Level 4 November 2026 telecom AI（verification）；AI 自智网络 局限 幻觉 故障误判 运营商 2026（counterevidence）。</p>
+<h2 id="6g">三、6G 与内生智能</h2>
+<p><strong>关键议题</strong>：6G与内生智能：试验验证加速推进，但总体架构共识未决、AI功能定位与部署现实性仍存重大不确定性。</p>
+<p>选题依据：11月24日2026年6G发展大会（中国6G技术试验进入第二阶段、AI原生网络定为基础架构）与3GPP SA2#178会议（未就6G总体架构达成共识）同周出现，试验进展与标准分歧形成直接对照，是本窗口内生智能议题的核心张力；同时纳入ISAC部署现实性综述与大模型幻觉反证，以检验乐观叙事的边界。</p>
+<p><strong>当前判断</strong>：在当前窗口证据下最经得起检验的判断是V3的收窄后主张：内生智能的部署现实性与商业化路径尚未证明，且该判断附带明确可证伪条件。V2关于SA2#178共识未达成、C1、C2的事实部分成立，但其“短期内难以落定”的预测因分阶段演进的可能性而被削弱；V1原主张在质询中已自行降级为推进组口径下的阶段宣布，不再构成工程成熟度的证据。 <a href="https://arxiv.org/abs/2611.23494">S5</a> <a href="https://www.mdpi.com/2073-431X/15/11/834">S6</a> <a href="https://wballiance.com/nokia-and-vodafonethree-to-trial-ai-ran-in-uk-mobile-networks-on-nvidia-platform/">S7</a></p>
+<p>优选：V3；置信度：medium。V3所依C8、C9、C10均为supported，但C8为未经同行评审的预印本且5-15%幻觉率引自同期研究细节未展开，C9为文献综述而非新实验且未给量化阈值，C10仅为试验计划宣布、结果未公布；关键缺口如SA#114后续指导、第二阶段具体指标与15家单位名单、ETSI报告与etisalat蓝图细节均未检索到。
+成立条件：仅限于窗口内提供的证据与三方已修订的主张；不延伸为部署必然失败、标准必然碎片化或中国试验无进展；V3的“尚未证明”是当前证据状态判断，随VodafoneThree对照结果、ISAC统一假设复现与基础模型缓解证据的出现而可改变。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_10">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V1</strong>（产业推进乐观情景分析者；以2026年6G发展大会披露的试验进展与原型验证为依据，强调工程化速度与政策协同，代表产业界推进叙事。）：中国6G试验进入第二阶段、AI原生网络定为基础架构、沉浸式与通感原型验证完成，内生智能正从概念走向工程验证，部省协同试点将加速落地。
+- 限定：结论仅限于中国推进组口径下的试验进展与产业推进叙事层面成立，置信度中等偏低；不延伸为全球6G标准已达成共识、AI功能定位已确定或内生智能已具备商用就绪条件。
+- 最强反证：最强反证是标准与部署现实性层面的未决问题：3GPP SA2#178未就6G总体架构达成共识，已致函TSG SA#114请求进一步指导，AI是否介入注册、PDU会话建立等基础连接流程、UE意图经控制面还是用户面传递、AI功能由一个还是多个专用网元承载等关键问题未决（C1、C2）；基础模型幻觉、成本与标准化障碍仍存，大模型在5-15%的领域查询中会幻觉编造技术参数，ISAC增益在不同带宽、信道模型与硬件假设下无法直接横向比较，AI-RAN仍处以商用网络为基线的试验对比阶段（C8、C9、C10）。因此，试验加速与试点启动不能抵消架构共识未决与部署现实性未证明的风险。 <a href="https://field.10jqka.com.cn/20261124/c682165896.shtml">S1</a> <a href="https://news.dayoo.com/finance/202611/24/171077_55027136.htm">S2</a></p>
+<p><strong>观点 V2</strong>（标准审慎情景分析者；以SA2#178会议结果为依据，强调架构分歧的实质性与标准进程的不确定性，代表标准制定层面的审慎立场。）：6G总体架构共识未达成，AI是否介入基础连接流程、意图传递方式与AI功能组织形式等关键问题待SA#114指导，标准走向短期内难以落定。
+- 限定：结论限定于SA2#178会议结果及窗口内披露的材料。“未达成共识、已致函SA#114”这一事实判断置信度较高；“标准走向短期内难以落定”属初步预测，置信度中等，取决于SA#114的指导内容与后续会议进展，不排除指导后较快收敛的可能。
+- 最强反证：最强反证来自产业推进叙事（V1）：2026年11月24日6G发展大会上中国6G技术试验已进入第二阶段，AI原生网络被定为基础架构，沉浸式、通感等原型验证完成，部省协同试点启动，显示工程验证并未因标准分歧而停滞；且SA2#178已就xAMF/xUPF入口达成一点共识，说明分歧并非全面僵局。但该反证只能证明试验与局部共识在推进，不能直接消解总体架构核心定义层面的未决问题；试验进展与标准定稿是不同层面的进程。 <a href="https://3gpp-explorer.com/articles/sa2-178-calgary-6g-architecture-outcomes/">S3</a> <a href="https://arxiv.org/abs/2611.23494">S5</a></p>
+<p><strong>观点 V3</strong>（部署现实性质疑情景分析者；以FM-in-the-loop论文、ISAC部署现实性综述与VodafoneThree尚处试验阶段的事实为依据，强调从原型到可部署系统的距离，代表部署现实性视角。）：基础模型幻觉、成本与标准化障碍仍存，ISAC增益在不同假设下不可直接比较，AI-RAN仍处试验对比阶段，内生智能的部署现实性与商业化路径尚未证明。
+- 限定：范围限定于所提供的窗口内证据与上述三项依据；结论为“尚未证明”，而非“已被证伪”。置信度中等：三项依据均为supported状态，但C8为预印本、C9为综述、C10仅为计划宣布，且均未提供可直接量化的部署阈值，因此不宜据此作出部署时间表或商业化成败的确定性判断。
+- 最强反证：最强反证来自产业推进一方（C3、C5、C6）：中国6G技术试验已进入第二阶段技术方案试验，沉浸式通信在6GHz频段400MHz带宽完成多厂家512天线原型验证，通智基站实验室原型峰值速率达数十Gbps，AI原生网络被定为基础架构且通算融合核心网验证已开展。这表明工程验证在加速。但该反证的薄弱处在于：相关报道为大会转述、未附测试条件细节与具体指标，且原型验证与可部署系统之间仍隔着C9所列的十维现实性约束与C8所指的幻觉、成本与标准化障碍；在VodafoneThree试验结果公布之前，AI-RAN的相对收益也仍属待验证的对比结论。 <a href="https://arxiv.org/abs/2611.23494">S5</a> <a href="https://www.mdpi.com/2073-431X/15/11/834">S6</a> <a href="https://wballiance.com/nokia-and-vodafonethree-to-trial-ai-ran-in-uk-mobile-networks-on-nvidia-platform/">S7</a></p>
+<h3 id="_11">少数意见与不确定性</h3>
+<p>少数意见：
+- V2的事实核心应保留：SA2#178未就6G总体架构达成共识、AI介入基础连接流程等关键问题待SA#114指导（C1、C2），且仅xAMF/xUPF入口达成共识；该事实不受V3胜出影响。
+- V1的宣布事实在推进组口径下仍可陈述：2026年11月24日大会宣布试验进入第二阶段、试点启动与原型验证据报完成（C3-C6），但只能作为阶段宣布，不能作为工程成熟度证据。</p>
+<p>不确定性及改变判断的条件：
+- 3GPP SA#114对SA2#178致函的后续指导内容与时间表，以及SA2是否将未决问题定为总体架构前置条件。
+- 中国6G技术试验第二阶段的具体测试指标、时间表、15家参与单位名单与可公开复核的外场测试结果。
+- VodafoneThree以商用网络为基线的AI-RAN对照试验结果（容量、可靠性、频谱效率）与测试条件、站点范围。
+- ISAC在统一带宽、信道模型与硬件假设下按C9十维框架复现增益的结果；任务关键型部署可接受的幻觉率阈值与成本量化标准，材料未给出。
+- ETSI GR ISC 005、etisalat与哈利法大学蓝图、布鲁克林峰会Verizon试验等缺口细节是否会改变上述判断。</p>
+<h3 id="_12">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：6G总体架构共识未决与内生智能部署现实性未证明并存：试验宣布加速，但标准核心定义与可部署证据仍缺。</li>
+<li><strong>需要</strong>：需要以可公开核查的证据区分阶段宣布与工程验证：SA#114指导、第二阶段测试指标、商用基线对照结果与统一假设下的ISAC复现。</li>
+<li><strong>方案</strong>：以V3的三项证伪阈值为验收口径跟踪后续披露，同时保留V2的事实底线与V1的宣布事实，不把倡议、计划宣布或实验室原型当作已证明的部署结论。</li>
+<li><strong>预演</strong>：若SA#114给出收敛路径且VodafoneThree公布可复现的商用基线正向结果、ISAC在统一假设下复现增益、基础模型幻觉与成本出现可核查缓解，则“尚未证明”按分项转为已有初步证明；若上述证据继续缺失，则架构与部署不确定性延续，试验叙事与标准进程保持脱节。</li>
+<li><strong>行动</strong>：
+   - 跟踪3GPP SA#114对SA2#178致函的公开指导与后续SA2会议结论，由标准跟踪者执行 <a href="https://3gpp-explorer.com/articles/sa2-178-calgary-6g-architecture-outcomes/">S3</a>
+     时间：SA#114会议后2周内复核；指标：是否公开说明未决问题中哪些为总体架构前置条件、哪些可后续细化；基线：当前状态：已致函请求指导、回复缺失（C1、C2）。
+     停止/成功条件：取得SA#114公开指导原文或确认仍无公开回复并记录为未决；阈值来源：证据所给：C1、C2仅要求以SA#114指导为准，未给出时间阈值，时间范围为分析者建议。
+   - 核查中国6G技术试验第二阶段的公开测试指标、时间表、15家参与单位名单与怀柔外场可复核结果，由产业跟踪者执行 <a href="https://field.10jqka.com.cn/20261124/c682165896.shtml">S1</a> <a href="https://news.dayoo.com/finance/202611/24/171077_55027136.htm">S2</a>
+     时间：下一次推进组或大会公开披露后2周内复核；指标：是否公布可公开复核的测试条件、对比基线与第三方核验；基线：当前状态：仅有大会宣布与新闻转述，指标与名单缺失（C3、C5）。
+     停止/成功条件：取得公开指标与结果或确认仍未披露并记录为未决；阈值来源：分析者建议：以公开测试指标与第三方可复核结果为区分阶段宣布与工程验证的标准，证据未给出该标准。
+   - 跟踪VodafoneThree诺基亚AI原生anyRAN对照试验的公开结果，由产业跟踪者执行 <a href="https://wballiance.com/nokia-and-vodafonethree-to-trial-ai-ran-in-uk-mobile-networks-on-nvidia-platform/">S7</a>
+     时间：试验结果公布后2周内复核；指标：以商用网络为基线，在容量、可靠性与频谱效率上是否取得可复现的正向改进并披露测试条件与站点范围；基线：当前状态：仅为先实验室后外场的试验计划宣布，结果未公布（C10）。
+     停止/成功条件：取得公开对照结果或确认仍未公布并保留尚未证明；阈值来源：证据所给：C10要求以商用网络为基线对比，V3质询回应将其明确为证伪阈值之一。
+   - 核查ISAC增益是否在统一假设下复现并按C9十维框架逐项报告，由研究跟踪者执行 <a href="https://arxiv.org/abs/2611.23494">S5</a> <a href="https://www.mdpi.com/2073-431X/15/11/834">S6</a>
+     时间：相关复现研究发表后复核；指标：是否在统一带宽、信道模型与硬件假设下复现增益并覆盖CSI不确定性、同步、硬件损伤、校准、移动性、算力、能耗、控制面开销、回传约束与标准合规；基线：当前状态：不同假设下增益无法直接横向比较（C9）。
+     停止/成功条件：取得符合十维框架的复现证据或确认仍无此类证据；阈值来源：证据所给：C9十维框架为检验维度；可接受幻觉率阈值证据未给出，属未知，须待后续研究明确。</li>
+</ol>
+<h3 id="_13">证据账本</h3>
+<ul>
+<li><strong>C1 / fact / supported</strong>：3GPP SA2#178会议（2026年11月16-20日，卡尔加里）未就6G总体架构达成共识，已致函TSG SA#114请求进一步指导。 <a href="https://3gpp-explorer.com/articles/sa2-178-calgary-6g-architecture-outcomes/">S3</a></li>
+<li><strong>C2 / fact / supported</strong>：SA2#178已达成的一点是xAMF与xUPF为6G核心的控制面与用户面入口；未决问题包括AI网络功能是否介入注册、PDU会话建立等基础连接流程、UE意图经控制面还是用户面传递、AI功能由一个还是多个专用网元承载，以及4G到6G空闲态移动性IP保持。 <a href="https://3gpp-explorer.com/articles/sa2-178-calgary-6g-architecture-outcomes/">S3</a></li>
+<li><strong>C3 / fact / preliminary</strong>：2026年11月24日2026年6G发展大会上，IMT-2030（6G）推进组组长王志勤宣布中国6G技术试验已进入第二阶段技术方案试验，面向沉浸式、无线智能、通感一体、天地一体四个场景，15家单位参与测试形成原型样机，北京怀柔外场设施投入使用；推进组已有170家国内外企业参与，2026年发布18本技术报告、累计超100本。 <a href="https://field.10jqka.com.cn/20261124/c682165896.shtml">S1</a></li>
+<li><strong>C4 / fact / preliminary</strong>：2026年11月24日大会同步启动“6G创新发展部省协同试点”，北京、河北、上海、江苏、浙江、安徽、湖北、广东8个省市获批首批试点，并发布《全球6G发展理念宣言》，上海智联信息技术研究院揭牌。 <a href="https://news.dayoo.com/finance/202611/24/171077_55027136.htm">S2</a></li>
+<li><strong>C5 / fact / preliminary</strong>：沉浸式通信已在6GHz频段以400MHz带宽完成多厂家512天线原型验证；天地一体方向开展在轨基站透传与再生模式测试；产业界已推出峰值速率达数十Gbps的通智基站实验室原型样机及智能体核心网原型。 <a href="https://news.dayoo.com/finance/202611/24/171077_55027136.htm">S2</a></li>
+<li><strong>C6 / fact / preliminary</strong>：王志勤在11月24日大会上表示，6G AI内生网络架构正分阶段演进，强调网络智能体运用、用户意图驱动和工具增强；推进组以AI原生网络作为基础架构，重点推进通感一体、通算一体、天地一体架构和数据框架，通算融合在核心网部署的功能和性能已开展验证。 <a href="https://field.10jqka.com.cn/20261124/c682165896.shtml">S1</a></li>
+<li><strong>C7 / fact / supported</strong>：TÜBİTAK基础科学研究所于2026年11月23-25日在土耳其格布泽举办ISAC冬季学校，覆盖雷达与无线感知基础、OFDM/MIMO系统、ISAC波形与波束成形、感知-通信权衡及5G-Advanced/6G标准化，显示通感一体化已进入系统化人才培养阶段。 <a href="https://tbae.tubitak.gov.tr/wp-content/uploads/sites/136/TBAE_ISAC_EventPoster_v3.pdf">S4</a></li>
+<li><strong>C8 / fact / supported</strong>：2026年11月17日提交的arXiv论文提出FM-in-the-loop框架（基础模型推理、轻量ML智能体执行、编排基础模型不进入时延关键控制路径），但作者明确指出幻觉、成本与标准化障碍仍然存在；同期无线网络规划智能体研究指出，先进大模型在5-15%的领域查询中会幻觉编造技术参数，在任务关键型部署中不可接受。 <a href="https://arxiv.org/abs/2611.23494">S5</a></li>
+<li><strong>C9 / fact / supported</strong>：2026年11月14日发表的ISAC部署现实性综述指出，不同研究在带宽、信道模型与硬件理想化假设不同时，报告的ISAC增益无法直接横向比较，并提出覆盖CSI不确定性、同步、硬件损伤、校准、移动性、算力、能耗、控制面开销、回传约束与标准合规的十维部署现实性框架。 <a href="https://www.mdpi.com/2073-431X/15/11/834">S6</a></li>
+<li><strong>C10 / fact / supported</strong>：2026年11月18日VodafoneThree宣布在英国先实验室、后选定站点外场试验诺基亚AI原生anyRAN软件（运行于NVIDIA Aerial RAN计算平台与Red Hat OpenShift），以商用网络为基线对比容量、可靠性与频谱效率；同日沃达丰集团在西班牙马拉加开设欧洲AI-RAN测试中心，对比GPU、专用电信ASIC与英特尔至强6处理器。 <a href="https://wballiance.com/nokia-and-vodafonethree-to-trial-ai-ran-in-uk-mobile-networks-on-nvidia-platform/">S7</a></li>
+<li><strong>C11 / forecast / preliminary</strong>：鉴于SA2#178留下的未决问题清单（AI介入基础连接流程、意图传递面、AI功能组织形式）以及基础模型幻觉、成本与标准化障碍仍存，6G总体架构共识与AI功能定位短期内难以落定，存在不确定性。 <a href="https://3gpp-explorer.com/articles/sa2-178-calgary-6g-architecture-outcomes/">S3</a> <a href="https://arxiv.org/abs/2611.23494">S5</a></li>
+</ul>
+<p><strong>S1</strong> <a href="https://field.10jqka.com.cn/20261124/c682165896.shtml">2026年6G发展大会：王志勤宣布6G技术试验进入第二阶段</a> · 上证报中国证券网（同花顺转载）
+- 发布：2026-11-24；事件：2026-11-24；查阅：2026-11-30。
+- 来源族：news；读取：secondary；定位：2026年6G发展大会王志勤讲话报道。
+- 原文支持：王志勤宣布中国6G技术试验进入第二阶段技术方案试验，面向四个场景，15家单位参与，怀柔外场设施投入使用；推进组170家企业参与，2026年发布18本技术报告；AI原生网络为基础架构，分阶段演进，通算融合核心网验证已开展。
+- 限制：同花顺转载上证报中国证券网报道，未直接引用推进组原始发布；讲话要点为转述，未见逐字实录。</p>
+<p><strong>S2</strong> <a href="https://news.dayoo.com/finance/202611/24/171077_55027136.htm">2026年6G发展大会：部省协同试点启动与原型验证进展</a> · 广州日报大洋网
+- 发布：2026-11-24；事件：2026-11-24；查阅：2026-11-30。
+- 来源族：news；读取：secondary；定位：2026年6G发展大会综合报道。
+- 原文支持：大会启动6G创新发展部省协同试点，8省市获批首批试点，发布《全球6G发展理念宣言》；沉浸式通信在6GHz频段400MHz带宽完成多厂家512天线原型验证；天地一体在轨基站测试；通智基站实验室原型峰值速率达数十Gbps。
+- 限制：广州日报大洋网报道为大会转述，未直接引用推进组或大会原始发布；原型速率等数字未附测试条件细节。</p>
+<p><strong>S3</strong> <a href="https://3gpp-explorer.com/articles/sa2-178-calgary-6g-architecture-outcomes/">SA2#178 Calgary 6G Architecture Outcomes</a> · 3GPP Explorer
+- 发布：2026-11-23；事件：2026-11-23；查阅：2026-11-30。
+- 来源族：standards；读取：relevant_text；定位：SA2#178卡尔加里会议结果分析。
+- 原文支持：SA2#178未就6G总体架构达成共识，已致函TSG SA#114请求进一步指导；未决问题包括AI介入基础连接流程、UE意图传递方式、AI功能组织形式、4G到6G空闲态移动性IP保持；已达成xAMF与xUPF为6G核心控制面与用户面入口。
+- 限制：3GPP Explorer为第三方会议解读，非3GPP官方会议纪要；SA#114的回复尚未发生，不在材料中。</p>
+<p><strong>S4</strong> <a href="https://tbae.tubitak.gov.tr/wp-content/uploads/sites/136/TBAE_ISAC_EventPoster_v3.pdf">ISAC Winter School Event Poster</a> · TÜBİTAK TBAE
+- 发布：2026-11-23；事件：2026-11-23；查阅：2026-11-30。
+- 来源族：academic；读取：relevant_text；定位：ISAC冬季学校活动海报。
+- 原文支持：ISAC冬季学校覆盖雷达与无线感知基础、OFDM/MIMO系统、ISAC波形与波束成形、感知-通信权衡及5G-Advanced/6G标准化，显示通感一体化已进入系统化人才培养阶段。
+- 限制：来源为活动海报PDF，仅含课程主题与时间地点，无授课内容、参与人数或成果细节；海报本身发布日期未注明，按活动首日计并在limits注明。</p>
+<p><strong>S5</strong> <a href="https://arxiv.org/abs/2611.23494">FM-in-the-loop框架：基础模型驱动的6G智能体AI</a> · arXiv
+- 发布：2026-11-17；事件：2026-11-17；查阅：2026-11-30。
+- 来源族：academic；读取：relevant_text；定位：arXiv:2611.23494摘要与结论部分。
+- 原文支持：FM-in-the-loop框架将基础模型推理与轻量ML智能体执行分离，编排基础模型不进入时延关键控制路径；作者明确指出幻觉、成本与标准化障碍仍然存在；同期研究指出大模型在5-15%的领域查询中幻觉编造技术参数。
+- 限制：arXiv预印本，未经同行评审；5-15%幻觉率引自同期无线网络规划智能体研究，原文细节未在材料中展开。</p>
+<p><strong>S6</strong> <a href="https://www.mdpi.com/2073-431X/15/11/834">ISAC部署现实性综述：十维框架</a> · MDPI
+- 发布：2026-11-14；事件：2026-11-14；查阅：2026-11-30。
+- 来源族：academic；读取：relevant_text；定位：ISAC部署现实性综述全文。
+- 原文支持：不同研究在带宽、信道模型与硬件理想化假设不同时，报告的ISAC增益无法直接横向比较；提出覆盖CSI不确定性、同步、硬件损伤、校准、移动性、算力、能耗、控制面开销、回传约束与标准合规的十维部署现实性框架。
+- 限制：综述文章，结论为文献综合而非新的实验结果；未给出各维度量化阈值。</p>
+<p><strong>S7</strong> <a href="https://wballiance.com/nokia-and-vodafonethree-to-trial-ai-ran-in-uk-mobile-networks-on-nvidia-platform/">Nokia and VodafoneThree to Trial AI-RAN in UK Mobile Networks on NVIDIA Platform</a> · Wireless Broadband Alliance
+- 发布：2026-11-18；事件：2026-11-18；查阅：2026-11-30。
+- 来源族：industry；读取：relevant_text；定位：诺基亚与VodafoneThree AI-RAN试验报道。
+- 原文支持：VodafoneThree宣布在英国先实验室、后选定站点外场试验诺基亚AI原生anyRAN软件（NVIDIA Aerial RAN计算平台与Red Hat OpenShift），以商用网络为基线对比容量、可靠性与频谱效率；同日沃达丰在西班牙马拉加开设欧洲AI-RAN测试中心。
+- 限制：WBA为行业组织转载/报道，试验结果尚未公布，仅为计划宣布；对比基线与评估指标细节未展开。</p>
+<p>检索缺口：
+- 未检索到布鲁克林AI原生6G峰会（11月3-5日）Verizon 7GHz试验与AI-RAN演示的具体结果
+- 未检索到ETSI GR ISC 005通感算融合报告（11月5日发布）的具体内容
+- 未检索到etisalat与哈利法大学AI原生6G蓝图（11月17日发布）及NeurIPS 2026研讨会智能体射频智能原型的细节
+- 未检索到中国移动乌镇展出的通感算智一体化成果细节
+- 未检索到3GPP SA#114对SA2#178致函的后续指导结果（会后，窗口外）
+- 未检索到中国6G技术试验第二阶段的具体测试指标、时间表与15家参与单位名单
+- 未检索到RCR Wireless关于6G核心架构争议与标准碎片化风险报道的原文细节，仅见于检索日志摘要</p>
+<p>检索日志：6G native AI network November 2026 research progress（discovery）；6G integrated sensing communication computing ISAC November 2026（discovery）；6G 内生智能 通感算一体化 2026年11月 进展（discovery）；6G 网络内生智能 研究进展 2026年11月（discovery）；3GPP SA2 November 2026 6G architecture no consensus AI（verification）；6G AI-native limitations challenges hallucination cost standardization barriers November 2026（counterevidence）；2026年6G发展大会 11月24日 王志勤 第二阶段试验（verification）；6G 内生智能 局限 挑战 标准化 未达成共识（counterevidence）；VodafoneThree Nokia AI-native anyRAN NVIDIA Aerial November 18 2026 trial（verification）。</p>
+<h2 id="_14">各领域判断汇总</h2>
+<p>以下并列各领域判断，不据同期发生推断跨领域因果。</p>
+<ul>
+<li><strong>自智网络</strong>：优选 V02——修正后的V02判断最经得起检验：在通用厂商产品与跨域无人值守场景中，执行层权限、回滚与可解释记录的缺失是当前L4推进的一个有依据的直接约束；但现有材料不足以支持“多数项目会在L4前停滞”的量化判断。分场景L4认证与无线单域闭环的集中达标是事实，但仅能认定为可认证、可单域闭环的场景集合，尚不能认定端到端自主已进入可复制的规模化阶段。</li>
+<li><strong>AI 通讯运维应用</strong>：优选 V2——在现有证据账本内，V2的谨慎判断最经得起检验：2026年11月通信运维AI的进展主要集中在检测、诊断、建议与感知环节的提速及受限试点扩围，修复与配置变更等高风险动作仍普遍保留人工批准；L4多为场景级宣称而非全网现实，提速数字多为峰值或单点试点，不宜外推为全网平均收益。</li>
+<li><strong>6G 与内生智能</strong>：优选 V3——在当前窗口证据下最经得起检验的判断是V3的收窄后主张：内生智能的部署现实性与商业化路径尚未证明，且该判断附带明确可证伪条件。V2关于SA2#178共识未达成、C1、C2的事实部分成立，但其“短期内难以落定”的预测因分阶段演进的可能性而被削弱；V1原主张在质询中已自行降级为推进组口径下的阶段宣布，不再构成工程成熟度的证据。</li>
+</ul>
+<h2 id="_15">执行审计</h2>
+<p>各角色由宿主工作流子代理在独立会话中执行（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。
+阶段按证据账本→图尔敏→质询→回应→评议顺序提交，每阶段输出经程序校验（引用完整性、质询路由、打分与优胜者一致性）；阶段内有界修正2次，领域级第二遍重跑1次，仍不通过则如实中止该领域。证据账本日期经确定性归一化（非标准日期转为 ISO 并标注精度/原文，accessed 缺失默认填运行日期），background_reason 缺失时自动补全并打标，不再因此中止领域。
+报告由确定性程序渲染，只呈现已验收的阶段数据；秘书不新增跨领域事实或因果推断。
+源文支持度、代表性及推论有效性由研究者审查；程序通过不等于事实已验证。</p>
+<nav class="bottomnav"><a href="../index.html">← 全部报告</a><a href="#top">回到顶部 ↑</a></nav>
+<script src="../annotate.js" defer></script>
+</body></html>

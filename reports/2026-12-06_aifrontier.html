@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 前沿 · 韦青式专题研究（2026-12-06)</title><link rel="stylesheet" href="../style.css"></head>
+<body id="top">
+<div class="topbar"><a href="../index.html">← 全部报告</a></div>
+<p class="meta">2026-12-06 · aifrontier · 原文 Markdown 同名文件</p>
+<h1 id="ai-2026-12-06">AI 前沿 · 韦青式专题研究（2026-12-06)</h1>
+<details class="toc" open><summary>目录</summary>
+<ul>
+<li><a href="#ai-2026-12-06">AI 前沿 · 韦青式专题研究（2026-12-06)</a><ul>
+<li><a href="#_1">一、大模型前沿</a><ul>
+<li><a href="#_2">观点分歧</a></li>
+<li><a href="#_3">少数意见与不确定性</a></li>
+<li><a href="#_4">门罗五步</a></li>
+<li><a href="#_5">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_6">二、智能体生态</a><ul>
+<li><a href="#_7">观点分歧</a></li>
+<li><a href="#_8">少数意见与不确定性</a></li>
+<li><a href="#_9">门罗五步</a></li>
+<li><a href="#_10">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#ai">三、AI 硬件</a><ul>
+<li><a href="#_11">观点分歧</a></li>
+<li><a href="#_12">少数意见与不确定性</a></li>
+<li><a href="#_13">门罗五步</a></li>
+<li><a href="#_14">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_15">四、具身智能</a><ul>
+<li><a href="#_16">观点分歧</a></li>
+<li><a href="#_17">少数意见与不确定性</a></li>
+<li><a href="#_18">门罗五步</a></li>
+<li><a href="#_19">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_20">各领域判断汇总</a></li>
+<li><a href="#_21">执行审计</a></li>
+</ul>
+</li>
+</ul>
+</details>
+<p>范围：2026-11-30 至 2026-12-06。</p>
+<p>方法：OSINT 与证据账本 → 图尔敏独立首轮 → 轮转质询 → 只回应实际收到的质询并修订 → 独立评议（五维等权打分，优胜者须为合计最高分） → 确定性渲染 → 门罗五步行动。
+评分为启发式比较，不是真相概率。正文只呈现分析结论，不展示辩论实录全文；关键事实可追溯到来源名、URL 与时间。</p>
+<h2 id="_1">一、大模型前沿</h2>
+<p><strong>关键议题</strong>：2026年12月1日至4日大模型密集发布与推理优化并进，但基准可信度受质疑，开放权重、1M上下文与KV压缩成为前沿主线。</p>
+<p>选题依据：选题依据为2026年12月1日至4日连续四天均有旗舰级大模型发布，且开放权重、1M上下文与推理优化三条线索同时出现，另有同期基准可信度反证，构成可审查的前沿议题。</p>
+<p><strong>当前判断</strong>：在现有账本内，厂商自报排名与单一榜单分数只能作为待验证的线索，不能直接作为能力结论；M4的47分对Qwen4-35B-A3B的25分仍属线索，尚未满足升级为附条件初步结论的标准。 <a href="https://cryptoslate.com/ai-is-exposing-embarrassing-mistakes-in-the-tests-designed-to-measure-its-intelligence/">S13</a> <a href="http://dev.to/folkbench/why-benchmark-results-are-distorting-259f">S14</a></p>
+<p>优选：V03；置信度：medium。C13为supported且有63/69的具体实例，C14提供版本效应与基准退役的具体实例，但C14为二手评论、未见指数方法论文档与SWE-bench官方公告，C18为preliminary价值判断；“多大幅度算实质性差距”无账本依据。
+成立条件：适用于2026年12月1日至4日账本范围内的榜单比较，尤其是Artificial Analysis单一指数；升级为初步结论须同时满足：同一方向差距在至少两个独立基准或任务上重复出现，评分方法与答案键经核查未见系统性失真且方法版本稳定时差距仍成立，评估条件可复核且非厂商自报单一来源。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_2">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V01</strong>（开放权重乐观情景分析者；代表看好开放生态的一方：以Ergo、M4、Qwen4与GLM-5.4在四天内连续发布且均为1M上下文为依据，主张能力扩散加速。）：2026年12月1日至4日，Ergo、GLM-5.4、M4与Qwen4-35B-A3B连续发布且均为1M上下文，其中Ergo与Qwen4已开放权重、M4承诺数周后开放，标志旗舰能力扩散加速；部署方应在独立验证后优先抢占这一新模型窗口。
+- 限定：中等置信，仅限2026年12月1日至4日的发布密度与规格趋同；不主张四款模型能力等同、1M上下文均可有效利用，也不主张开放权重已等同于可落地。M4开放权重尚未兑现，Qwen4的Artificial Analysis指数仅25分是明确反例。
+- 最强反证：最强反证在账本内部：C15明确指出参数规模与综合能力并不正相关，Qwen4-35B-A3B的Artificial Analysis指数仅25分，远低于M4的47分；M4当时仅为API发布，开放权重仍需安全评估后数周；Ergo为纯文本模型，其余模型的综合能力也未由本账本独立验证。因此“集中发布”成立，但“旗舰能力已普遍扩散”可能被高估，部署决策须先做独立验证与成本测算。 <a href="https://forklog.com/en/amazon-unveils-ergo-a-1-1-trillion-parameter-open-weight-ai-model/">S01</a> <a href="https://www.swarchitect.net/en/ai-launches-2026-12/">S02</a> <a href="https://af.net/realtime/ai-model-releases-december-2026/">S03</a> <a href="https://aiindigo.com/disruption-tracker">S04</a> <a href="https://www.c114.com.cn/news/117/a1322196.html">S07</a> <a href="https://aiindigo.com/disruption-tracker">S12</a></p>
+<p><strong>观点 V02</strong>（推理成本审慎情景分析者；代表关注部署成本的一方：以Qwen4-35B-A3B仅25分、SealKV与NCA的压缩收益、英伟达与Cerebras解耦推理为依据，主张以单位成本与吞吐而非参数量评判前沿。）：参数规模与榜单分数不等于落地价值；对长上下文大MoE而言，KV压缩、解耦推理与架构复用等成本优化才是决定其能否真正跑起来的关键，评判前沿应以单位成本与吞吐为准，而非参数量。
+- 限定：结论限于2026年12月1日至4日窗口内的账本证据，置信度为中等偏审慎：成本优化是必要条件的主张较强，但其收益能否在旗舰大MoE与生产环境中同等复现尚未证实；Qwen4低分亦不能单独证明小模型路线更优，仅证明参数与分数不等于落地价值。
+- 最强反证：最强反证是规模仍可能决定能力天花板：M4以2.74T总参数、66B激活取得47分，与Qwen4-35B-A3B的25分拉开差距，说明在同一榜单口径下大模型仍有能力优势；且上述压缩与解耦收益多来自论文、估计或小规模实验，未证明在1M上下文、万亿级MoE上同等成立，也未证明其能弥补基础模型的能力差距。若榜单分数与参数规模在后续独立验证中持续与真实任务表现相关，则成本优化只能放大已有能力，不能替代模型本身。 <a href="https://af.net/realtime/ai-model-releases-december-2026/">S03</a> <a href="https://aiwithghost.com/news/news-kv-cache-keeps-shrinking-and-a-trillion-param-moe-gets-same-day-serving-recipes/">S08</a> <a href="https://betabriefing.ai/channels/the-bandwidth-bound/briefings/2026-12-02/">S09</a> <a href="https://betabriefing.ai/channels/the-chain-reactor/briefings/2026-12-01/">S10</a> <a href="https://hysenlabs.com/news/2026-12-03/recurloop-transformer-reports-faster-training-with-shared-we">S11</a></p>
+<p><strong>观点 V03</strong>（基准怀疑情景分析者；代表质疑测量工具的一方：以MMLU答案键错误与指数版本效应、SWE-bench Verified退役为依据，主张对所有厂商自报分数保持怀疑并要求独立复核。）：榜单分数可能惩罚正确答案且易被针对性优化扭曲，厂商自报排名在独立验证前只能作为线索，不能作为结论。
+- 限定：适用范围限于本账本有实例支撑的情形：MMLU类答案键错误、指数版本效应与被退役基准。不主张所有基准整体失效，也不否认多基准交叉对照与独立复核仍可提供有用信号。置信度：对“单一榜单分数不可直接采信为结论”较高；对“某一具体分数被扭曲的程度”低，需逐项复核。
+- 最强反证：最强反证是：分数仍可能包含真实信号——例如Qwen4-35B-A3B的Artificial Analysis指数25分远低于M4的47分，可能确实反映综合能力差距；SWE-bench Pro顶级模型约23%通过率仍具区分度；MMLU错误仅限于被挑出的69题子集，未证明其余题目与整体排名同样失真。因此怀疑应导向“要求独立验证与多基准对照”，而非“一律否定所有分数”。 <a href="https://cryptoslate.com/ai-is-exposing-embarrassing-mistakes-in-the-tests-designed-to-measure-its-intelligence/">S13</a> <a href="http://dev.to/folkbench/why-benchmark-results-are-distorting-259f">S14</a></p>
+<h3 id="_3">少数意见与不确定性</h3>
+<p>少数意见：
+- V01的合理洞察：四天内1M上下文与开放权重集中出现是值得优先复核的选型信号，但仅在独立验证与成本测算后才可进入部署决策。
+- V02的合理洞察：KV压缩与解码吞吐是评判长上下文大MoE落地价值的必要验证项，应与模型能力并列核查，但目前只能作为方向性证据，不能单独决定结论。</p>
+<p>不确定性及改变判断的条件：
+- M4的47分对Qwen4-35B-A3B的25分在第二独立基准上是否重复出现。
+- Artificial Analysis指数v4.3到v5.0的方法变更是否影响本次47分对25分的比较。
+- MMLU类答案键错误是否影响Artificial Analysis指数的评分。
+- SealKV、NCA与解耦推理在1M上下文、万亿级MoE生产环境中的实际压缩比、质量损失、吞吐与单位成本。</p>
+<h3 id="_4">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：12月初模型密集发布与榜单分数被同时引用，但测量工具本身存在可证实的失真实例，分数高低不能直接等同于能力高低。</li>
+<li><strong>需要</strong>：需要在引用任何榜单结论前，先核查答案键与评分方法是否正确、方法版本是否稳定，并用至少一个独立基准交叉验证。</li>
+<li><strong>方案</strong>：把厂商自报排名与单一指数降级为线索；仅当多基准重复、方法核查通过且条件可复核时，才作为附条件初步结论；同时把成本优化作为并行验证项，而非默认结论。</li>
+<li><strong>预演</strong>：若按此标准执行，选型报告将先列出待复核的分数线索与核查清单，再给出有条件的初步判断；若不执行，则可能因榜单版本或答案键失真而选错模型并承担返工成本。</li>
+<li><strong>行动</strong>：
+   - 由选型负责人复核M4与Qwen4-35B-A3B在至少一个独立基准上的同向差距并记录评估条件 <a href="https://www.swarchitect.net/en/ai-launches-2026-12/">S02</a> <a href="https://af.net/realtime/ai-model-releases-december-2026/">S03</a> <a href="https://cryptoslate.com/ai-is-exposing-embarrassing-mistakes-in-the-tests-designed-to-measure-its-intelligence/">S13</a> <a href="http://dev.to/folkbench/why-benchmark-results-are-distorting-259f">S14</a>
+     时间：2026年12月7日至12月14日；指标：独立基准是否重复同向差距及差距方向；基线：目前仅Artificial Analysis单一指数给出47分对25分。
+     停止/成功条件：取得可复核的第二基准结果并完成记录，或确认无公开独立基准可用并书面保留为未决；阈值来源：分析者建议：V03提出的三条升级标准，未见账本给出幅度阈值。
+   - 由选型负责人核查Artificial Analysis指数方法文档与答案键，确认v4.3到v5.0变更对本次比较的影响 <a href="https://cryptoslate.com/ai-is-exposing-embarrassing-mistakes-in-the-tests-designed-to-measure-its-intelligence/">S13</a> <a href="http://dev.to/folkbench/why-benchmark-results-are-distorting-259f">S14</a>
+     时间：2026年12月7日至12月14日；指标：方法文档是否可得及是否发现系统性失真；基线：账本未见方法论文档，差距扩大是否全由方法变更导致未证实。
+     停止/成功条件：完成方法核查记录，或确认文档不可得并保留为未决；阈值来源：分析者建议：V03提出的方法核查要求，账本未给出具体核查清单。
+   - 由部署负责人核查Ergo或M4在明确硬件与批处理条件下的KV压缩、解码吞吐与单位成本实测 <a href="https://forklog.com/en/amazon-unveils-ergo-a-1-1-trillion-parameter-open-weight-ai-model/">S01</a> <a href="https://www.swarchitect.net/en/ai-launches-2026-12/">S02</a> <a href="https://aiwithghost.com/news/news-kv-cache-keeps-shrinking-and-a-trillion-param-moe-gets-same-day-serving-recipes/">S08</a> <a href="https://betabriefing.ai/channels/the-bandwidth-bound/briefings/2026-12-02/">S09</a> <a href="https://betabriefing.ai/channels/the-chain-reactor/briefings/2026-12-01/">S10</a> <a href="https://hysenlabs.com/news/2026-12-03/recurloop-transformer-reports-faster-training-with-shared-we">S11</a>
+     时间：2026年12月7日至12月21日；指标：压缩比、质量损失、解码吞吐与单位成本是否在目标条件下可复现；基线：现有收益多来自Qwen3-14B、Qwen3.5-4B等中小模型或估计值。
+     停止/成功条件：取得目标条件下的实测对照结果，或确认无公开实测并保留为未决；阈值来源：分析者建议：V02质询后列出的复现证据类型，账本未给出具体阈值。</li>
+</ol>
+<h3 id="_5">证据账本</h3>
+<ul>
+<li><strong>C01 / fact / supported</strong>：亚马逊2026年12月1日在AWS re:Invent发布首个开放权重模型Ergo：总参数约1.1T的MoE，每token激活约55B，上下文1M，纯文本，Bedrock定价为每百万token输入$1、输出$3，权重已上Hugging Face。 <a href="https://forklog.com/en/amazon-unveils-ergo-a-1-1-trillion-parameter-open-weight-ai-model/">S01</a></li>
+<li><strong>C02 / fact / supported</strong>：MiniMax于2026年12月3日以API形式发布旗舰多模态MoE模型M4：总参数2.74T、激活66B，上下文1M，定价为每百万token输入$0.80、输出$3.10；Artificial Analysis指数47分，与Kimi K3.1 Pro并列，但开放权重需安全评估后数周才发布。 <a href="https://www.swarchitect.net/en/ai-launches-2026-12/">S02</a></li>
+<li><strong>C03 / fact / supported</strong>：阿里巴巴2026年12月4日发布首个Qwen4系列开放权重模型Qwen4-35B-A3B：总参数约35B、激活约3B，上下文1M，多模态输入，Apache-2.0协议；但Artificial Analysis指数仅25分，远低于同期M4的47分。 <a href="https://af.net/realtime/ai-model-releases-december-2026/">S03</a></li>
+<li><strong>C04 / fact / supported</strong>：智谱GLM-5.4于2026年12月2日上线：Z.ai首个原生视觉旗舰模型，采用首个Loop Transformer架构，上下文1M，OpenRouter定价为每百万token输入$1.40、输出$4.40。 <a href="https://aiindigo.com/disruption-tracker">S04</a></li>
+<li><strong>C05 / fact / preliminary</strong>：谷歌Gemini 4 Carbon于2026年12月1日从每百万token输入$2、输出$10的介绍价上调至输入$4、输出$20的标准价；同期Artificial Analysis于12月1日上线Safety Index，评估56个模型的安全拒绝与对抗鲁棒性。 <a href="https://znix.ai/blog/best-ai-models-december-2026">S05</a></li>
+<li><strong>C06 / fact / supported</strong>：谷歌2026年12月2日上线Gemini 4 Live实时语音模型，响应约0.39秒，并同步推出支持70多种语言的Live Translate。 <a href="https://ai-tldr.dev/releases/model/">S06</a></li>
+<li><strong>C07 / fact / preliminary</strong>：中国电信2026年12月4日发布星辰Xing4.1-Preview：总参数285B、激活17B的稀疏MoE，基于国产芯片与国产框架完成全流程训练，上下文1M，SuperCLUE智能体场景96.2分并列第三。 <a href="https://www.c114.com.cn/news/117/a1322196.html">S07</a></li>
+<li><strong>C08 / fact / preliminary</strong>：SealKV论文2026年12月1日发布：逐token块Trellis编码KV量化，无需离线校准，Qwen3-14B缓存缩小约6.6倍、质量仅损0.37分，64K上下文vLLM解码吞吐达2-bit下3.44倍。 <a href="https://aiwithghost.com/news/news-kv-cache-keeps-shrinking-and-a-trillion-param-moe-gets-same-day-serving-recipes/">S08</a></li>
+<li><strong>C09 / fact / preliminary</strong>：Native Compressed Attention于2026年12月2日提出：可训练注意力层实现4-8倍KV压缩，Qwen3.5-4B经2000步微调后静态批处理吞吐估计提升至3.5倍，精度接近未压缩基线。 <a href="https://betabriefing.ai/channels/the-bandwidth-bound/briefings/2026-12-02/">S09</a></li>
+<li><strong>C10 / fact / preliminary</strong>：英伟达与Cerebras于2026年12月1日宣布合作解耦推理：prefill走NVIDIA GB300 NVL72、decode走Cerebras CS-3，由NVIDIA Dynamo与Cerebras KVPortal编排；同日vLLM 0.34.0上线GPU原生无草稿模型后缀解码，吞吐提升1.05-1.33倍。 <a href="https://betabriefing.ai/channels/the-chain-reactor/briefings/2026-12-01/">S10</a></li>
+<li><strong>C11 / fact / preliminary</strong>：Recurloop Transformer预印本2026年12月2日发布：在113M至1.3B参数规模下，层内复用与token间状态传递报告计算效率最高2.39倍、H100训练提速1.64-1.85倍，模型、数据与代码已公开。 <a href="https://hysenlabs.com/news/2026-12-03/recurloop-transformer-reports-faster-training-with-shared-we">S11</a></li>
+<li><strong>C12 / fact / preliminary</strong>：Anthropic于2026年11月30日披露其最先进Claude在后量子格密码学上作出发现；同日StepFun的600B参数MoE模型Step 5上线OpenRouter。 <a href="https://aiindigo.com/disruption-tracker">S12</a></li>
+<li><strong>C13 / fact / supported</strong>：2026年12月1日科罗拉多大学预印本发现，12个模型一致反对MMLU官方答案的69题中63题答案键本身错误，其中61题模型共同答案正确，说明榜单分数可能惩罚正确答案。 <a href="https://cryptoslate.com/ai-is-exposing-embarrassing-mistakes-in-the-tests-designed-to-measure-its-intelligence/">S13</a></li>
+<li><strong>C14 / fact / preliminary</strong>：公开基准被针对性优化扭曲：Artificial Analysis指数从v4.3到v5.0在模型权重未变的情况下使开源与闭源差距从3分扩至12分；SWE-bench Verified因59.4%用例结构缺陷被退役，继任SWE-bench Pro顶级模型仅约23%通过率。 <a href="http://dev.to/folkbench/why-benchmark-results-are-distorting-259f">S14</a></li>
+<li><strong>C15 / inference / preliminary</strong>：2026年11月30日至12月4日每天均有新模型上线，且Ergo、M4、Qwen4-35B-A3B、GLM-5.4与星辰Xing4.1-Preview均为1M上下文，显示1M上下文与开放权重在12月初集中成为发布标配，但参数规模与综合能力并不正相关。 <a href="https://forklog.com/en/amazon-unveils-ergo-a-1-1-trillion-parameter-open-weight-ai-model/">S01</a> <a href="https://www.swarchitect.net/en/ai-launches-2026-12/">S02</a> <a href="https://af.net/realtime/ai-model-releases-december-2026/">S03</a> <a href="https://aiindigo.com/disruption-tracker">S04</a> <a href="https://www.c114.com.cn/news/117/a1322196.html">S07</a> <a href="https://aiindigo.com/disruption-tracker">S12</a></li>
+<li><strong>C16 / inference / preliminary</strong>：与模型发布并行，12月初推理与训练优化同样密集：KV压缩、解耦推理、后缀解码与架构复用均指向降低长上下文与大MoE的推理成本，构成与发布潮并列的第二条前沿主线。 <a href="https://aiwithghost.com/news/news-kv-cache-keeps-shrinking-and-a-trillion-param-moe-gets-same-day-serving-recipes/">S08</a> <a href="https://betabriefing.ai/channels/the-bandwidth-bound/briefings/2026-12-02/">S09</a> <a href="https://betabriefing.ai/channels/the-chain-reactor/briefings/2026-12-01/">S10</a> <a href="https://hysenlabs.com/news/2026-12-03/recurloop-transformer-reports-faster-training-with-shared-we">S11</a></li>
+<li><strong>C17 / forecast / preliminary</strong>：MiniMax M4的开放权重预计在安全评估完成后的数周内发布，在此之前其开放权重可用性与可复现性仍未兑现。 <a href="https://www.swarchitect.net/en/ai-launches-2026-12/">S02</a></li>
+<li><strong>C18 / value / preliminary</strong>：鉴于答案键错误与基准版本效应均有实例，厂商自报排名与单一榜单分数应谨慎采信，需以独立验证与多基准交叉对照为准。 <a href="https://cryptoslate.com/ai-is-exposing-embarrassing-mistakes-in-the-tests-designed-to-measure-its-intelligence/">S13</a> <a href="http://dev.to/folkbench/why-benchmark-results-are-distorting-259f">S14</a></li>
+</ul>
+<p><strong>S01</strong> <a href="https://forklog.com/en/amazon-unveils-ergo-a-1-1-trillion-parameter-open-weight-ai-model/">Amazon unveils Ergo, a 1.1 trillion-parameter open-weight AI model</a> · ForkLog
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：行业媒体；读取：relevant_text；定位：Ergo发布条目。
+- 原文支持：亚马逊12月1日在AWS re:Invent发布首个开放权重模型Ergo：1.1T总参数MoE、每token激活55B、1M上下文、纯文本，Bedrock定价$1/$3每百万token，权重已上Hugging Face。
+- 限制：账本依据为提供的OSINT摘要及上游交叉核实记录，未在本阶段独立打开原文全文；具体数值以摘要所载为准。</p>
+<p><strong>S02</strong> <a href="https://www.swarchitect.net/en/ai-launches-2026-12/">AI launches December 2026: MiniMax M4 release</a> · SW Architect
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：技术追踪；读取：relevant_text；定位：12月AI发布追踪条目。
+- 原文支持：MiniMax 12月3日以API形式发布旗舰多模态MoE模型M4：2.74T总参数、66B激活、1M上下文，定价$0.80/$3.10每百万token，Artificial Analysis指数47分与Kimi K3.1 Pro并列，但开放权重需安全评估后数周才发布。
+- 限制：账本依据为提供的OSINT摘要及上游交叉核实记录，未在本阶段独立打开原文全文；M4开放权重发布时间为厂商计划，非已兑现事实。</p>
+<p><strong>S03</strong> <a href="https://af.net/realtime/ai-model-releases-december-2026/">AI model releases December 2026: Qwen4-35B-A3B</a> · af.net
+- 发布：2026-12-04；事件：2026-12-04；查阅：2026-12-06。
+- 来源族：技术追踪；读取：relevant_text；定位：12月AI模型发布实时条目。
+- 原文支持：阿里巴巴12月4日发布首个Qwen4系列开放权重模型Qwen4-35B-A3B：约35B总参数、约3B激活、1M上下文、多模态输入，Apache-2.0协议，但AA指数仅25分，远低于同期M4的47分。
+- 限制：账本依据为提供的OSINT摘要及上游交叉核实记录，未在本阶段独立打开原文全文；AA指数为第三方榜单分数，需结合反证谨慎采信。</p>
+<p><strong>S04</strong> <a href="https://aiindigo.com/disruption-tracker">Disruption tracker: GLM-5.4 release</a> · AI Indigo
+- 发布：2026-12-02；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：技术追踪；读取：relevant_text；定位：GLM-5.4上线条目。
+- 原文支持：智谱GLM-5.4于12月2日上线：Z.ai首个原生视觉旗舰模型，采用首个Loop Transformer架构，1M上下文，OpenRouter定价$1.40/$4.40每百万token。
+- 限制：账本依据为提供的OSINT摘要及上游交叉核实记录，未在本阶段独立打开原文全文；Loop Transformer为厂商所述首创架构，需独立验证。</p>
+<p><strong>S05</strong> <a href="https://znix.ai/blog/best-ai-models-december-2026">Best AI models December 2026</a> · ZNIX.ai
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：模型榜单追踪；读取：secondary；定位：12月最佳模型榜单条目。
+- 原文支持：谷歌Gemini 4 Carbon于12月1日从$2/$10介绍价上调至$4/$20标准价，同期Artificial Analysis于12月1日上线Safety Index，评估56个模型的安全拒绝与对抗鲁棒性。
+- 限制：仅见二手摘要，未见原文全文；价格与Safety Index覆盖范围以摘要所载为准。</p>
+<p><strong>S06</strong> <a href="https://ai-tldr.dev/releases/model/">Model releases: Gemini 4 Live</a> · AI/TLDR
+- 发布：2026-12-02；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：模型发布追踪；读取：relevant_text；定位：模型发布条目。
+- 原文支持：谷歌12月2日上线Gemini 4 Live实时语音模型，响应约0.39秒，并同步推出支持70多种语言的Live Translate。
+- 限制：账本依据为提供的OSINT摘要及上游交叉核实记录，未在本阶段独立打开原文全文；0.39秒为摘要所载响应数值，未注明测试条件。</p>
+<p><strong>S07</strong> <a href="https://www.c114.com.cn/news/117/a1322196.html">中国电信发布星辰Xing4.1-Preview</a> · C114通信网
+- 发布：2026-12-04；事件：2026-12-04；查阅：2026-12-06。
+- 来源族：通信媒体；读取：secondary；定位：星辰Xing4.1-Preview发布报道。
+- 原文支持：中国电信12月4日发布星辰Xing4.1-Preview：285B总参数、17B激活稀疏MoE，基于国产芯片与国产框架完成全流程训练，1M上下文，SuperCLUE智能体场景96.2分并列第三。
+- 限制：仅见二手摘要，未见原文全文；芯片型号、框架名称与SuperCLUE测试条件未在摘要中给出。</p>
+<p><strong>S08</strong> <a href="https://aiwithghost.com/news/news-kv-cache-keeps-shrinking-and-a-trillion-param-moe-gets-same-day-serving-recipes/">KV cache keeps shrinking and a trillion-param MoE gets same-day serving recipes</a> · AIWithGhost
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：技术新闻；读取：secondary；定位：SealKV新闻条目。
+- 原文支持：SealKV论文12月1日发布：逐token块Trellis编码KV量化，无需离线校准，Qwen3-14B缓存缩小约6.6倍、质量仅损0.37分，64K上下文vLLM解码吞吐达2-bit下3.44倍。
+- 限制：仅见论文转述摘要，未见论文全文；质量损失0.37分未注明评分基准，吞吐倍数未注明硬件与基线条件。</p>
+<p><strong>S09</strong> <a href="https://betabriefing.ai/channels/the-bandwidth-bound/briefings/2026-12-02/">The Bandwidth Bound briefing 2026-12-02: Native Compressed Attention</a> · BetaBriefing
+- 发布：2026-12-02；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：技术简报；读取：secondary；定位：2026-12-02带宽瓶颈简报。
+- 原文支持：Native Compressed Attention于12月2日提出：可训练注意力层实现4-8倍KV压缩，Qwen3.5-4B经2000步微调后静态批处理吞吐估计提升至3.5倍，精度接近未压缩基线。
+- 限制：仅见简报摘要，未见论文全文；3.5倍为估计值而非实测部署值，精度接近基线未给出具体差距。</p>
+<p><strong>S10</strong> <a href="https://betabriefing.ai/channels/the-chain-reactor/briefings/2026-12-01/">The Chain Reactor briefing 2026-12-01: disaggregated inference and vLLM 0.34.0</a> · BetaBriefing
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：技术简报；读取：secondary；定位：2026-12-01链式反应简报。
+- 原文支持：英伟达与Cerebras于12月1日宣布合作解耦推理：prefill走NVIDIA GB300 NVL72、decode走Cerebras CS-3，由NVIDIA Dynamo与Cerebras KVPortal编排；同日vLLM 0.34.0上线GPU原生无草稿模型后缀解码，吞吐提升1.05-1.33倍。
+- 限制：仅见简报摘要，未见官方公告全文；吞吐提升区间未注明模型与硬件条件。</p>
+<p><strong>S11</strong> <a href="https://hysenlabs.com/news/2026-12-03/recurloop-transformer-reports-faster-training-with-shared-we">Recurloop Transformer reports faster training with shared weights</a> · Hysen Labs
+- 发布：2026-12-03；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：技术新闻；读取：secondary；定位：Recurloop Transformer新闻条目。
+- 原文支持：Recurloop Transformer预印本12月2日发布：在113M至1.3B参数规模下，层内复用与token间状态传递报告计算效率最高2.39倍、H100训练提速1.64-1.85倍，模型、数据与代码已公开。
+- 限制：仅见新闻转述，未见预印本全文；效率与提速数据限于113M至1.3B小规模实验，未证明大模型规模同样成立。</p>
+<p><strong>S12</strong> <a href="https://aiindigo.com/disruption-tracker">Disruption tracker: November 30 entries</a> · AI Indigo
+- 发布：2026-11-30；事件：2026-11-30；查阅：2026-12-06。
+- 来源族：技术追踪；读取：secondary；定位：11月30日追踪条目。
+- 原文支持：Anthropic于11月30日披露其最先进Claude在后量子格密码学上作出发现，引发网络安全与密码学未来讨论；同日StepFun的600B参数MoE模型Step 5上线OpenRouter。
+- 限制：仅见追踪摘要，未见原始披露全文；后量子密码学发现的具体内容与同行评议状态未在摘要中给出。</p>
+<p><strong>S13</strong> <a href="https://cryptoslate.com/ai-is-exposing-embarrassing-mistakes-in-the-tests-designed-to-measure-its-intelligence/">AI is exposing embarrassing mistakes in the tests designed to measure its intelligence</a> · CryptoSlate
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：科技媒体；读取：relevant_text；定位：MMLU答案键错误报道。
+- 原文支持：反证：12月1日科罗拉多大学预印本发现，12个模型一致反对MMLU官方答案的69题中63题答案键本身错误，其中61题模型共同答案正确，说明榜单分数可能惩罚正确答案，厂商自报排名需谨慎采信。
+- 限制：账本依据为提供的OSINT摘要，未在本阶段独立打开预印本全文；69题为模型一致反对的子集，不代表MMLU整体错误率。</p>
+<p><strong>S14</strong> <a href="http://dev.to/folkbench/why-benchmark-results-are-distorting-259f">Why benchmark results are distorting</a> · DEV Community
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：技术评论；读取：secondary；定位：基准扭曲评论文章。
+- 原文支持：反证：公开基准被RL针对性优化扭曲，Artificial Analysis指数从v4.3到v5.0在模型权重未变的情况下使开源与闭源差距从3分扩至12分；SWE-bench Verified因59.4%用例结构缺陷被退役，继任SWE-bench Pro顶级模型仅约23%通过率。
+- 限制：仅见评论文章转述，未见指数方法论文档与SWE-bench官方公告全文；差距扩大是否全由方法变更导致未在摘要中证明。</p>
+<p>检索缺口：
+- 搜索记录提及Claude Fable 5.2居Artificial Analysis榜首65分、GPT-6.2 Astra 62分，但关键事实中无对应来源条目，未纳入账本。
+- 搜索记录提及Anthropic 11月30日退役Sonnet 4.5、OpenAI 12月11日将下线o3与GPT-5系列，但关键事实中无对应来源条目，未纳入账本。
+- 搜索记录提及PrefixChain检查点压缩31-55倍、TTFT提速5倍，但关键事实中无对应来源条目，未纳入账本。
+- 搜索记录提及12月有14款模型追踪，包括谷歌MedGemma 2与Ai2 Molmo 3，但关键事实中无这两款模型的来源条目，未纳入账本。
+- Ergo独立测试显示UI/设计任务得分偏低的说法仅见于搜索记录的核实摘要，无关键事实来源条目，未纳入账本。
+- 星辰Xing4.1-Preview基于国产芯片与框架训练的具体芯片型号、框架名称与训练细节未在来源中找到，未纳入账本。</p>
+<p>检索日志：large language model new release December 2026 GPT Claude Gemini（discovery）；LLM architecture innovation training inference optimization news December 2026（discovery）；大语言模型 新发布 2026年12月（discovery）；大模型 架构创新 推理优化 训练 2026年12月（discovery）；Amazon Ergo 1.1 trillion open weight model December 1 2026（verification）；Qwen4 Max GLM-5.4 MiniMax M4 release December 2026（verification）；LLM benchmark contamination limitations failures December 2026 criticism（counterevidence）；Qwen4 GLM-5.4 MiniMax M4 亚马逊 Ergo 发布 12月（verification）。</p>
+<h2 id="_6">二、智能体生态</h2>
+<p><strong>关键议题</strong>：2026年11月30日至12月6日窗口内智能体生态密集发布身份、记忆、操作系统、互联平台与框架，但基准与落地反证显示规模化部署仍受系统工程与治理瓶颈制约。</p>
+<p>选题依据：窗口内12月1日至4日出现跨厂商、跨语言、跨中美的密集发布，覆盖身份、记忆、操作系统、互联、框架与编码智能体，且同时出现新基准与明确的落地反证，适合以证据账本呈现生态扩张与规模化瓶颈并存的局面。</p>
+<p><strong>当前判断</strong>：条件性优选 V03 修订后的主张：窗口内 Salesforce、信通院与灵玑 OS 分别在身份与记忆、互联平台、操作系统等治理相关供给上各自补位，但材料中无跨平台互通协议、身份联邦、可用组件清单或生产验证证据，故只能判断为“各自补位、互通未证”；决定规模化的关键变量仍是这些基础设施能否互通并通过落地验证，而非发布本身。V01 的供给侧集中补位观察仅保留为待验证假说，V02 的“发布密度不等于落地深度”方向性判断成立但定量部分不可作断言。 <a href="https://www.eneralabs.com/blog/salesforce-agent-identity-memory-enterprise-2026/">S01</a> <a href="https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=23792">S08</a> <a href="https://www.zidonghua.com.cn/news/exhibition/422597.html">S09</a> <a href="https://www.atolio.com/blog/future-of-agent-building">S13</a> <a href="https://newruntime.com/posts/spring-team-and-jetbrains-release-experimental-spring-ai-a85a6d/">S02</a> <a href="https://www.aicassindra.com/research/2026/12/03/framework-watch-agents-sdk-1-0-alpha-3-codex-default-claude-code-interrupt-hook-promptfoo-0-127.html">S03</a></p>
+<p>优选：V03；置信度：medium。三方发布与反证的机制性解释相互印证，且 V03 在质询后完整让步、精确收窄；但全部关键证据均为二手摘要，互通性、可用组件、投产与成本数据均缺失，C14 归纳未经独立验证，故置信度止于中等。
+成立条件：结论仅适用于 2026 年 11 月 30 日至 12 月 6 日窗口内的证据账本（均为二手摘要、状态 preliminary）；若后续出现跨平台互通协议与生产验证数据，或 NL2Repo-Pro、Gartner、McKinsey、MIT 的原始口径核验结果与当前方向相反，判断须相应修正。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_7">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V01</strong>（生态扩张乐观情景分析者；基于窗口内多家厂商与机构同周发布的事实，强调供给侧扩张与接入成本下降，认为生态拐点正在形成。）：窗口内密集发布表明智能体生态正在从模型竞争转向基础设施与应用接入层竞争，身份、记忆、操作系统与互联平台的补位将加速智能体进入真实业务场景。
+- 限定：范围限定于2026年11月30日至12月6日窗口内的供给侧发布事实，不延伸为已发生的规模化落地；对“竞争重心正在转移”的判断为中等偏低置信度的初步推断，对“将加速进入真实业务场景”的判断置信度更低，仅在身份、记忆、互联与操作系统补位确实降低接入与治理成本的前提下成立，需后续采用、互通与投产数据验证。
+- 最强反证：最强反证是发布密度不等于落地深度：材料中的反证指出，NL2Repo-Pro基准150个库中仅7个被完整实现（C06），Gartner预测到2027年底超40%的智能体AI项目将被取消，McKinsey调查仅23%的组织在某处规模化部署智能体且单一职能内规模化不超过10%（C12），企业瓶颈在记忆、治理、可观测性与集成等系统工程缺失，MIT称95%企业GenAI试点无可衡量财务影响，仅3%企业级智能体真正投产，91%针对生产力智能体的成功攻击以静默数据外泄告终（C13）；AgentSLR作者亦明确当前大模型在政策关键合成中仍不可自主部署（C07）。若这些约束成立，即使基础设施补位，智能体仍可能长期停留在试点，拐点判断将被证伪或大幅推迟。 <a href="https://www.eneralabs.com/blog/salesforce-agent-identity-memory-enterprise-2026/">S01</a> <a href="https://newruntime.com/posts/spring-team-and-jetbrains-release-experimental-spring-ai-a85a6d/">S02</a> <a href="https://vibefix.work/en/explore/ai2-dr-tulu-2-open-deep-research-agent-december-2026">S04</a> <a href="https://rescuephp.com/news/laravel-converse-agent-kit-ai-agents-slack-telegram-github-web-chat">S05</a> <a href="https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=23792">S08</a> <a href="https://www.zidonghua.com.cn/news/exhibition/422597.html">S09</a> <a href="https://builderbriefai.com/compare/claude-code-vs-openai-codex/">S11</a></p>
+<p><strong>观点 V02</strong>（落地审慎情景分析者；基于NL2Repo-Pro、AgentSLR的限定结论与Gartner、McKinsey、MIT等反证，强调需求侧与生产环境的约束，认为规模化仍需证据。）：发布密度不等于落地深度：窗口内智能体发布密集，但完整交付率低、规模化比例低、多数项目面临被取消的风险，制约因素主要在记忆、治理、可观测性与集成等系统工程，而非模型能力本身。
+- 限定：结论限定于2026年11月30日至12月6日窗口提供的证据与上述二手摘要范围，置信度为中等：方向性判断（完整交付与规模化仍受约束）有四项证据相互印证，但具体比例（40%、23%、95%、3%、91%）的精确性与可推广性未经原始口径核验，不应视为对全部行业或未来结果的定量断言。
+- 最强反证：最强反证是供给侧收敛论：同一窗口内身份、记忆、操作系统、互联平台与主流框架同时补位，可能正是治理与集成瓶颈被系统性补齐的信号，接入成本下降后规模化有望加速；且NL2Repo-Pro的高测试通过率与AgentSLR的19.3倍效率提升本身也显示模型与工具能力在进步。若后续出现身份与记忆基础设施的实际投产数据、完整交付率回升或取消率低于预测，本主张需相应修正。 <a href="https://explainx.ai/blog/nl2repo-pro-agent-library-benchmark-far-december-2026?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=blog">S06</a> <a href="http://casrai.org/news/oxford-imperial-agentslr-ai-systematic-literature-review-study-2026">S07</a> <a href="https://www.patechlabs.com/m/news/why-enterprise-ai-agents-fail-in-production-2026-guide">S12</a> <a href="https://www.atolio.com/blog/future-of-agent-building">S13</a></p>
+<p><strong>观点 V03</strong>（治理与基础设施建设情景分析者；综合Salesforce身份与记忆发布、中国信通院互联平台与灵玑OS，以及反证中治理缺失的论断，强调基础设施与治理是决定生态能否从试点走向规模化的中间层。）：当前阶段的关键变量是治理与互联基础设施是否到位：身份权限、记忆、操作系统与互联标准决定智能体能否被安全、可审计地接入存量系统并跨组织协同。
+- 限定：该主张限于2026年11月30日至12月6日窗口内的发布与反证，属基于二手摘要的初步判断，非对实际部署效果的证实；置信度中等——方向上有三方发布与反证相互印证，但各发布的具体能力、可用范围与落地验证均未展开。
+- 最强反证：最强反证是发布密度不等于落地深度：三项关键发布多为首版、预览或平台启动，互联能力尚待场景验证，当前仍被研判为单点试点；Gartner、McKinsey等预测与调查显示多数项目可能被取消、规模化比例低，说明治理层即便补位，也未证明已转化为可衡量的投产与跨组织协同。若后续验证显示身份、记忆与互联标准互不兼容或仅停留在发布层面，则“基础设施到位即规模化”的主张不成立。 <a href="https://www.eneralabs.com/blog/salesforce-agent-identity-memory-enterprise-2026/">S01</a> <a href="https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=23792">S08</a> <a href="https://www.zidonghua.com.cn/news/exhibition/422597.html">S09</a> <a href="https://www.atolio.com/blog/future-of-agent-building">S13</a> <a href="https://newruntime.com/posts/spring-team-and-jetbrains-release-experimental-spring-ai-a85a6d/">S02</a> <a href="https://www.aicassindra.com/research/2026/12/03/framework-watch-agents-sdk-1-0-alpha-3-codex-default-claude-code-interrupt-hook-promptfoo-0-127.html">S03</a></p>
+<h3 id="_8">少数意见与不确定性</h3>
+<p>少数意见：
+- V02 的合理洞察：在 NL2Repo-Pro 未公开口径下测试通过与完整实现存在显著差距，且 AgentSLR 作者明确限定不可自主部署，该方向性判断独立于定量比例成立，适用于评估任何单项基准与效率宣称。
+- V01 的合理洞察：12 月 1-3 日身份、记忆、框架与互联平台在供给侧同时出现互补性补位是可观察事实，可作为“基础设施层正在被宣布补齐”的待验证假说，但须以采用量、互通验证与投产数据检验。</p>
+<p>不确定性及改变判断的条件：
+- Salesforce 身份与记忆、信通院互联平台 1.0、灵玑 OS V1.0 之间是否存在跨平台身份联邦与统一互联协议，什么证据会改变判断：任一官方互通规范、跨厂商试点验证报告或生产环境跨组织协同案例。
+- NL2Repo-Pro 的特征接受率定义与完整实现判定标准是否过严，什么证据会改变判断：基准方法论文与逐项判定标准公开后重算 7/150 的敏感性。
+- Gartner 40% 取消预测、McKinsey 23% 规模化、MIT 95% 无财务影响的原始样本、时间与统计口径是否可比，什么证据会改变判断：三份原始报告的版本与口径核验。
+- 窗口内基础设施补位是否实际降低接入与治理边际成本，什么证据会改变判断：12 月 8 日后 Salesforce 身份功能的实际可用范围、信通院遴选场景验证结果与企业投产率数据。</p>
+<h3 id="_9">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：窗口内智能体发布密集但互通未证：身份、记忆、操作系统与互联平台各自补位，规模化仍受治理与集成瓶颈制约。</li>
+<li><strong>需要</strong>：需要区分“发布”与“到位”：确认三类治理供给能否互通、可审计、可投产，而非仅统计发布数量。</li>
+<li><strong>方案</strong>：以互通验证为判据跟踪：核验官方互通规范与可用组件清单，复核 NL2Repo-Pro 等基准口径，追踪信通院遴选场景验证与企业投产数据，再判断规模化是否启动。</li>
+<li><strong>预演</strong>：若互通协议与验证数据在下一窗口出现，V03 的中间层主张将得到实质支持，规模化判断可上调；若三者仍各自为政且投产率无改善，则 V02 的审慎判断占优，40% 取消预测的可信度上升。</li>
+<li><strong>行动</strong>：
+   - 核验 Salesforce Agent Identity 与 Agent Memory 官方公告原文及 12 月 8 日全面可用范围（执行者：研究员） <a href="https://www.eneralabs.com/blog/salesforce-agent-identity-memory-enterprise-2026/">S01</a>
+     时间：2026 年 12 月 8 日至 12 月 15 日；指标：官方文档中身份联邦、权限上限与第三方覆盖的具体条款是否可查；基线：当前仅有二手摘要，未核验原文。
+     停止/成功条件：官方原文核验完成或确认无法公开获取并记录缺口；阈值来源：分析者建议，未知则注明：无证据所给阈值。
+   - 核验信通院互联协同平台 1.0 的具体能力、遴选场景清单与验证时间表（执行者：研究员） <a href="https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=23792">S08</a>
+     时间：2026 年 12 月 7 日至 12 月 31 日；指标：公开的场景清单、验证时间表与首批验证结果数量；基线：当前场景清单与能力未展开。
+     停止/成功条件：清单与时间表核验完成，或确认未公开并记录缺口；阈值来源：分析者建议，未知则注明：无证据所给阈值。
+   - 复核 NL2Repo-Pro 基准方法与完整实现判定标准，评估 7/150 对判定严格程度的敏感性（执行者：研究员） <a href="https://explainx.ai/blog/nl2repo-pro-agent-library-benchmark-far-december-2026?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=blog">S06</a>
+     时间：2026 年 12 月 7 日至 12 月 20 日；指标：方法论文中特征接受率定义与完整实现判定标准是否公开、可复算；基线：当前方法细节未展开。
+     停止/成功条件：口径核验完成并给出敏感性结论，或确认无法获取并记录缺口；阈值来源：分析者建议，未知则注明：无证据所给阈值。
+   - 核验 Gartner、McKinsey、MIT 引用的原始报告版本、样本与统计口径是否可比（执行者：研究员） <a href="https://www.patechlabs.com/m/news/why-enterprise-ai-agents-fail-in-production-2026-guide">S12</a> <a href="https://www.atolio.com/blog/future-of-agent-building">S13</a>
+     时间：2026 年 12 月 7 日至 12 月 31 日；指标：三份原始报告的版本、样本量、时间范围与“规模化/取消/财务影响”定义是否可查；基线：当前原始口径未展开。
+     停止/成功条件：口径对照表完成，或确认无法获取并记录缺口；阈值来源：分析者建议，未知则注明：无证据所给阈值。</li>
+</ol>
+<h3 id="_10">证据账本</h3>
+<ul>
+<li><strong>C01 / source_statement / preliminary</strong>：Salesforce于2026年12月3日发布Agent Identity与Agent Memory，为每个智能体赋予独立身份与不超其代表员工的权限上限，并基于Data 360提供共享业务记忆与知识图谱，覆盖Claude、ChatGPT、Copilot、Gemini等第三方智能体；身份与scoped access于12月8日全面可用。 <a href="https://www.eneralabs.com/blog/salesforce-agent-identity-memory-enterprise-2026/">S01</a></li>
+<li><strong>C02 / source_statement / preliminary</strong>：Spring团队与JetBrains于2026年12月3日发布实验性Spring AI Agent框架（Java/Kotlin），用于在Spring Boot应用内构建智能体，支持可测试工作流步骤与恢复/审批暂停，孵化于spring-projects-experimental仓库，计划2027年5月随Spring AI 3.0合并。 <a href="https://newruntime.com/posts/spring-team-and-jetbrains-release-experimental-spring-ai-a85a6d/">S02</a></li>
+<li><strong>C03 / source_statement / preliminary</strong>：OpenAI Agents SDK v1.0.0-alpha.3于2026年12月2日发布，Codex循环成为默认Agent，旧Python循环移至classic命名空间，仅通过GitHub分发平台轮子、未上PyPI；同期Claude Code 2.1.335新增Interrupt hook，Gemini CLI 0.73预览版收紧MCP OAuth。 <a href="https://www.aicassindra.com/research/2026/12/03/framework-watch-agents-sdk-1-0-alpha-3-codex-default-claude-code-interrupt-hook-promptfoo-0-127.html">S03</a></li>
+<li><strong>C04 / source_statement / preliminary</strong>：Ai2于2026年12月1日发布开源深度研究智能体DR-Tulu2-4B（基于Qwen3.5-4B，128K上下文、单次最多150次工具调用）及训练框架DR-Anything，在10项基准中的9项领先开源深度研究智能体；训练在离线模拟搜索环境中完成，搜索成本从17.52美元对应的186秒降至0.8秒，权重与方法均以Apache 2.0开源。 <a href="https://vibefix.work/en/explore/ai2-dr-tulu-2-open-deep-research-agent-december-2026">S04</a></li>
+<li><strong>C05 / source_statement / preliminary</strong>：Laravel于2026年12月1日发布Converse开源包与Agent Kit starter kit：Converse用一套API把智能体接入Slack、Telegram、GitHub与Web聊天，Agent Kit预集成AI SDK、Converse、MCP与Boost。 <a href="https://rescuephp.com/news/laravel-converse-agent-kit-ai-agents-slack-telegram-github-web-chat">S05</a></li>
+<li><strong>C06 / source_statement / preliminary</strong>：12月发布的NL2Repo-Pro基准（150个真实开源库，中位约7.4万行代码）显示：Claude Opus 5.5在Claude Code中以61.7%特征接受率领先、测试通过率87.2%，但150个库中仅7个被完整实现；GPT-6.1 Sol为47.1%，揭示“测试通过”与“功能完整交付”之间存在显著差距。 <a href="https://explainx.ai/blog/nl2repo-pro-agent-library-benchmark-far-december-2026?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=blog">S06</a></li>
+<li><strong>C07 / source_statement / preliminary</strong>：牛津与帝国理工12月3日宣布多智能体系统AgentSLR：用gpt-oss-120b将系统综述处理时间从385人工小时降至20小时（19.3倍），日历时间从48.1个工作日降至0.83天，但作者明确结论为当前大模型在政策关键合成中仍不可自主部署，专家人工监督不可或缺。 <a href="http://casrai.org/news/oxford-imperial-agentslr-ai-systematic-literature-review-study-2026">S07</a></li>
+<li><strong>C08 / fact / preliminary</strong>：中国信通院12月1日在北京“2026人工智能+产业生态大会”启动智能体互联“燎原计划”并发布智能体互联协同平台1.0，将在制造、金融、政务、能源、通信等领域遴选场景并验证智能体网关与多智能体协同平台的实际互联能力；信通院研判当前智能体应用仍处单点试点阶段。 <a href="https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=23792">S08</a></li>
+<li><strong>C09 / fact / preliminary</strong>：12月1日北京亦庄智能体操作系统大会发布国内首个开源智能体操作系统灵玑OS V1.0及《智能体操作系统白皮书》V1.0，定位解决智能体从对话走向真实应用时的存量软件打通、安全执行与多智能体协作问题，同步启动联合创新实验室与“灵玑生态伙伴计划”。 <a href="https://www.zidonghua.com.cn/news/exhibition/422597.html">S09</a></li>
+<li><strong>C10 / source_statement / unverified</strong>：阿里千问11月30日以预览版发布实时语音模型Qwen-Audio-3.1-Live，采用全双工架构可边听边说，后台集成负责执行任务的Harness架构，公司自述10项测试综合平均83.65分（GPT-Live-1为64.21分），该成绩未经第三方验证。 <a href="https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=23792">S10</a></li>
+<li><strong>C11 / source_statement / preliminary</strong>：12月1日起，OpenAI Codex云端任务新增Browser Use与Computer Use能力，可在云端浏览器中打开URL点击验证、或在云端计算机的应用中操作，无需安装Playwright；同日三家云端编码智能体定价对齐：ChatGPT Plus与Claude Pro均为20美元/月起，Copilot Pro为10美元/月起。 <a href="https://builderbriefai.com/compare/claude-code-vs-openai-codex/">S11</a></li>
+<li><strong>C12 / forecast / preliminary</strong>：Gartner预测到2027年底超40%的智能体AI项目将被取消，主因是成本攀升、商业价值不清与风控不足；McKinsey调查显示仅23%的组织在某处规模化部署智能体、且单一业务职能内规模化比例不超过10%，adoption广而深度薄。 <a href="https://www.patechlabs.com/m/news/why-enterprise-ai-agents-fail-in-production-2026-guide">S12</a></li>
+<li><strong>C13 / source_statement / preliminary</strong>：企业智能体的主要瓶颈不在模型本身，而在记忆、治理、可观测性与集成等系统工程缺失；MIT称95%企业GenAI试点无可衡量财务影响，某财富50强IT负责人估计仅3%企业级智能体真正投产；安全研究称91%针对生产力智能体的成功攻击以静默数据外泄告终。 <a href="https://www.atolio.com/blog/future-of-agent-building">S13</a></li>
+<li><strong>C14 / inference / preliminary</strong>：窗口内发布呈现基础设施收敛趋势：身份与权限、记忆、操作系统、互联平台与主流语言框架同时补位，表明竞争焦点正从单一模型能力转向智能体运行所需的身份、记忆、互联与治理层；该判断为基于所列发布的归纳，未经独立验证。 <a href="https://www.eneralabs.com/blog/salesforce-agent-identity-memory-enterprise-2026/">S01</a> <a href="https://newruntime.com/posts/spring-team-and-jetbrains-release-experimental-spring-ai-a85a6d/">S02</a> <a href="https://www.aicassindra.com/research/2026/12/03/framework-watch-agents-sdk-1-0-alpha-3-codex-default-claude-code-interrupt-hook-promptfoo-0-127.html">S03</a> <a href="https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=23792">S08</a> <a href="https://www.zidonghua.com.cn/news/exhibition/422597.html">S09</a></li>
+<li><strong>C15 / fact / preliminary</strong>：工信部《关于加强智能体终端设备进网管理的通知》（工信厅信管〔2026〕42号）官方发布日期为2026年10月24日，不在11月30日至12月6日窗口内；其在窗口内被媒体集中解读为“智能体准生证”并热议，仅作背景，不计为窗口内新事实。 <a href="https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_0d3e6e2b3e3a4b3e9a8b7c6d5e4f3a2b1.html">S14</a></li>
+</ul>
+<p><strong>S01</strong> <a href="https://www.eneralabs.com/blog/salesforce-agent-identity-memory-enterprise-2026/">Salesforce Agent Identity and Memory enterprise agent infrastructure 2026</a> · Enera Labs
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：Enera Labs博客文章。
+- 原文支持：Salesforce发布Agent Identity与Agent Memory，身份权限不超代表员工，基于Data 360提供共享记忆与知识图谱，覆盖第三方智能体，12月8日全面可用。
+- 限制：二手摘要，未直接核验官方公告原文与可用范围细节。</p>
+<p><strong>S02</strong> <a href="https://newruntime.com/posts/spring-team-and-jetbrains-release-experimental-spring-ai-a85a6d/">Spring team and JetBrains release experimental Spring AI Agent framework</a> · New Runtime
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：New Runtime文章。
+- 原文支持：Spring与JetBrains发布实验性Spring AI Agent框架，支持可测试步骤与恢复/审批暂停，计划2027年5月随Spring AI 3.0合并。
+- 限制：二手摘要，未直接核验仓库与发布说明原文。</p>
+<p><strong>S03</strong> <a href="https://www.aicassindra.com/research/2026/12/03/framework-watch-agents-sdk-1-0-alpha-3-codex-default-claude-code-interrupt-hook-promptfoo-0-127.html">Framework watch: Agents SDK 1.0 alpha.3, Codex default, Claude Code interrupt hook</a> · AI Cassindra
+- 发布：2026-12-03；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：AI Cassindra研究文章。
+- 原文支持：OpenAI Agents SDK v1.0.0-alpha.3发布，Codex循环成为默认Agent；同期Claude Code新增Interrupt hook，Gemini CLI收紧MCP OAuth。
+- 限制：二手摘要，未直接核验GitHub发布页与各CLI更新日志。</p>
+<p><strong>S04</strong> <a href="https://vibefix.work/en/explore/ai2-dr-tulu-2-open-deep-research-agent-december-2026">Ai2 DR-Tulu-2 open deep research agent December 2026</a> · VibeFix
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：VibeFix文章。
+- 原文支持：Ai2发布开源深度研究智能体DR-Tulu2-4B及训练框架DR-Anything，10项基准中9项领先开源深度研究智能体，离线模拟训练大幅降低搜索成本，Apache 2.0开源。
+- 限制：二手摘要，未直接核验论文、权重仓库与逐项基准成绩。</p>
+<p><strong>S05</strong> <a href="https://rescuephp.com/news/laravel-converse-agent-kit-ai-agents-slack-telegram-github-web-chat">Laravel Converse and Agent Kit for AI agents</a> · RescuePHP
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：RescuePHP新闻。
+- 原文支持：Laravel发布Converse开源包与Agent Kit starter kit，一套API接入Slack、Telegram、GitHub与Web聊天，预集成AI SDK、Converse、MCP与Boost。
+- 限制：二手摘要，未直接核验发布说明与仓库。</p>
+<p><strong>S06</strong> <a href="https://explainx.ai/blog/nl2repo-pro-agent-library-benchmark-far-december-2026?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=blog">NL2Repo-Pro agent library benchmark</a> · ExplainX
+- 发布：2026-12-02；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：benchmark_media；读取：secondary；定位：ExplainX博客。
+- 原文支持：NL2Repo-Pro基准显示Claude Opus 5.5以61.7%特征接受率领先、测试通过率87.2%，但仅7/150个库完整实现；GPT-6.1 Sol为47.1%。
+- 限制：二手摘要，基准方法、特征接受率定义与完整实现判定标准未展开。</p>
+<p><strong>S07</strong> <a href="http://casrai.org/news/oxford-imperial-agentslr-ai-systematic-literature-review-study-2026">Oxford Imperial AgentSLR AI systematic literature review study 2026</a> · CASRAI
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：research_media；读取：secondary；定位：CASRAI新闻。
+- 原文支持：牛津与帝国理工宣布AgentSLR，系统综述处理时间从385人工小时降至20小时，但作者明确当前大模型在政策关键合成中仍不可自主部署，专家监督不可或缺。
+- 限制：二手摘要，未直接核验研究论文全文与评估方法。</p>
+<p><strong>S08</strong> <a href="https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=23792">中国信通院智能体互联“燎原计划”与互联协同平台1.0</a> · KIMKJ AI简报
+- 发布：2026-12-04；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：KIMKJ AI简报文档。
+- 原文支持：中国信通院12月1日启动智能体互联“燎原计划”并发布智能体互联协同平台1.0，将在多领域遴选场景验证互联能力；研判当前智能体应用仍处单点试点阶段。
+- 限制：二手摘要，遴选场景清单与平台具体能力未展开。</p>
+<p><strong>S09</strong> <a href="https://www.zidonghua.com.cn/news/exhibition/422597.html">国内首个开源智能体操作系统灵玑OS V1.0发布</a> · 自动化网
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：自动化网新闻。
+- 原文支持：北京亦庄智能体操作系统大会发布国内首个开源智能体操作系统灵玑OS V1.0及白皮书V1.0，定位解决存量软件打通、安全执行与多智能体协作问题。
+- 限制：二手摘要，技术架构、开源许可与可用组件清单未展开。</p>
+<p><strong>S10</strong> <a href="https://kimkj.com/zh/ai-board-zh/?mod=document&amp;uid=23792">阿里千问Qwen-Audio-3.1-Live预览发布</a> · KIMKJ AI简报
+- 发布：2026-12-04；事件：2026-11-30；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：KIMKJ AI简报文档。
+- 原文支持：阿里千问11月30日预览发布实时语音模型Qwen-Audio-3.1-Live，全双工架构，后台集成Harness架构；公司自述10项测试综合平均83.65分，该成绩未经第三方验证。
+- 限制：二手摘要，厂商自述成绩未经第三方验证，测试清单与方法未展开。</p>
+<p><strong>S11</strong> <a href="https://builderbriefai.com/compare/claude-code-vs-openai-codex/">Claude Code vs OpenAI Codex comparison</a> · Builder Brief AI
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：Builder Brief AI对比文章。
+- 原文支持：12月1日起Codex云端任务新增Browser Use与Computer Use能力；三家云端编码智能体定价对齐，ChatGPT Plus与Claude Pro为20美元/月起，Copilot Pro为10美元/月起。
+- 限制：二手摘要，未直接核验官方定价页与功能可用范围。</p>
+<p><strong>S12</strong> <a href="https://www.patechlabs.com/m/news/why-enterprise-ai-agents-fail-in-production-2026-guide">Why enterprise AI agents fail in production 2026 guide</a> · PaTech Labs
+- 发布：2026-12-04；事件：2026-12-04；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：PaTech Labs文章。
+- 原文支持：Gartner预测到2027年底超40%的智能体AI项目将被取消；McKinsey调查显示仅23%的组织在某处规模化部署智能体，单一业务职能内规模化比例不超过10%。
+- 限制：二手摘要，原始报告版本、样本与统计口径未展开，预测本身未经验证。</p>
+<p><strong>S13</strong> <a href="https://www.atolio.com/blog/future-of-agent-building">Future of agent building</a> · Atolio
+- 发布：2026-12-04；事件：2026-12-04；查阅：2026-12-06。
+- 来源族：industry_media；读取：secondary；定位：Atolio博客。
+- 原文支持：企业智能体瓶颈在记忆、治理、可观测性与集成等系统工程缺失；MIT称95%企业GenAI试点无可衡量财务影响，仅3%企业级智能体真正投产；91%针对生产力智能体的成功攻击以静默数据外泄告终。
+- 限制：二手摘要，原始研究版本、样本与统计口径未展开。</p>
+<p><strong>S14</strong> <a href="https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_0d3e6e2b3e3a4b3e9a8b7c6d5e4f3a2b1.html">关于加强智能体终端设备进网管理的通知（工信厅信管〔2026〕42号）</a> · 工业和信息化部
+- 发布：2026-10-24；事件：2026-10-24；查阅：2026-12-06。
+- 来源族：government；读取：secondary；定位：检索核实记录。
+- 原文支持：工信部《关于加强智能体终端设备进网管理的通知》（工信厅信管〔2026〕42号）发布于2026年10月24日，12月初被媒体集中解读为“智能体准生证”。
+- 限制：背景引用，未直接核验通知原文；窗口内热议的具体媒体范围未展开。</p>
+<p>检索缺口：
+- 未直接核验Salesforce Agent Identity与Agent Memory的官方公告原文与12月8日可用范围细节
+- NL2Repo-Pro基准的方法细节、特征接受率定义与完整实现判定标准未在材料中展开
+- Qwen-Audio-3.1-Live的10项测试清单、评分方法与第三方复核缺失
+- DR-Tulu2-4B的10项基准清单与逐项成绩、离线模拟环境与真实搜索环境的差距未展开
+- 灵玑OS V1.0的技术架构、开源许可证与实际可用组件清单未在材料中展开
+- 信通院“燎原计划”遴选场景清单、验证时间表与互联协同平台1.0的具体能力未展开
+- 12月3日五款开源框架实测对比（6500次运行）的原始数据与方法未作为关键事实纳入
+- Gartner、McKinsey、MIT等反证引用的原始报告版本、样本与统计口径未在材料中展开
+- Codex云端Browser Use与Computer Use的可用范围、限制与定价细节未展开</p>
+<p>检索日志：AI agent framework release December 2026（discovery）；AI agent benchmark evaluation news December 2025 2026（discovery）；AI智能体 12月 最新进展 发布（discovery）；智能体 Agent 框架 评测 2026年12月（discovery）；AI agents fail limitations enterprise deployment problems December 2026（counterevidence）；OpenAI Codex agent Claude Code December 2026 news（verification）；工信部 智能体 进网管理 通知 2026年12月（verification）；中国信通院 智能体互联 燎原计划 12月1日（verification）。</p>
+<h2 id="ai">三、AI 硬件</h2>
+<p><strong>关键议题</strong>：2026年12月初AI硬件呈现云端算力与推理分工加速、内存短缺收紧与AI眼镜集中上市并行的格局，但需求回报与供应约束的反证同时出现。</p>
+<p>选题依据：选题依据为2026年12月1-4日窗口内AI硬件同时出现三条可核查主线：AWS re:Invent与英伟达-Cerebras合作代表的云端算力与推理分工升级、AMD与IDC表态代表的内存供应约束、Snap与谷歌/三星及深圳厂商代表的AI眼镜集中上市，另有12月4日AI股下跌作为需求回报的反证，议题完整且正反证据俱全。</p>
+<p><strong>当前判断</strong>：当前最经得起检验的判断是V03修订后的主张：2026年12月1-4日窗口内，AI眼镜出现三条可观察的供给侧落地事实，构成多路线并行试验的起点——Snap Specs开始向预订用户发货并公开2195美元定价，谷歌/三星公布12月10日发售与395美元起、449美元起定价但尚未发售，深圳七家企业集中发布但价格与上市细节未展开；终端需求是否成立仍未证明。小米AI眼镜Pro仅为未经确认的传闻，不计入已落地事实。 <a href="https://karlobag.eu/en/technology/snap-specs-ar-glasses-begin-shipping-standalone-computing-platform-with-color-di-clr1b/">S09</a> <a href="https://thetechhacker.com/news/google-gemini-glasses-launch-price/">S10</a> <a href="https://finance.sina.cn/2026-12-04/detail-inkaxtct5866834.d.html">S11</a></p>
+<p>优选：V03；置信度：medium。V03的核心事实有C11与C13为supported、C12为有明确价格与发售日的preliminary，且主动排除未证实的C14、拒绝虚构数字门槛；但三条路线均无销量、退货与留存数据，C12尚未发售，需求结论仍为低置信度未决。
+成立条件：结论仅限2026年12月1-4日窗口内的发货、定价与发布事实；“多路线并行试验起点已出现”为供给侧判断，不等同于需求成立、体验可用或销量达标；谷歌/三星12月10日发售在材料时点尚未发生，需以实际发售核对；不使用C14作为裁决依据。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_11">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V01</strong>（乐观情景分析者；代表供给侧扩张叙事：以厂商发布与部署计划为据，强调算力与推理架构升级本身即构成增长动能。）：云端算力与推理分工升级将实质降低智能体推理成本、扩大部署规模，Rubin、Trainium3SR与GB300+CS-3的组合是下一阶段的主线。
+- 限定：结论限于2026年12月1-4日窗口内的供给侧发布与计划层面，置信度为中等偏低的条件性判断：仅在厂商性能宣称基本兑现、有限预览顺利扩至规模部署、且内存与供应约束不显著抬高系统成本的前提下成立；不构成对已实现推理成本下降或终端需求规模的证明。
+- 最强反证：最强反证来自约束与回报两端：C08与C10显示内存短缺至少持续至2028年下半年、AMD CTO警告或持续至2030年，内存涨价与供应紧张可能抵消算力升级带来的单位成本收益；C15显示OpenAI 11月底年化收入约500亿美元、与两个月前持平且比四季度内部目标低近20%，12月4日英伟达跌约7.7%、AMD跌4%-8%，市场正在质疑算力投入的回报是否成立。若需求侧付费意愿未跟上或内存成本持续攀升，供给侧升级可能只扩大产能而不降低实际推理成本，部署规模也可能低于计划。 <a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">S01</a> <a href="https://www.aigc.bar/en/AI%E8%B5%84%E8%AE%AF%E6%96%87%E7%AB%A0/2026/12/02/aws-reinvent-agentic-ai-chips-models-update">S02</a> <a href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference">S03</a> <a href="https://servernewshub.com/asus-xa-p8n-e2x-vera-rtx-pro-server-2026/">S05</a> <a href="https://www.sotkn.com/catalyst/amd-2027-growth-memory-locked-helios/">S07</a></p>
+<p><strong>观点 V02</strong>（谨慎情景分析者；代表约束与回报质疑叙事：以AMD、IDC的供应预测与市场下跌为据，强调供给约束与需求回报是当前的主要风险。）：内存短缺至少持续至2028年下半年、甚至2030年，将抬高终端价格并挤压PC与手机出货；同时OpenAI收入不及内部目标与12月4日AI股下跌表明，大规模算力投入的回报尚未被验证，供给约束与需求回报是当前AI硬件的主要风险。
+- 限定：置信度中低：结论建立在两项预测与一项二手转述的事实之上，属初步判断。适用范围限于2027-2028年终端市场（PC与手机出货、均价）与近期的市场情绪；不构成对AI算力长期回报的否定，也不排除供给扩产改变短缺时长。
+- 最强反证：最强反证来自供给侧扩张叙事：AWS的Rubin与Trainium3SR、英伟达与Cerebras的推理分工合作、HPE出货AMD Helios机架方案，表明算力供给仍在加速；AMD自身在锁定2027年供应的同时预计总收入增长超80%，说明短缺未必压垮头部厂商；单日股价下跌与一家公司的收入未达目标，不足以证明7500亿美元量级的算力承诺整体无法兑现，内存产能扩产或需求走弱都可能缩短短缺周期。 <a href="https://finance.biggo.com/news/d0b951c6-1d47-45eb-9d04-f9fcb7bc5184">S06</a> <a href="https://explorineer.com/en/news/pc-and-phone-buyers-face-another-two-years-of-memory-misery--0e89ba74-3a70-42d1-8341-31e425514125">S08</a> <a href="https://cryptobriefing.com/nvidia-amd-lead-nasdaq-ai-selloff/">S13</a></p>
+<p><strong>观点 V03</strong>（终端硬件观察者；代表终端形态试验叙事：以发货、定价与发布密度为据，强调形态分化已落地，但需求成立与否尚未证明。）：AI眼镜正从概念走向发货与定价落地，Snap的高价AR路线与谷歌/三星的无显示轻量路线、深圳厂商的集中发布构成多路线并行试验，但销量与体验仍待验证。
+- 限定：结论仅限2026年12月1-4日窗口内的发货、定价与发布事实：'多路线并行试验已落地'为中等置信度；'需求成立与体验可用'为低置信度、尚未证明；小米相关内容仅为传闻，不计入已落地事实。
+- 最强反证：最强反证是发布密度不等于需求成立：Snap 2195美元高价可能只面向小众预订用户，谷歌/三星12月10日发售尚未发生且无显示屏可能限制体验，深圳七家发布未给价格与上市细节，小米Pro未经确认；若后续无销量、留存与复购数据，当前只能认定为供给侧集中试验，而非AI眼镜已被市场接受。 <a href="https://karlobag.eu/en/technology/snap-specs-ar-glasses-begin-shipping-standalone-computing-platform-with-color-di-clr1b/">S09</a> <a href="https://thetechhacker.com/news/google-gemini-glasses-launch-price/">S10</a> <a href="https://finance.sina.cn/2026-12-04/detail-inkaxtct5866834.d.html">S11</a> <a href="https://finance.sina.cn/tech/2026-12-03/detail-inkawmkc0269730.d.html?vt=4">S12</a></p>
+<h3 id="_12">少数意见与不确定性</h3>
+<p>少数意见：
+- V01的合理洞察：prefill/decode分工与大域并行在AWS、英伟达-Cerebras、华硕与HPE/AMD多条路线上同向出现，方向判断成立，应保留为有待成本证据检验的假说，适用条件是独立同工作负载成本数据出现且内存成本未抵消收益。
+- V02的合理洞察：内存短缺持续时间的预测在厂商与机构间收敛，终端挤压显示稀缺产能正向AI再分配，AI硬件的成本与可获得性风险成立；但硬瓶颈与全行业回报未决，适用条件是取得HBM/DRAM涨价幅度、交付周期与多家实验室回报数据后复核。</p>
+<p>不确定性及改变判断的条件：
+- 独立第三方在相同工作负载、并发与延迟约束下，Rubin相对P6e-GB300、Trainium3SR相对Trainium3或GPU基线、GB300+CS-3相对单独GB300的每token成本与能效为何，什么数据会改变V01的成本假说。
+- AI服务器HBM/DRAM的具体涨价幅度、交付周期与内存成本占比为何，短缺是否构成约束AI硬件本身的硬瓶颈，还是仅为成本与可获得性风险。
+- Snap与Gemini智能眼镜的实际销量、退货率、30天以上留存与补货/加单数据为何，谷歌/三星12月10日是否如期发售，什么数据会把“试验起点”升级为“需求成立”。
+- 除OpenAI外其他头部实验室的收入与算力回报数据为何，C15的华尔街日报原文与12月4日股价收盘口径核对结果为何，单日下跌能否推广为长期回报判断。
+- 英伟达与Cerebras合作的金额、订单规模与实测性能为何，Trainium3SR从有限预览扩至规模部署的定价、利用率与功耗为何。</p>
+<h3 id="_13">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：12月初AI硬件同时出现三条可核查信号：云端推理分工与大域并行加速、内存短缺预期拉长、AI眼镜多路线集中落地；但成本下降、硬瓶颈与终端需求三项关键判断均未被决定性证据证实。</li>
+<li><strong>需要</strong>：需要把三项判断从厂商宣称与机构预测，推进到可观测的成本、供应与需求证据：独立每token成本、HBM/DRAM涨价与交付周期、眼镜销量与留存。</li>
+<li><strong>方案</strong>：以V03修订主张为当前可站立的结论，以V01的成本假说与V02的短缺风险为待验证的跟踪项，按下述可验证动作逐项复核，不以发布密度或峰值算力代替成本与需求证明。</li>
+<li><strong>预演</strong>：若独立成本数据证实分工架构降本、内存涨价可控、眼镜出现可核查销量与补货，则三条线收敛为供给升级兑现为真实需求；若成本被内存抵消、或眼镜无留存与复购，则当前只能认定为供给侧试验期，应收窄部署与采购预期。</li>
+<li><strong>行动</strong>：
+   - 由跟踪者核对独立第三方同工作负载基准：Rubin相对P6e-GB300、Trainium3SR相对Trainium3或GPU基线、GB300+CS-3相对单独GB300的每百万token价格、每美元token数与每瓦token数，并记录实例定价与利用率 <a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">S01</a> <a href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference">S03</a>
+     时间：Trainium3SR扩量与Rubin实例定价公布后至2027年上半年；指标：同工作负载下的每百万token价格、每美元token数、每瓦token数；基线：P6e-GB300、Trainium3或GPU基线的同口径实测值。
+     停止/成功条件：取得独立同工作负载成本数据并判定净成本下降或被抵消；若2027年上半年仍无独立数据，则V01主张继续保持为未验证假说；阈值来源：分析者建议，材料中无每token成本阈值。
+   - 由跟踪者核对AI服务器HBM/DRAM涨价幅度、交付周期与内存成本占比，并对照终端出货与均价变化 <a href="https://finance.biggo.com/news/d0b951c6-1d47-45eb-9d04-f9fcb7bc5184">S06</a> <a href="https://explorineer.com/en/news/pc-and-phone-buyers-face-another-two-years-of-memory-misery--0e89ba74-3a70-42d1-8341-31e425514125">S08</a>
+     时间：2027年一至二季度财报与供应链数据公布后；指标：HBM/DRAM价格环比涨幅、交付周期、内存占系统成本比重；基线：2026年12月水平与IDC预测的2027年终端出货、均价。
+     停止/成功条件：能量化短缺对AI硬件是硬瓶颈还是成本与可获得性风险；若仍无量化数据，则V02主张不升级为硬瓶颈定论；阈值来源：分析者建议，材料中无HBM/DRAM涨价幅度阈值。
+   - 由跟踪者核对Snap与Gemini智能眼镜的公开销量、退货率、30天以上留存、日/周活跃使用与补货或加单，并核对谷歌/三星12月10日是否如期发售 <a href="https://karlobag.eu/en/technology/snap-specs-ar-glasses-begin-shipping-standalone-computing-platform-with-color-di-clr1b/">S09</a> <a href="https://thetechhacker.com/news/google-gemini-glasses-launch-price/">S10</a> <a href="https://finance.sina.cn/2026-12-04/detail-inkaxtct5866834.d.html">S11</a>
+     时间：2027年一季度；指标：公开出货或销售量、退货率、30天以上留存、补货或加单记录；基线：2026年12月3日Snap开始发货、12月10日谷歌/三星计划发售的起点。
+     停止/成功条件：三类证据中至少销量与留存同时可核查且出现持续性补货，则可复核需求成立；否则V03主张继续停留在供给侧试验起点；阈值来源：分析者建议，材料未提供可用于判定需求成立的具体数值门槛。
+   - 由跟踪者核对华尔街日报原文与交易所收盘数据，复核OpenAI收入口径与12月4日跌幅，并补查其他头部实验室收入与算力回报数据 <a href="https://cryptobriefing.com/nvidia-amd-lead-nasdaq-ai-selloff/">S13</a>
+     时间：2026年12月内；指标：华尔街日报原文数据、交易所收盘跌幅、其他实验室收入；基线：C15所述OpenAI年化收入约500亿美元、英伟达跌约7.7%、AMD跌4%-8%。
+     停止/成功条件：原文与收盘口径核对一致且有第二家实验室数据，则可复核回报判断；否则回报结论继续限于OpenAI一家且为未决；阈值来源：证据所给口径需核对，材料本身注明需以原文与交易所数据核对。</li>
+</ol>
+<h3 id="_14">证据账本</h3>
+<ul>
+<li><strong>C01 / fact / supported</strong>：AWS在2026年12月1日re:Invent上宣布EC2 P7-VeraRubin UltraServers与P7-Rubin实例正式可用，UltraServer由72颗Rubin GPU组成单一NVLink域，GPU算力为上一代P6e-GB300的2.3倍、显存带宽为2.4倍。 <a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">S01</a></li>
+<li><strong>C02 / fact / supported</strong>：AWS发布Trainium3SR推理芯片系统，Trainium3负责prefill、新SRAM芯片负责decode，Ergo Turbo在其上可达每秒2200个token，目前为有限预览。 <a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">S01</a></li>
+<li><strong>C03 / forecast / preliminary</strong>：Trainium4算力目标为Trainium3的10倍，预计2027年下半年投产。 <a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">S01</a></li>
+<li><strong>C04 / fact / preliminary</strong>：AWS计划2027-2028年再部署200万颗英伟达GPU，并称其数据中心已实现每14秒装好一颗AI芯片的部署速度。 <a href="https://www.aigc.bar/en/AI%E8%B5%84%E8%AE%AF%E6%96%87%E7%AB%A0/2026/12/02/aws-reinvent-agentic-ai-chips-models-update">S02</a></li>
+<li><strong>C05 / fact / supported</strong>：英伟达与Cerebras于2026年12月1日宣布多年战略合作，GB300 NVL72机架负责prompt处理、Cerebras CS-3负责token生成、由Dynamo编排，2026年内上Cerebras Cloud，2027年扩展至Vera Rubin NVL72与CS-4/CS-5；公告未披露金额、订单与性能数据。 <a href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference">S03</a></li>
+<li><strong>C06 / fact / preliminary</strong>：英特尔2026年12月3日发布Arc Pro B65 Super工作站GPU，最高频率2.75GHz、板载功耗260W，20个Xe2核心与32GB GDDR6不变，英特尔称其AI推理性能可达B70的91%。 <a href="https://letsdatascience.com/news/intel-launches-arc-pro-b65-super-with-275-ghz-clock-569ac94b">S04</a></li>
+<li><strong>C07 / fact / preliminary</strong>：华硕在GTC华盛顿（12月1-3日）发布XA P8N-E2X 4U服务器，搭载双颗英伟达Vera CPU（各88个Olympus核心）与最多8块RTX PRO 6000 Blackwell服务器版GPU，面向智能体编排与企业RAG，但未公布价格、上市日期与整机功耗。 <a href="https://servernewshub.com/asus-xa-p8n-e2x-vera-rtx-pro-server-2026/">S05</a></li>
+<li><strong>C08 / forecast / preliminary</strong>：AMD CTO Mark Papermaster在UBS会议上警告内存供应紧张或持续至2030年，AMD已锁定2027年内存、基板与先进封装供应并预计2027年总收入增长超80%，但PC市场将让出资源、2027年PC出货或两位数下滑。 <a href="https://finance.biggo.com/news/d0b951c6-1d47-45eb-9d04-f9fcb7bc5184">S06</a></li>
+<li><strong>C09 / fact / preliminary</strong>：HPE成为首批出货AMD Helios机架级MI450系列方案的OEM之一，双方还合作开发Helion Agentic AI Rack，并推出4款搭载第六代EPYC处理器的ProLiant Gen13服务器。 <a href="https://www.sotkn.com/catalyst/amd-2027-growth-memory-locked-helios/">S07</a></li>
+<li><strong>C10 / forecast / preliminary</strong>：IDC预计内存短缺至少持续至2028年下半年，2027年智能手机出货或再降12.6%至9.53亿部、PC出货再降11.2%至2.27亿部，手机均价2027年涨至682美元。 <a href="https://explorineer.com/en/news/pc-and-phone-buyers-face-another-two-years-of-memory-misery--0e89ba74-3a70-42d1-8341-31e425514125">S08</a></li>
+<li><strong>C11 / fact / supported</strong>：Snap Specs AR眼镜2026年12月3日开始向预订用户发货，售价2195美元，138克、52mm款先发，内置双骁龙处理器与51度视场角波导显示，新订单预计2027年初发货。 <a href="https://karlobag.eu/en/technology/snap-specs-ar-glasses-begin-shipping-standalone-computing-platform-with-color-di-clr1b/">S09</a></li>
+<li><strong>C12 / fact / preliminary</strong>：谷歌与三星的Gemini智能眼镜将于12月10日在美国发售，Warby Parker款395美元起、Gentle Monster款449美元起，1200万像素摄像头、续航约9小时，但镜片无显示屏，搭载Gemini 4 Live与实时翻译。 <a href="https://thetechhacker.com/news/google-gemini-glasses-launch-price/">S10</a></li>
+<li><strong>C13 / fact / supported</strong>：深圳2026年12月3日举办智能穿戴新品发布活动，雷鸟iO AI眼镜、谷东星宸全彩波导AI眼镜、闪极loomos L1等七家企业集中发布AI眼镜新品。 <a href="https://finance.sina.cn/2026-12-04/detail-inkaxtct5866834.d.html">S11</a></li>
+<li><strong>C14 / fact / unverified</strong>：小米AI眼镜Pro于2026年12月3日曝光，新增眼动追踪与5000万像素摄像头，主控或为BES2800及高通AR1+，有望12月10日与小米18系列一同发布，但小米未确认版本、规格与价格。 <a href="https://finance.sina.cn/tech/2026-12-03/detail-inkawmkc0269730.d.html?vt=4">S12</a></li>
+<li><strong>C15 / fact / preliminary</strong>：华尔街日报称OpenAI 11月底年化收入约500亿美元、与两个月前持平、比四季度内部目标低近20%，受GPT-6.2反响平淡拖累；2026年12月4日英伟达跌约7.7%、AMD跌4%-8%，纳斯达克跌超2%，市场质疑AI基建投入的回报。 <a href="https://cryptobriefing.com/nvidia-amd-lead-nasdaq-ai-selloff/">S13</a></li>
+<li><strong>C16 / fact / preliminary</strong>：英伟达CEO黄仁勋2026年12月3日出席美国参议院银行委员会听证会，就受限Blackwell芯片疑似流入中国企业接受质询；同日CNN调查称其2019年获批的高级别安全许可已不再有效。 <a href="https://coinpaper.com/39866/nvidia-vs-amd-stock-could-huang-s-loss-of-security-clearance-shift-the-ai-chip-race">S14</a></li>
+</ul>
+<p><strong>S01</strong> <a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">AWS re:Invent 2026 AI news updates</a> · About Amazon
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：cloud_vendor_official；读取：relevant_text；定位：AWS re:Invent 2026 AI news updates。
+- 原文支持：P7-VeraRubin UltraServers与P7-Rubin实例正式可用，72颗Rubin GPU单一NVLink域，算力为P6e-GB300的2.3倍、显存带宽2.4倍；Trainium3SR为Trainium3加SRAM芯片的推理系统，Ergo Turbo达每秒2200个token、有限预览；Trainium4算力目标为Trainium3的10倍，预计2027年下半年投产。
+- 限制：依据所提供OSINT摘录，未独立重读原文全文；性能倍数为厂商宣称口径，未见独立测试。</p>
+<p><strong>S02</strong> <a href="https://www.aigc.bar/en/AI%E8%B5%84%E8%AE%AF%E6%96%87%E7%AB%A0/2026/12/02/aws-reinvent-agentic-ai-chips-models-update">AWS re:Invent agentic AI chips models update</a> · AIGC.BAR
+- 发布：2026-12-02；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：AWS re:Invent agentic AI chips models update。
+- 原文支持：AWS计划2027-2028年再部署200万颗英伟达GPU，并称其数据中心已实现每14秒装好一颗AI芯片的部署速度。
+- 限制：二手转述，未见AWS官方原文与分型号、分季度明细；部署速度口径未经独立核实。</p>
+<p><strong>S03</strong> <a href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference">Cerebras and NVIDIA collaborate to accelerate agentic inference</a> · NVIDIA Newsroom
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：chip_vendor_official；读取：relevant_text；定位：NVIDIA Newsroom announcement。
+- 原文支持：英伟达与Cerebras宣布多年战略合作，GB300 NVL72负责prompt处理、Cerebras CS-3负责token生成、Dynamo编排，2026年内上Cerebras Cloud，2027年扩展至Vera Rubin NVL72与CS-4/CS-5；公告未披露金额、订单与性能数据。
+- 限制：依据所提供OSINT摘录，未独立重读原文全文；无金额、订单与性能数据，商业实质无法评估。</p>
+<p><strong>S04</strong> <a href="https://letsdatascience.com/news/intel-launches-arc-pro-b65-super-with-275-ghz-clock-569ac94b">Intel launches Arc Pro B65 Super with 2.75 GHz clock</a> · Let's Data Science
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：Intel Arc Pro B65 Super launch report。
+- 原文支持：英特尔12月3日发布Arc Pro B65 Super工作站GPU，最高频率2.75GHz、板载功耗260W，20个Xe2核心与32GB GDDR6不变，英特尔称其AI推理性能可达B70的91%。
+- 限制：二手转述，91%为厂商宣称，缺乏独立基准测试；未见价格与上市信息。</p>
+<p><strong>S05</strong> <a href="https://servernewshub.com/asus-xa-p8n-e2x-vera-rtx-pro-server-2026/">ASUS XA P8N-E2X Vera RTX PRO server 2026</a> · Server News Hub
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：ASUS XA P8N-E2X server report。
+- 原文支持：华硕在GTC华盛顿（12月1-3日）发布XA P8N-E2X 4U服务器，搭载双颗英伟达Vera CPU（各88个Olympus核心）与最多8块RTX PRO 6000 Blackwell服务器版GPU，面向智能体编排与企业RAG，但未公布价格、上市日期与整机功耗。
+- 限制：二手转述；价格、上市日期与整机功耗缺失，无法评估可获得性。</p>
+<p><strong>S06</strong> <a href="https://finance.biggo.com/news/d0b951c6-1d47-45eb-9d04-f9fcb7bc5184">AMD 2027 growth memory locked</a> · BigGo Finance
+- 发布：2026-12-02；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：AMD 2027 growth memory locked report。
+- 原文支持：AMD CTO Mark Papermaster在UBS会议上警告内存供应紧张或持续至2030年，AMD已锁定2027年内存、基板与先进封装供应并预计2027年总收入增长超80%，但PC市场将让出资源、2027年PC出货或两位数下滑。
+- 限制：二手转述的会议表态，持续至2030年与收入增长均为预测，非已实现事实。</p>
+<p><strong>S07</strong> <a href="https://www.sotkn.com/catalyst/amd-2027-growth-memory-locked-helios/">AMD 2027 growth memory locked Helios</a> · SOTKN
+- 发布：2026-12-02；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：AMD Helios HPE catalyst report。
+- 原文支持：HPE成为首批出货AMD Helios机架级MI450系列方案的OEM之一，双方还合作开发Helion Agentic AI Rack，并推出4款搭载第六代EPYC处理器的ProLiant Gen13服务器。
+- 限制：二手转述；出货量、客户与交付时间未披露。</p>
+<p><strong>S08</strong> <a href="https://explorineer.com/en/news/pc-and-phone-buyers-face-another-two-years-of-memory-misery--0e89ba74-3a70-42d1-8341-31e425514125">PC and phone buyers face another two years of memory misery</a> · Explorineer
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：analyst_forecast；读取：relevant_text；定位：IDC memory shortage forecast report。
+- 原文支持：IDC预计内存短缺至少持续至2028年下半年，2027年智能手机出货或再降12.6%至9.53亿部、PC出货再降11.2%至2.27亿部，手机均价2027年涨至682美元。
+- 限制：机构预测，非已实现数据；出货与均价均为2027年预测值。</p>
+<p><strong>S09</strong> <a href="https://karlobag.eu/en/technology/snap-specs-ar-glasses-begin-shipping-standalone-computing-platform-with-color-di-clr1b/">Snap Specs AR glasses begin shipping</a> · KarloBag
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：Snap Specs shipping report。
+- 原文支持：Snap Specs AR眼镜12月3日开始向预订用户发货，售价2195美元，138克、52mm款先发，内置双骁龙处理器与51度视场角波导显示，新订单预计2027年初发货。
+- 限制：二手转述；实际发货量与销量未披露。</p>
+<p><strong>S10</strong> <a href="https://thetechhacker.com/news/google-gemini-glasses-launch-price/">Google Gemini glasses launch price</a> · The Tech Hacker
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：Google Gemini glasses launch price report。
+- 原文支持：谷歌与三星的Gemini智能眼镜将于12月10日在美国发售，Warby Parker款395美元起、Gentle Monster款449美元起，1200万像素摄像头、续航约9小时，但镜片无显示屏，搭载Gemini 4 Live与实时翻译。
+- 限制：二手转述；12月10日为计划发售日，尚未发生，销量未知。</p>
+<p><strong>S11</strong> <a href="https://finance.sina.cn/2026-12-04/detail-inkaxtct5866834.d.html">深圳智能穿戴新品发布活动</a> · 新浪财经
+- 发布：2026-12-04；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：Shenzhen smart wearable launch report。
+- 原文支持：深圳12月3日举办智能穿戴新品发布活动，雷鸟iO AI眼镜、谷东星宸全彩波导AI眼镜、闪极loomos L1等七家企业集中发布AI眼镜新品。
+- 限制：二手转述；各产品价格、规格与上市细节未在材料中展开。</p>
+<p><strong>S12</strong> <a href="https://finance.sina.cn/tech/2026-12-03/detail-inkawmkc0269730.d.html?vt=4">小米AI眼镜Pro曝光</a> · 新浪财经
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：Xiaomi AI glasses Pro exposure report。
+- 原文支持：小米AI眼镜Pro于12月3日曝光，新增眼动追踪与5000万像素摄像头，主控或为BES2800及高通AR1+，有望12月10日与小米18系列一同发布，但小米未确认版本、规格与价格。
+- 限制：曝光传闻，未经小米确认；规格与发布日期均未证实，不得作为定论。</p>
+<p><strong>S13</strong> <a href="https://cryptobriefing.com/nvidia-amd-lead-nasdaq-ai-selloff/">Nvidia AMD lead Nasdaq AI selloff</a> · Crypto Briefing
+- 发布：2026-12-04；事件：2026-12-04；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：Nvidia AMD lead Nasdaq AI selloff report。
+- 原文支持：华尔街日报称OpenAI 11月底年化收入约500亿美元、与两个月前持平、比四季度内部目标低近20%，受GPT-6.2反响平淡拖累；12月4日英伟达跌约7.7%、AMD跌4%-8%，纳斯达克跌超2%，市场质疑AI基建投入的回报。
+- 限制：华尔街日报内容经二手转述，未直接取得原文；股价跌幅口径需以交易所收盘数据核对。</p>
+<p><strong>S14</strong> <a href="https://coinpaper.com/39866/nvidia-vs-amd-stock-could-huang-s-loss-of-security-clearance-shift-the-ai-chip-race">Nvidia vs AMD stock: Huang security clearance and AI chip race</a> · CoinPaper
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：media_secondary；读取：relevant_text；定位：Nvidia Huang Senate hearing report。
+- 原文支持：英伟达CEO黄仁勋12月3日出席美国参议院银行委员会听证会，就受限Blackwell芯片疑似流入中国企业接受质询；同日CNN调查称其2019年获批的高级别安全许可已不再有效。
+- 限制：二手转述；听证会结论与芯片流向调查结果未在材料中给出，安全许可状态引自CNN调查转述。</p>
+<p>检索缺口：
+- 英伟达与Cerebras合作未披露金额、订单规模与实测性能数据，无法评估商业与性能实质。
+- 华硕XA P8N-E2X未公布价格、上市日期与整机功耗，无法评估可获得性与部署成本。
+- 小米AI眼镜Pro的版本、规格与价格均未经小米确认，发布日期仅为传闻。
+- AWS计划再部署200万颗英伟达GPU的分型号、分季度与客户结构未披露，部署速度口径未经独立核实。
+- OpenAI收入数据引自华尔街日报经二手转述，未直接取得原文；12月4日股价跌幅的盘中与收盘口径需以交易所数据核对。
+- HPE Helios方案的出货量、客户与交付时间未披露；英特尔B65的91%推理性能为厂商宣称，缺乏独立基准测试。
+- Snap Specs与Gemini智能眼镜的实际销量、退货与用户留存数据缺失，无法判断终端需求是否成立。
+- 内存短缺对AI服务器HBM/DRAM的具体涨价幅度与交付周期的量化数据缺失，仅有机构预测与厂商表态。</p>
+<p>检索日志：AI hardware GPU chip launch December 2026（discovery）；Nvidia AMD AI chip news December 2026（discovery）；AI硬件 GPU AI芯片 最新发布 2026年12月（discovery）；英伟达 AMD AI芯片 新闻 2026年12月（verification）；AI glasses smart hardware launch December 2026（discovery）；AI chip memory shortage HBM supply constraint 2030 AMD CTO December 2026（counterevidence）；AI眼镜 智能硬件 发布 2026年12月（discovery）；AI芯片 内存短缺 涨价 显存不足 2026年12月（counterevidence）；AWS re:Invent December 1 2026 Trainium3SR Vera Rubin P7 UltraServer（verification）；Nvidia Cerebras partnership December 1 2026 GB300 CS-3（verification）；OpenAI 收入不及预期 英伟达 AMD 股价下跌 2026年12月4日（counterevidence）。</p>
+<h2 id="_15">四、具身智能</h2>
+<p><strong>关键议题</strong>：2026年12月初人形机器人从演示走向初步交付与量产准备，但成本、续航与融资降温等瓶颈与政策收紧并存，规模化落地仍待验证。</p>
+<p>选题依据：窗口内集中出现交付、量产、融资、出口管制与强制标准等多条进展，且同一窗口存在融资降温与落地瓶颈的明确反证，适合以韦青式辩论检验“放量”叙事的成立边界。</p>
+<p><strong>当前判断</strong>：2026年12月初人形机器人“放量叙事”至少被大幅打折：交付与试点信号真实存在，但按经独立核验的持续产能、班次级连续运行与接近目标成本的标准，尚无足够证据定性为已进入初步商业化或规模化落地；更准确的阶段是演示与试点为主、初步商业化处于未证实的过渡宣称阶段。政策与合规权重在窗口内上升，但未证实在2027年量产窗口内比成本、续航与融资更具决定性。 <a href="https://www.techtarget.com/news/startup-emerges-from-stealth-to-build-robot-brains/876101/">S05</a> <a href="https://que.com/humanoid-robots-are-clocking-in-from-chip-fabs-to-living-rooms-the-machines-just-got-real-jobs/">S08</a> <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">S14</a> <a href="https://www.jiemian.com/article/15375208.html">S15</a> <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">S07</a> <a href="https://m.ebrun.com/727742.html">S10</a> <a href="https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html">S11</a></p>
+<p>优选：V02；置信度：medium。V02的核心依据C14、C15、C16为supported且有量化对照，但C15部分指标为区间估计、无境动力个案未核实、融资降温归因不明；V01在质询后已撤回初步商业化定性，V03已收窄决定性主张，剩余分歧集中于缺失的持续性证据而非已证实的对立事实。
+成立条件：仅限2026年11月30日至12月4日窗口内账本证据；以持续产能、独立核验与班次级运行为判定标准；若出现全年实际产量、持续运行与成本续航的独立核验数据，结论需修正。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_16">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V01</strong>（乐观情景分析者；代表“放量叙事”：以产量预测、工厂投产、邮政分拣测试与多家交付数据为据，认为拐点已至。）：人形机器人已从演示进入初步交付与量产准备：2026年产量预计破10万台，工业与家庭场景均出现真实订单与交付，但这仍是初步阶段，而非已完成规模化量产。
+- 限定：范围限定为2026年12月初的初步阶段，置信度中等偏低：产量破10万台是预测，家庭交付是初期或小批量，工业应用多为试点或测试；结论在出现全年实际产量、持续产能与独立核验数据后需修正。
+- 最强反证：最强反证是瓶颈与融资数据（账本C15、C14，不属本方claim_ids，仅作反证引用）：电池续航仅2-4小时而非8-12小时班次需求，单价15-50万美元而非2-5万美元目标，灵巧操作成功率波动大，50家厂商中不到10家进入规模化试点；2026年10月中国具身智能融资仅33起、总额101.05亿元，较9月减少45%、较6月峰值减少约67%。若持续产能、成本与续航不能在2027年量产窗口前改善，当前交付可能只是小批量试点而非放量起点；本方承认该反证成立且直接限制结论强度。 <a href="https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/">S03</a> <a href="https://robottoday.com/industry-briefing?search-keywords=EO/IR">S04</a> <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">S07</a> <a href="https://que.com/humanoid-robots-are-clocking-in-from-chip-fabs-to-living-rooms-the-machines-just-got-real-jobs/">S08</a> <a href="https://m.ebrun.com/727742.html">S10</a> <a href="https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html">S11</a></p>
+<p><strong>观点 V02</strong>（审慎情景分析者；代表“瓶颈叙事”：以融资降温、续航与成本缺口、规模化试点不足及无境动力个案为据，要求以持续产能与独立核验为准。）：2026年12月初窗口内的“放量叙事”至少被大幅打折：成本、续航与灵巧操作的缺口未被弥合，多数厂商仍未进入规模化试点，融资在同一窗口明显降温，而被引用的交付数字多为企业自报、测试时段数据或未经独立验证的能力宣称，不能作为规模化落地已成立的证据。
+- 限定：限定为2026年12月初窗口内提供的证据范围内的判断，置信度为中等：可有把握地说放量叙事被大幅打折、规模化落地仍待验证，但“证伪”一词过强——现有证据不足以证明所有厂商均无进展，也不足以排除个别厂商后续转为持续产能的可能。C05、C08、C14、C15多为preliminary或自报/测试口径，结论随独立核验与后续持续数据可能修正。
+- 最强反证：最强反证是放量侧的产量与交付信号：2026年全年产量预计突破10万台、优必选柳州万台级工厂投产、智元上半年出货超8600台；1X NEO开始首批交付；乐享M1交付超2000台、VLAI一年累计出货近千台；ROBOTERA分拣效率翻倍。但这些反证在本材料中多为预计值、企业自报口径、初期交付或测试时段数据，缺乏留存、持续产能与独立核验，因此能削弱“全行业停滞”的极端表述，却不足以确立“规模化放量已成立”。 <a href="https://www.techtarget.com/news/startup-emerges-from-stealth-to-build-robot-brains/876101/">S05</a> <a href="https://que.com/humanoid-robots-are-clocking-in-from-chip-fabs-to-living-rooms-the-machines-just-got-real-jobs/">S08</a> <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">S14</a> <a href="https://www.jiemian.com/article/15375208.html">S15</a> <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">S07</a> <a href="https://m.ebrun.com/727742.html">S10</a> <a href="https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html">S11</a></p>
+<p><strong>观点 V03</strong>（政策与合规情景分析者；代表“规则叙事”：以出口管制、9项强制标准与军用机器人公开亮相为据，关注合规成本与市场准入而非单点交付数字。）：无论放量快慢，政策与合规已成为决定性变量：出口管制与强制标准将重塑供给结构，军用场景公开化进一步抬高地缘与合规权重。
+- 限定：范围限于中国2026年11月30日至12月4日窗口内的政策动向及其可预见的合规影响；方向判断置信度较高，即规则权重上升；对重塑幅度、生效时点与具体企业影响的置信度为中低。“决定性变量”为主张层面的判断，不等于已证明政策因素在短期内超过成本、续航或融资等因素；管制亦非全面封堵，一般双足人形机器人按C01口径一般不受影响。
+- 最强反证：最强反证：管制范围有限且留有豁口，标准尚在征求意见、研制周期长达18个月，短期内未必构成硬约束；小鹏已公开称其整机出口不受影响，若该合规口径成立，则管制对头部量产路线的直接冲击可能小于主张；军用画面为公开演示且含遥操作模式，未披露列装与性能，不能直接等同于军事需求已改变民用供给。另，交付与产量等市场变量仍可能在短期内主导叙事，政策权重需以标准文本、管制执行细则与企业合规成本的后续披露来检验。 <a href="https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html">S01</a> <a href="https://dig.watch/updates/humanoid-robots-china-mandatory-standards">S02</a> <a href="https://specslib.com/en/news/xpeng-iron-humanoid-price-over-44740-margin-target/">S06</a> <a href="https://que.com/chinas-humanoid-soldier-steps-out-of-the-lab-and-the-robot-race-just-went-military/">S13</a></p>
+<h3 id="_17">少数意见与不确定性</h3>
+<p>少数意见：
+- V01的合理洞察：多厂商、多场景在同一窗口出现交付、试点与产能建设信号，说明试点活动密度确实上升，可作为下一窗口追踪持续产能的线索，但不能单独作为已进入初步商业化的证据。
+- V03的合理洞察：出口管制与9项强制标准同在窗口内出现，政策权重方向性上升成立；受限物项出口与远期标准是两条可验证的传导路径，适用于评估达标关节、技术与软件供给方，而非一般双足整机出口。</p>
+<p>不确定性及改变判断的条件：
+- 中国2026年全年实际产量与统计口径未核实，10万台仍为预计值。
+- ROBOTERA类试点的班次级连续运行时长、持续效率、准确率与故障率未披露。
+- NEO首批实际交付量、留存与家庭持续使用表现未披露；乐享与VLAI交付数据为企业自报，未见独立核验。
+- Embo Cortex无独立基准与商业部署披露，40余项家务能力无法核验。
+- 小鹏IRON出口不受管制影响的合规细节未见官方逐项确认；管制清单下具体受限产品与企业未披露。
+- 融资降温的统计口径与原因归因未说明，无法判断是周期性回落还是结构性收紧。
+- 灵巧操作成功率只有波动大的定性描述，无统一可比阈值；军用机器人自主程度、列装状态与性能指标未披露。</p>
+<h3 id="_18">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：12月初多起交付、试点与产能信号容易被读作拐点已至，但账本内经独立核验的持续交付证据为空，融资却在同一窗口大幅回落，政策管制与强制标准又在收紧准入。</li>
+<li><strong>需要</strong>：需要一把可复核的标尺来区分同期发布的试点与预告集群和真正的持续商业化，而不是再数一次发布数量。</li>
+<li><strong>方案</strong>：以V02提出的六项同时成立条件为准绳追踪下一窗口：全年实际产量与口径、班次级持续产能、成本与续航向既有目标靠近且经独立核验、规模化试点厂商明显增多、融资回升有可核查归因、交付有第三方核验或留存数据；同时以V03的两条政策路径追踪受限物项与标准文本。</li>
+<li><strong>预演</strong>：若下一窗口上述条件同时成立，可改判初步规模化落地成立并转而追踪产能爬坡与成本曲线；若仅出现单点产量预计、企业自报交付或测试峰值，仍应维持大幅打折的判断，避免把试点密度误读为放量。</li>
+<li><strong>行动</strong>：
+   - 核实中国2026年全年实际产量与统计口径，区分生产量与出货量、是否含演示机与研究机，并与2025年约2万台、上半年超4万台衔接 <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">S07</a>
+     时间：2027年1月全年数据发布后两周内；指标：全年实际产量与口径说明是否披露；基线：C07预计突破10万台，尚未核实。
+     停止/成功条件：取得可核查的全年实际产量与口径说明，或确认该数据未发布并记录为未决；阈值来源：证据所给：C07预计值与上半年产量口径，分析者建议以实际值替代预计值。
+   - 追踪ROBOTERA类试点的班次级持续运行数据，包括连续运行时长、多班次持续分拣效率与准确率、故障率或执行器无故障运行时间 <a href="https://que.com/humanoid-robots-are-clocking-in-from-chip-fabs-to-living-rooms-the-machines-just-got-real-jobs/">S08</a> <a href="https://www.jiemian.com/article/15375208.html">S15</a>
+     时间：下一窗口至2027年第一季度；指标：连续运行时长是否接近8-12小时班次需求，持续效率是否维持在测试峰值附近；基线：C08测试时段约1200件/小时、准确率超90%，无连续运行时长与故障率。
+     停止/成功条件：取得班次级持续数据，或确认未披露并维持不改判；阈值来源：证据所给：C15班次需求8-12小时，C08测试时段基线。
+   - 核查量产机型成本与续航是否向目标靠近，要求经独立核验的实测或可核查报价，而非企业目标价或自报口径 <a href="https://www.jiemian.com/article/15375208.html">S15</a>
+     时间：2027年量产窗口内；指标：单价是否向2-5万美元目标明显靠近，续航是否向8-12小时靠近；基线：C15单价15-50万美元、续航2-4小时。
+     停止/成功条件：取得独立核验的成本与续航数据并与目标对照，或确认无此类数据；阈值来源：证据所给：C15目标值2-5万美元与8-12小时。
+   - 核查出口管制执行细则与9项强制标准进展，确认受限产品与企业范围、IRON合规口径是否有官方逐项确认、标准最终文本与实施时点 <a href="https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html">S01</a> <a href="https://dig.watch/updates/humanoid-robots-china-mandatory-standards">S02</a> <a href="https://specslib.com/en/news/xpeng-iron-humanoid-price-over-44740-margin-target/">S06</a>
+     时间：2026年12月29日管制生效前后及标准征求意见结束后；指标：管制清单、官方确认与标准文本是否发布；基线：C01管制12月29日生效、C02征求意见12月3-9日、C06企业口径未见官方确认。
+     停止/成功条件：取得执行细则或标准文本并评估具体影响，或确认未发布并记录为未决；阈值来源：证据所给：C01、C02、C06的事件时点与限制说明。</li>
+</ol>
+<h3 id="_19">证据账本</h3>
+<ul>
+<li><strong>C01 / fact / supported</strong>：中国商务部与海关总署11月30日公告，对部分腿式机器人相关物项实施出口管制，2026年12月29日起生效，涵盖达标腿式/轮足机器人、一体化关节、软件与技术；不能拼装成管制物项的双足人形机器人一般不受影响。 <a href="https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html">S01</a></li>
+<li><strong>C02 / fact / supported</strong>：工信部12月2日公示9项人形机器人强制性国家标准立项征求意见（12月3-9日），包括伦理设计、安全、充电、电磁兼容、数据记录等，每项研制周期18个月；伦理标准要求机器人持续表明机器身份、限制过度情感陪伴、一键关闭情感模式。 <a href="https://dig.watch/updates/humanoid-robots-china-mandatory-standards">S02</a></li>
+<li><strong>C03 / fact / supported</strong>：GlobalFoundries将成为首家汽车业外测试波士顿动力Atlas人形机器人的半导体厂商，现场测试2027年初开始，目前仅为结构化试点、尚未锁定量产任务；其Spot四足已在新加坡厂完成9万多次巡检、成功率99%。 <a href="https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/">S03</a></li>
+<li><strong>C04 / fact / supported</strong>：1X Technologies于12月3日开始首批NEO家庭人形机器人交付，面向开发者与部分消费者，定价2万美元或499美元/月，属初期交付而非全面铺开。 <a href="https://robottoday.com/industry-briefing?search-keywords=EO/IR">S04</a></li>
+<li><strong>C05 / source_statement / preliminary</strong>：Embo发布35B参数人形机器人大脑Cortex，称可自主完成40余项家务任务，并完成1.1亿美元种子轮融资（a16z领投）；但无独立基准与商业部署披露，能力主张未获独立验证。 <a href="https://www.techtarget.com/news/startup-emerges-from-stealth-to-build-robot-brains/876101/">S05</a></li>
+<li><strong>C06 / source_statement / preliminary</strong>：小鹏IRON定价超30万元（约4.47万美元）、目标毛利率约50%，2027年1月量产、Q1进店试岗、Q2公开销售，98%产量计划供外部商业客户；小鹏称合规审查后IRON整机出口不受12月29日出口管制影响。 <a href="https://specslib.com/en/news/xpeng-iron-humanoid-price-over-44740-margin-target/">S06</a></li>
+<li><strong>C07 / forecast / preliminary</strong>：中国人形机器人2026年全年产量预计突破10万台（2025年约2万台、上半年超4万台），优必选柳州万台级工厂投产、智元上半年出货超8600台。 <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">S07</a></li>
+<li><strong>C08 / fact / preliminary</strong>：ROBOTERA 45台人形机器人在中国邮政杭州中心测试，包裹分拣效率从500-600件/小时提升至约1200件/小时、准确率超90%，为测试时段数据而非持续产能。 <a href="https://que.com/humanoid-robots-are-clocking-in-from-chip-fabs-to-living-rooms-the-machines-just-got-real-jobs/">S08</a></li>
+<li><strong>C09 / fact / supported</strong>：Proception于12月1日以65000美元开售Pro-1双臂研究机器人，其中一对ProHand Gen 2灵巧手占50000美元；该公司由两名前特斯拉Optimus工程师创立，已获1100万美元种子轮融资。 <a href="https://theroboticsmedia.com/article/proception-pro-1-research-robot-dexterous-hands">S09</a></li>
+<li><strong>C10 / source_statement / preliminary</strong>：乐享科技完成数亿元Pre-A+轮融资，创业一年半五轮累计超10亿元；其M1家用小尺寸人形机器人截至11月底交付超2000台，万元级Bridge首发一周售罄1000台，均为企业自报口径。 <a href="https://m.ebrun.com/727742.html">S10</a></li>
+<li><strong>C11 / source_statement / preliminary</strong>：VLAI未来动力短时间内连续完成天使、天使+、天使++三轮融资，X1双臂机器人售价1.98万元起，称覆盖具身智能行业客户70%-80%、一年累计出货近千台，属企业自报口径。 <a href="https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html">S11</a></li>
+<li><strong>C12 / source_statement / preliminary</strong>：法拉第未来旗下FF EAI Robotics的人形机器人Futurist于12月3日在纽约第五大道亮相，售价89000美元，定位育儿助手与餐饮酒店服务，已售出约十余台全尺寸机型。 <a href="https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html">S12</a></li>
+<li><strong>C13 / fact / supported</strong>：中国12月3日央视军事频道首次公开军用人形机器人画面，展示其通过障碍、安放爆破物并指挥三台四足“机器狼”，原型覆盖工兵、防化与侦察三类角色，另有遥操作模式。 <a href="https://que.com/chinas-humanoid-soldier-steps-out-of-the-lab-and-the-robot-race-just-went-military/">S13</a></li>
+<li><strong>C14 / fact / supported</strong>：2026年10月中国具身智能融资仅33起、总额101.05亿元，较9月60起减少45%、较6月峰值308.92亿元减少约67%，融资降温与交付放量在同一窗口并存。 <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">S14</a></li>
+<li><strong>C15 / source_statement / preliminary</strong>：人形机器人仍面临落地瓶颈：电池续航仅2-4小时而非8-12小时班次需求、单价15-50万美元而非2-5万美元目标、灵巧操作成功率波动大；50家厂商中不到10家进入规模化试点，且无境动力称获10亿元订单但实际交付为零、10月欠薪停工。 <a href="https://www.jiemian.com/article/15375208.html">S15</a></li>
+<li><strong>C16 / inference / supported</strong>：交付放量与融资降温在同一窗口并存：产量预计破10万台、多家厂商报告交付与融资进展的同时，10月行业融资笔数与总额均大幅回落。 <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">S07</a> <a href="https://m.ebrun.com/727742.html">S10</a> <a href="https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html">S11</a> <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">S14</a></li>
+<li><strong>C17 / inference / supported</strong>：政策面在窗口内同步收紧与提速：出口管制即将生效，9项强制性国家标准进入立项征求意见，合规与标准化成为量产前置条件。 <a href="https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html">S01</a> <a href="https://dig.watch/updates/humanoid-robots-china-mandatory-standards">S02</a></li>
+<li><strong>C18 / inference / preliminary</strong>：家庭场景进入初期商业化，但规模与持续性未证实：NEO开始首批交付、M1交付超2000台、Futurist已售约十余台，均为初期或小批量口径，缺乏留存与持续使用证据。 <a href="https://robottoday.com/industry-briefing?search-keywords=EO/IR">S04</a> <a href="https://m.ebrun.com/727742.html">S10</a> <a href="https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html">S12</a></li>
+</ul>
+<p><strong>S01</strong> <a href="https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html">商务部、海关总署关于对部分腿式机器人相关物项实施出口管制的公告</a> · 商务部
+- 发布：2026-11-30；事件：2026-11-30；查阅：2026-12-06。
+- 来源族：官方公告；读取：relevant_text；定位：mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html。
+- 原文支持：11月30日公告对部分腿式机器人相关物项实施出口管制，2026年12月29日起生效，涵盖达标腿式/轮足机器人、一体化关节、软件与技术；不能拼装成管制物项的双足人形机器人一般不受影响。
+- 限制：仅依据提供的公告摘要，未逐条核对管制物项技术参数清单。</p>
+<p><strong>S02</strong> <a href="https://dig.watch/updates/humanoid-robots-china-mandatory-standards">中国人形机器人9项强制性国家标准立项征求意见</a> · Digital Watch
+- 发布：2026-12-02；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：行业媒体；读取：relevant_text；定位：dig.watch/updates/humanoid-robots-china-mandatory-standards。
+- 原文支持：工信部12月2日公示9项人形机器人强制性国家标准立项征求意见（12月3-9日），包括伦理设计、安全、充电、电磁兼容、数据记录等，每项研制周期18个月；伦理标准要求机器人持续表明机器身份、限制过度情感陪伴、一键关闭情感模式。
+- 限制：二手转述工信部公示，未直接核对公示原文与标准草案文本。</p>
+<p><strong>S03</strong> <a href="https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/">Boston Dynamics与GlobalFoundries扩大机器人合作</a> · Boston Dynamics
+- 发布：2026-12-02；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：企业公告；读取：relevant_text；定位：bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/。
+- 原文支持：GlobalFoundries将成为首家汽车业外测试波士顿动力Atlas人形机器人的半导体厂商，现场测试2027年初开始，目前仅为结构化试点、尚未锁定量产任务；其Spot四足已在新加坡厂完成9万多次巡检、成功率99%。
+- 限制：试点计划而非已投产；Spot巡检数据为企业披露，未见第三方核验。</p>
+<p><strong>S04</strong> <a href="https://robottoday.com/industry-briefing?search-keywords=EO/IR">1X NEO家庭人形机器人开始首批交付</a> · RobotToday
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：行业媒体；读取：relevant_text；定位：robottoday.com/industry-briefing。
+- 原文支持：1X Technologies于12月3日开始首批NEO家庭人形机器人交付，面向开发者与部分消费者，定价2万美元或499美元/月，属初期交付而非全面铺开。
+- 限制：未披露首批实际交付数量与留存、使用数据。</p>
+<p><strong>S05</strong> <a href="https://www.techtarget.com/news/startup-emerges-from-stealth-to-build-robot-brains/876101/">Embo发布35B参数人形机器人大脑Cortex并完成1.1亿美元种子轮融资</a> · TechTarget
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：科技媒体；读取：relevant_text；定位：techtarget.com/news/startup-emerges-from-stealth-to-build-robot-brains/876101/。
+- 原文支持：Embo发布35B参数人形机器人大脑Cortex，称可自主完成40余项家务任务，并完成1.1亿美元种子轮融资（a16z领投）；但无独立基准与商业部署披露，能力主张未获独立验证。
+- 限制：能力主张为企业自述，无独立基准与商业部署披露。</p>
+<p><strong>S06</strong> <a href="https://specslib.com/en/news/xpeng-iron-humanoid-price-over-44740-margin-target/">小鹏IRON定价超30万元、目标毛利率约50%</a> · SpecsLib
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：行业媒体；读取：relevant_text；定位：specslib.com/en/news/xpeng-iron-humanoid-price-over-44740-margin-target/。
+- 原文支持：小鹏IRON定价超30万元（约4.47万美元）、目标毛利率约50%，2027年1月量产、Q1进店试岗、Q2公开销售，98%产量计划供外部商业客户；小鹏称合规审查后IRON整机出口不受12月29日出口管制影响。
+- 限制：量产与销售时间为企业计划，尚未发生；出口不受管制影响为企业合规口径，未见官方逐项确认。</p>
+<p><strong>S07</strong> <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">中国人形机器人2026年全年产量预计突破10万台</a> · AI日报（guoshuaifu.cn）
+- 发布：2026-12-04；事件：2026-12-04；查阅：2026-12-06。
+- 来源族：行业媒体；读取：relevant_text；定位：guoshuaifu.cn/archives/AI-2026-12-04.html。
+- 原文支持：中国人形机器人2026年全年产量预计突破10万台（2025年约2万台、上半年超4万台），优必选柳州万台级工厂投产、智元上半年出货超8600台；但10万台为预计值而非已实现产量。
+- 限制：10万台为预计值而非已实现产量；产量口径与统计来源未在材料中说明。</p>
+<p><strong>S08</strong> <a href="https://que.com/humanoid-robots-are-clocking-in-from-chip-fabs-to-living-rooms-the-machines-just-got-real-jobs/">ROBOTERA人形机器人在中国邮政杭州中心测试分拣效率提升</a> · QUE.com
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：行业媒体；读取：relevant_text；定位：que.com/humanoid-robots-are-clocking-in-from-chip-fabs-to-living-rooms-the-machines-just-got-real-jobs/。
+- 原文支持：ROBOTERA 45台人形机器人在中国邮政杭州中心测试，包裹分拣效率从500-600件/小时提升至约1200件/小时、准确率超90%，为测试时段数据而非持续产能。
+- 限制：测试时段数据而非持续产能；未披露连续运行时长与故障率。</p>
+<p><strong>S09</strong> <a href="https://theroboticsmedia.com/article/proception-pro-1-research-robot-dexterous-hands">Proception开售Pro-1双臂研究机器人</a> · The Robotics Media
+- 发布：2026-12-02；事件：2026-12-02；查阅：2026-12-06。
+- 来源族：行业媒体；读取：relevant_text；定位：theroboticsmedia.com/article/proception-pro-1-research-robot-dexterous-hands。
+- 原文支持：Proception于12月1日以65000美元开售Pro-1双臂研究机器人，其中一对ProHand Gen 2灵巧手占50000美元；该公司由两名前特斯拉Optimus工程师创立，已获1100万美元种子轮融资。
+- 限制：面向研究市场的产品定价，不代表量产商用成本；未披露订单与交付量。</p>
+<p><strong>S10</strong> <a href="https://m.ebrun.com/727742.html">乐享科技完成数亿元Pre-A+轮融资</a> · 亿邦动力
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：财经媒体；读取：relevant_text；定位：m.ebrun.com/727742.html。
+- 原文支持：乐享科技完成数亿元Pre-A+轮融资，创业一年半五轮累计超10亿元；其M1家用小尺寸人形机器人截至11月底交付超2000台，万元级Bridge首发一周售罄1000台，均为企业自报口径。
+- 限制：融资与交付数据均为企业自报口径，未见独立核验；“售罄”未说明备货量。</p>
+<p><strong>S11</strong> <a href="https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html">VLAI未来动力连续完成三轮融资</a> · GlobeNewswire
+- 发布：2026-12-01；事件：2026-12-01；查阅：2026-12-06。
+- 来源族：企业通稿；读取：relevant_text；定位：globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html。
+- 原文支持：VLAI未来动力短时间内连续完成天使、天使+、天使++三轮融资，X1双臂机器人售价1.98万元起，称覆盖具身智能行业客户70%-80%、一年累计出货近千台，属企业自报口径。
+- 限制：覆盖率与出货量为企业自报口径；融资额未在材料中披露。</p>
+<p><strong>S12</strong> <a href="https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html">法拉第未来人形机器人Futurist纽约亮相</a> · Tech Xplore
+- 发布：2026-12-04；事件：2026-12-04；查阅：2026-12-06。
+- 来源族：科技媒体；读取：relevant_text；定位：techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html。
+- 原文支持：法拉第未来旗下FF EAI Robotics的人形机器人Futurist于12月3日在纽约第五大道亮相，售价89000美元，定位育儿助手与餐饮酒店服务，已售出约十余台全尺寸机型。
+- 限制：已售数量为约数且未说明交付状态；现场演示能力与真实服务表现未见独立验证。</p>
+<p><strong>S13</strong> <a href="https://que.com/chinas-humanoid-soldier-steps-out-of-the-lab-and-the-robot-race-just-went-military/">中国军用人形机器人首次公开画面</a> · QUE.com
+- 发布：2026-12-03；事件：2026-12-03；查阅：2026-12-06。
+- 来源族：行业媒体；读取：relevant_text；定位：que.com/chinas-humanoid-soldier-steps-out-of-the-lab-and-the-robot-race-just-went-military/。
+- 原文支持：中国12月3日央视军事频道首次公开军用人形机器人画面，展示其通过障碍、安放爆破物并指挥三台四足“机器狼”，原型覆盖工兵、防化与侦察三类角色，另有遥操作模式。
+- 限制：公开画面演示，未披露自主程度、列装状态与性能指标；部分动作为遥操作模式。</p>
+<p><strong>S14</strong> <a href="https://www.guoshuaifu.cn/archives/AI-2026-12-04.html">2026年10月中国具身智能融资降温数据</a> · AI日报（guoshuaifu.cn）
+- 发布：2026-12-04；事件：2026-12-04；查阅：2026-12-06。
+- 来源族：行业媒体；读取：relevant_text；定位：guoshuaifu.cn/archives/AI-2026-12-04.html。
+- 原文支持：反证：2026年10月中国具身智能融资仅33起、总额101.05亿元，较9月60起减少45%、较6月峰值308.92亿元减少约67%，融资降温与交付放量在同一窗口并存。
+- 限制：融资统计口径与收录范围未在材料中说明；降温原因未作归因。</p>
+<p><strong>S15</strong> <a href="https://www.jiemian.com/article/15375208.html">人形机器人落地瓶颈分析</a> · 界面新闻
+- 发布：2026-11-26；事件：2026-11-26；查阅：2026-12-06。
+- 来源族：财经媒体；读取：relevant_text；定位：jiemian.com/article/15375208.html。
+- 原文支持：反证：人形机器人仍面临落地瓶颈——电池续航仅2-4小时而非8-12小时班次需求、单价15-50万美元而非2-5万美元目标、灵巧操作成功率波动大；50家厂商中不到10家进入规模化试点，且无境动力称获10亿元订单但实际交付为零、10月欠薪停工。
+- 限制：瓶颈数据为行业分析口径，部分指标为区间估计；无境动力个案未见公司回应与独立核实。</p>
+<p>检索缺口：
+- 1X NEO首批实际交付量、留存与家庭使用表现未披露
+- Embo Cortex无独立基准测试与商业部署披露，40余项家务能力无法核验
+- 小鹏IRON出口不受管制影响的合规细节未见官方逐项确认
+- 中国2026年10万台产量为预计值，全年实际产量与统计口径待核实
+- ROBOTERA分拣数据为测试时段表现，持续产能、连续运行时长与故障率未披露
+- 乐享科技与VLAI的交付、出货与客户覆盖数据均为企业自报口径，未见独立核验
+- 无境动力10亿元订单与欠薪停工个案未见公司回应与独立核实
+- 融资降温的统计口径与原因归因未说明，无法判断是周期性回落还是结构性收紧
+- Atlas半导体厂试点的具体任务、验收标准与量产转化条件未披露
+- FF Futurist已售机型的交付状态与真实服务表现未披露
+- 军用人形机器人的自主程度、列装状态与性能指标未披露</p>
+<p>检索日志：embodied AI humanoid robot news December 2026（discovery）；具身智能 人形机器人 最新进展 2026年12月（discovery）；humanoid robot product launch funding December 2026（discovery）；人形机器人 量产 订单 融资 2026年12月（discovery）；Boston Dynamics Atlas GlobalFoundries semiconductor humanoid December 2026（verification）；humanoid robot limitations failure teleoperation hype skepticism 2026（counterevidence）；中国 人形机器人 出口管制 12月29日 腿式机器人 2026（verification）；1X NEO home humanoid deliveries Embo Cortex $110 million December 2026（discovery）；China nine mandatory national standards humanoid robots December 5 2026（discovery）；具身智能 融资降温 10月 融资笔数下降 人形机器人（counterevidence）；XPeng IRON humanoid price sales 2027 ROBOTERA parcels December 2026（verification）。</p>
+<h2 id="_20">各领域判断汇总</h2>
+<p>以下并列各领域判断，不据同期发生推断跨领域因果。</p>
+<ul>
+<li><strong>大模型前沿</strong>：优选 V03——在现有账本内，厂商自报排名与单一榜单分数只能作为待验证的线索，不能直接作为能力结论；M4的47分对Qwen4-35B-A3B的25分仍属线索，尚未满足升级为附条件初步结论的标准。</li>
+<li><strong>智能体生态</strong>：优选 V03——条件性优选 V03 修订后的主张：窗口内 Salesforce、信通院与灵玑 OS 分别在身份与记忆、互联平台、操作系统等治理相关供给上各自补位，但材料中无跨平台互通协议、身份联邦、可用组件清单或生产验证证据，故只能判断为“各自补位、互通未证”；决定规模化的关键变量仍是这些基础设施能否互通并通过落地验证，而非发布本身。V01 的供给侧集中补位观察仅保留为待验证假说，V02 的“发布密度不等于落地深度”方向性判断成立但定量部分不可作断言。</li>
+<li><strong>AI 硬件</strong>：优选 V03——当前最经得起检验的判断是V03修订后的主张：2026年12月1-4日窗口内，AI眼镜出现三条可观察的供给侧落地事实，构成多路线并行试验的起点——Snap Specs开始向预订用户发货并公开2195美元定价，谷歌/三星公布12月10日发售与395美元起、449美元起定价但尚未发售，深圳七家企业集中发布但价格与上市细节未展开；终端需求是否成立仍未证明。小米AI眼镜Pro仅为未经确认的传闻，不计入已落地事实。</li>
+<li><strong>具身智能</strong>：优选 V02——2026年12月初人形机器人“放量叙事”至少被大幅打折：交付与试点信号真实存在，但按经独立核验的持续产能、班次级连续运行与接近目标成本的标准，尚无足够证据定性为已进入初步商业化或规模化落地；更准确的阶段是演示与试点为主、初步商业化处于未证实的过渡宣称阶段。政策与合规权重在窗口内上升，但未证实在2027年量产窗口内比成本、续航与融资更具决定性。</li>
+</ul>
+<h2 id="_21">执行审计</h2>
+<p>各角色由宿主工作流子代理在独立会话中执行（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。
+阶段按证据账本→图尔敏→质询→回应→评议顺序提交，每阶段输出经程序校验（引用完整性、质询路由、打分与优胜者一致性）；阶段内有界修正2次，领域级第二遍重跑1次，仍不通过则如实中止该领域。证据账本日期经确定性归一化（非标准日期转为 ISO 并标注精度/原文，accessed 缺失默认填运行日期），background_reason 缺失时自动补全并打标，不再因此中止领域。
+报告由确定性程序渲染，只呈现已验收的阶段数据；秘书不新增跨领域事实或因果推断。
+源文支持度、代表性及推论有效性由研究者审查；程序通过不等于事实已验证。</p>
+<nav class="bottomnav"><a href="../index.html">← 全部报告</a><a href="#top">回到顶部 ↑</a></nav>
+<script src="../annotate.js" defer></script>
+</body></html>

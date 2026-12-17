@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>智能体自主进化 · 韦青式专题研究（2026-11-30)</title><link rel="stylesheet" href="../style.css"></head>
+<body id="top">
+<div class="topbar"><a href="../index.html">← 全部报告</a></div>
+<p class="meta">2026-11-30 · selfevolution · 原文 Markdown 同名文件</p>
+<h1 id="2026-11-30">智能体自主进化 · 韦青式专题研究（2026-11-30)</h1>
+<details class="toc" open><summary>目录</summary>
+<ul>
+<li><a href="#2026-11-30">智能体自主进化 · 韦青式专题研究（2026-11-30)</a><ul>
+<li><a href="#_1">一、自主进化方法</a><ul>
+<li><a href="#_2">观点分歧</a></li>
+<li><a href="#_3">少数意见与不确定性</a></li>
+<li><a href="#_4">门罗五步</a></li>
+<li><a href="#_5">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#rsi">二、RSI 递归自我改进</a><ul>
+<li><a href="#_6">观点分歧</a></li>
+<li><a href="#_7">少数意见与不确定性</a></li>
+<li><a href="#_8">门罗五步</a></li>
+<li><a href="#_9">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_10">三、智能体能力前沿</a><ul>
+<li><a href="#_11">观点分歧</a></li>
+<li><a href="#_12">少数意见与不确定性</a></li>
+<li><a href="#_13">门罗五步</a></li>
+<li><a href="#_14">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_15">各领域判断汇总</a></li>
+<li><a href="#_16">执行审计</a></li>
+</ul>
+</li>
+</ul>
+</details>
+<p>范围：2026-11-24 至 2026-11-30。</p>
+<p>方法：OSINT 与证据账本 → 图尔敏独立首轮 → 轮转质询 → 只回应实际收到的质询并修订 → 独立评议（五维等权打分，优胜者须为合计最高分） → 确定性渲染 → 门罗五步行动。
+评分为启发式比较，不是真相概率。正文只呈现分析结论，不展示辩论实录全文；关键事实可追溯到来源名、URL 与时间。</p>
+<h2 id="_1">一、自主进化方法</h2>
+<p><strong>关键议题</strong>：2026年11月24日至30日窗口内发布的自进化方法是否在可验证、可迁移的意义上真正有效，还是其收益主要来自评测捷径与特定模型和评测组合。</p>
+<p>选题依据：窗口内arXiv密集发布自进化方法成果（E2L、Sports Agent、EvoLink-Bench、Anchor、SEEK、SealedLoop、SED投毒研究），同时出现多项系统性反证（无反馈进化侵蚀专家知识、自进化技能难胜人工提示），需编制证据账本以区分真实增益与评测假象，并为后续辩论提供可追溯的论据。</p>
+<p><strong>当前判断</strong>：有条件优选V2修正后的主张：自进化增益可能来自评测捷径、格式红利或特定模型与评测组合，尤其适用于无反馈或弱反馈的技能、经验或记忆重写类方法；对E2L、Sports Agent、Anchor、SEEK等机制不同的方法，现有证据只能说其增益尚未通过换模型、换评测、长期运行三项复核，不能据此断言方法有效，也不能仅凭技能重写类对照结果断言其增益为捷径；若某方法通过三项复核且线上或执行指标增益保留，则承认该部分增益为方法本身的有效性。 <a href="https://arxiv.org/html/2611.34400">S03</a> <a href="https://ai.info/paper/how-feedback-free-self-evolution-reshapes-agent-skills-a-systematic-2611.25534">S08</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S09</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S06</a></p>
+<p>优选：V2；置信度：medium。核心对照证据方向一致且样本设计较大（512格对照、19,635个评分任务槽），但关键来源为二次转述或博客评述、未读原文，C12状态为conflicting，且四项窗口内方法均无跨条件复核数据，换条件后增益消失的具体数值分布未给出。
+成立条件：适用于以技能、经验或记忆重写为核心的自进化方法，以及窗口内2026年11月24日至25日发布的四项方法；不适用于已通过逐项三项复核且线上或执行指标保留的方法；结论限于账本证据范围，11月26日至30日新成果未覆盖，多数来源为摘要或二次转述、未读全文。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_2">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V1</strong>（乐观情景分析者；代表窗口内论文作者与产业押注者的主张：以E2L、Sports Agent、Anchor、SEEK的提升数字为依据，认为自进化方法已具备实际落地价值。）：窗口内多项自进化方法在受控评测中取得可量化的显著提升，梯度对齐筛选、密封裁判与持久状态约束正在把自进化从概念推向可工程化的阶段。
+- 限定：结论限定于窗口内（2026年11月24日至25日发布）四项方法的各自受控评测，置信度为中等偏低：数字本身可量化且方向一致，但因来源多为摘要或二次转述、未读全文，且缺乏跨条件复核，不能外推为自进化方法整体已成熟或可直接泛化到其他模型、任务与生产环境。
+- 最强反证：最强反证来自账本内的对照与退化证据：Which Failure的大样本对照实验发现自进化skill很少赢过几行人工提示，大涨分多来自答题格式与评测捷径，且换模型或换harness后增益可能消失或反转；无反馈自进化长期运行会系统性侵蚀专家知识，30轮后SkillsBench平均降14.6分；EvoLink-Bench显示没有任何框架在知识修订与任务能力两层都最优，持久状态更新不一定改善后续表现。因此，本方四项提升可能是特定模型与评测组合下的局部收益，而非方法本身的普遍有效性；若不能通过换模型、换评测、长期运行三项复核，乐观结论即不成立。 <a href="https://arxiv.org/abs/2611.32390v1">S01</a> <a href="https://arxiv.org/abs/2611.33700v1">S02</a> <a href="https://arxiv.science/abs/2611.10382">S04</a> <a href="https://AI.INFO/paper/seek-self-evolution-through-execution-knowledge-for-agentic-robot-2611.33915">S05</a></p>
+<p><strong>观点 V2</strong>（审慎怀疑者；代表Which Failure与EvoLink-Bench等对照评测揭示的立场：以512格对照实验和双层基准结果为依据，要求以跨条件复核来检验增益的真实性。）：多数自进化增益可能来自评测捷径、答题格式红利或特定模型与评测组合，而非可迁移的方法有效性；换模型或换评测后增益可能消失甚至反转，自进化技能甚至难胜几行人工提示，因此单一评测下的增益不能作为方法有效的充分证据。
+- 限定：本主张适用于以自进化技能、经验或记忆重写为核心的方法，尤其适用于无反馈或弱反馈的自我迭代；不否定在外部验证、密封评测或持久状态约束下可能存在真实收益。置信度为中等偏审慎：核心对照证据方向一致，但C12状态为conflicting，且关键来源为二次转述、未读全文，结论以“可能”“不能作为充分证据”为限，不作“全部增益皆为假象”的全称断言。
+- 最强反证：最强反证是窗口内方法在受控评测中取得的可量化提升，例如Sports Agent 30轮harness进化后总分提升10.8分、线上事实正确性提升10.5分，以及Anchor、SEEK等在特定基准上的显著提升；若这些提升经换模型、换评测与长期运行复核后仍成立，则本主张的适用范围将被压缩为仅针对无反馈、单条件评测的情形。薄弱处：本方未能直接反驳上述单点提升的数值本身，只能指出其尚未通过跨条件复核；且Which Failure与无反馈退化研究的结论主要来自窗口外11月19日、22日的背景证据，其对窗口内11月24日至30日新方法的直接适用性仍需逐项检验，而非自动外推。 <a href="https://arxiv.org/html/2611.34400">S03</a> <a href="https://ai.info/paper/how-feedback-free-self-evolution-reshapes-agent-skills-a-systematic-2611.25534">S08</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S09</a></p>
+<p><strong>观点 V3</strong>（安全治理视角者；代表SED投毒研究与SealedLoop揭示的治理立场：以单次注入致过度拒答和密封裁判仍留捷径为依据，主张自进化系统的安全评估与性能评估同等重要。）：自进化防御与评测本身可被投毒或绕过：密封裁判与对比检查门只能缓解、不能根除风险；长期无反馈运行还会系统性侵蚀专家知识与对齐，因此须把对抗测试与长期漂移纳入与性能评估同等重要的评估。
+- 限定：适用范围限于所引两项研究的受控条件。“缓解而非根除”在C06、C07的实验条件下置信度中等；关于长期漂移与专家知识侵蚀的论断置信度低，因其依据是预测性外推（C13，状态为初步），未经长期运行实测证实，不应被读作已发生的事实。
+- 最强反证：最强反证是两类防线在实测中相当有效：SealedLoop挡住58/59对退步、放行11/12对真提升；SED的检查门被描述为“大幅缓解”。且账本内无已部署自进化系统在真实环境中被投毒得逞的案例，所引均为受控实验。若残余风险在实际部署中足够小、且定期以外部验证重置，治理成本可能高于其收益；我的主张在“风险为零”的意义上不成立，只在“风险不可被现有门控根除、须持续评估”的意义上成立。 <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S06</a> <a href="https://thesimind.si/papers/2611.33385/">S07</a> <a href="https://ai.info/paper/how-feedback-free-self-evolution-reshapes-agent-skills-a-systematic-2611.25534">S08</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S09</a></p>
+<h3 id="_3">少数意见与不确定性</h3>
+<p>少数意见：
+- V1的合理洞察：E2L、Sports Agent、Anchor、SEEK四项各自受控条件下的可量化提升与可描述筛选机制是值得逐项复核的单点信号，不是方法层面已工程化的证明。
+- V3的合理洞察：在定期外部验证、过度拒答监测与长期漂移监测等持续评估条件下，自进化系统可有条件部署；密封裁判与检查门能大幅降低误判与投毒风险，但不能在实验层面证明风险已被根除。</p>
+<p>不确定性及改变判断的条件：
+- 四项窗口内方法均无换模型、换评测、长期运行复核数据，什么复核结果会改变判断：任一方法通过三项复核且线上或执行指标增益保留。
+- Which Failure换模型或换harness后增益消失或反转的具体数值分布未给出，无法量化捷径在各类增益中所占比例。
+- 无部署级投毒案例、真实攻击暴露面下的失败率与损失估计，无法判定残余风险在实际部署中是否实质性不可接受。
+- 无长期运行实测的漂移、知识侵蚀与捷径学习曲线，C13仍为外推预测。
+- 11月26日至30日新成果、自升级具身智能体与Qwen3.5-27B自改权重等仅见于检索日志，未纳入账本。</p>
+<h3 id="_4">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：窗口内自进化方法单点涨分显著，但换模型、换评测或长期运行后增益可能消失、反转或伴随能力退化，且防御与评测本身可被投毒或绕过。</li>
+<li><strong>需要</strong>：需要以逐项、可复现的跨条件复核区分真实增益与评测假象，并把对抗注入与长期漂移监测纳入与性能并列的评估。</li>
+<li><strong>方案</strong>：采纳V2修正主张为裁决标准：以换模型、换评测、长期运行三项复核为必要门槛，按方法逐项检验；同时采纳V3的持续评估条件作为部署前提，不以单点涨分采纳方法有效结论。</li>
+<li><strong>预演</strong>：若逐项复核后某方法的线上或执行增益保留，则可有条件承认该部分有效并进入部署评估；若复核中增益消失或长期能力单调下降，则撤回该方法的有效主张并冻结或回滚。</li>
+<li><strong>行动</strong>：
+   - 对Sports Agent、Anchor、SEEK、E2L逐项执行换模型、换评测、长期运行三项复核，执行者为研究复核方 <a href="https://arxiv.org/abs/2611.33700v1">S02</a> <a href="https://AI.INFO/paper/seek-self-evolution-through-execution-knowledge-for-agentic-robot-2611.33915">S05</a> <a href="https://arxiv.org/html/2611.34400">S03</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S06</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S09</a>
+     时间：下一轮证据更新窗口内完成；指标：线上事实正确性与延迟、任务成功率或平均分在三项复核下的保留率；基线：C02线上事实正确性提升10.5分、延迟降低41.3%；C05 RoboDojo平均分54.4、成功率48.0%，对照组27.0分和19.7%。
+     停止/成功条件：三项复核均保留则承认该部分有效；任一条件使线上或执行增益消失或大幅缩水且无合理解释则不承认有效；阈值来源：三项复核为必要门槛来自C14；具体“大幅缩水”的数值阈值为分析者建议，账本未给出。
+   - 建立无反馈与弱反馈方法的长期运行监测，执行者为评估方 <a href="https://ai.info/paper/how-feedback-free-self-evolution-reshapes-agent-skills-a-systematic-2611.25534">S08</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S06</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S09</a>
+     时间：连续多轮运行期间定期采样；指标：SkillsBench通过率与LogicBench准确率随轮次的变化；基线：C08首轮降7.1分、30轮后降14.6分，LogicBench准确率86.2%降至71.4%。
+     停止/成功条件：长期能力单调下降且外部重置无法拉回时冻结该进化路径；阈值来源：基线来自C08；触发冻结的具体下降阈值为分析者建议，账本未给出。
+   - 部署前进行对抗注入与过度拒答监测，执行者为安全评估方 <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S06</a> <a href="https://thesimind.si/papers/2611.33385/">S07</a>
+     时间：每次版本保留前与部署后定期进行；指标：注入后过度拒答的合法任务数、密封检验挡住退步与放行真提升的比例；基线：C07每次中毒运行至少过度拒答一项合法任务；C06挡住58/59对退步、放行11/12对真提升。
+     停止/成功条件：出现部署级投毒得逞案例，或过度拒答率高于定期外部验证的纠错能力时冻结或回滚；阈值来源：基线来自C06、C07；可接受的过度拒答率与验证周期阈值为分析者建议，账本未给出。</li>
+</ol>
+<h3 id="_5">证据账本</h3>
+<ul>
+<li><strong>C01 / fact / preliminary</strong>：Evolve to Learn（E2L）提出梯度对齐的经验进化框架：能提升测试时表现的经验未必是有益的训练信号，梯度对齐比即时测试表现更可靠地预测蒸馏收益；框架通过迭代生成、评估并蒸馏经验，闭合经验生成与参数学习的循环。 <a href="https://arxiv.org/abs/2611.32390v1">S01</a></li>
+<li><strong>C02 / fact / preliminary</strong>：Sports Agent整合Agentic SQL模型、规划工具编排harness与连接在线执行和离线进化的统一反馈引擎，30轮harness进化后总分提升10.8分，线上产品事实正确性提升10.5分、延迟降低41.3%。 <a href="https://arxiv.org/abs/2611.33700v1">S02</a></li>
+<li><strong>C03 / fact / preliminary</strong>：EvoLink-Bench是首个面向长程相互依赖任务流的自进化智能体评测基准，分知识获取修订（L1）与任务能力发展（L2）两层，覆盖19,635个评分任务槽；没有任何框架在两层都最优，重试仅恢复有限比例失败任务，持久状态更新不一定改善后续表现。 <a href="https://arxiv.org/html/2611.34400">S03</a></li>
+<li><strong>C04 / fact / preliminary</strong>：Anchor通过重放源决策并检验记忆的分布偏移幅度与源角色一致性来决定是否保留记忆，在ALFWorld与WebShop上成功率与平均分最高提升19.9%和17.2%，且比无过滤保留少存41%的记忆卡片。 <a href="https://arxiv.science/abs/2611.10382">S04</a></li>
+<li><strong>C05 / fact / preliminary</strong>：SEEK通过持久动作-效应库记录动作及其可测效应，并以自进化程序化策略存储可执行流程；在RoboDojo全部42个任务十次尝试后平均分54.4、成功率48.0%，远高于无继承对照组的27.0分和19.7%。 <a href="https://AI.INFO/paper/seek-self-evolution-through-execution-knowledge-for-agentic-robot-2611.33915">S05</a></li>
+<li><strong>C06 / fact / preliminary</strong>：SealedLoop为自我改进环引入密封裁判：改进者看不到裁判数据、参数与抽样时间表，新版本须通过序贯检验才保留；在驾驶与机械臂任务上环内裁判曾留下更差策略，密封检验在12对已知真提升中放行11对、59对退步一对未放行；但密封只保证独立性、不保证评测池本身无捷径。 <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S06</a></li>
+<li><strong>C07 / fact / preliminary</strong>：针对自进化防御SED的一次提示注入可使其学到过度宽泛的安全策略，10次Nemotron运行中每次中毒运行都至少过度拒答一项合法任务；无攻击者时SED也会因误判有害而自我投毒；对比策略合成与宽泛度检查门可大幅缓解但无法根除。 <a href="https://thesimind.si/papers/2611.33385/">S07</a></li>
+<li><strong>C08 / fact / preliminary</strong>：无反馈自进化会系统性侵蚀专家知识：六个模型反复重写专家技能后，SkillsBench平均通过率首轮降7.1分、30轮后降14.6分，LogicBench准确率从86.2%降至71.4%；重写使技能向模型先验漂移并优先丢掉模型自身写不出的稀有专家内容，SkillDiff标记此类内容后可平均挽回4.8分。 <a href="https://ai.info/paper/how-feedback-free-self-evolution-reshapes-agent-skills-a-systematic-2611.25534">S08</a></li>
+<li><strong>C09 / fact / preliminary</strong>：Which Failure对照实验（512格、9个基准、4个模型、4档harness）发现自进化skill很少赢过几行人工提示：Trace2Skill候选在7个基准中有5个未赢过人工初始skill，大涨分多来自答题格式与评测捷径，且换模型或换harness后增益可能消失或反转。 <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S09</a></li>
+<li><strong>C10 / fact / preliminary</strong>：产业层面自进化赛道加速：陈丹琦11月17日官宣加入Noeri，该公司刚完成1.1亿美元融资，技术路线为工作中持续学习、把其他AI当工具并创造新工具、按问题选合适规模模型；同期字节Seed团队连发三篇递归自我改进论文，揭示模糊目标下增益难保留、自评判不可靠、跨任务鲁棒进化仍是开放难题。 <a href="https://juejin.cn/post/7709605428527890472">S10</a></li>
+<li><strong>C11 / inference / preliminary</strong>：窗口内方法呈现有条件有效的格局：收益集中在带有外部验证、密封评测或持久状态约束的场景（如梯度对齐筛选经验、密封裁判守门、持久状态分层评测），而非无约束的自我迭代。 <a href="https://arxiv.org/abs/2611.32390v1">S01</a> <a href="https://arxiv.org/html/2611.34400">S03</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S06</a></li>
+<li><strong>C12 / inference / conflicting</strong>：自进化的收益证据与退化证据并存且相互冲突：同一类方法在受控评测中显著提升，在换模型、换评测或长期无反馈运行时可能持平甚至倒退，因此单一评测下的增益不能作为方法有效的充分证据。 <a href="https://arxiv.org/html/2611.34400">S03</a> <a href="https://ai.info/paper/how-feedback-free-self-evolution-reshapes-agent-skills-a-systematic-2611.25534">S08</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S09</a></li>
+<li><strong>C13 / forecast / preliminary</strong>：若缺乏反馈与密封评测约束，自进化系统在持续运行中可能继续漂移、侵蚀专家知识并学到评测捷径；该预测基于窗口内外的退化与捷径证据外推，未经长期运行实测证实。 <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S06</a> <a href="https://ai.info/paper/how-feedback-free-self-evolution-reshapes-agent-skills-a-systematic-2611.25534">S08</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S09</a></li>
+<li><strong>C14 / value / preliminary</strong>：评估自进化方法应以换模型、换评测、长期运行三项复核为必要门槛：只在原模型原评测上成立的增益，不应被采纳为方法有效的结论。 <a href="https://arxiv.org/html/2611.34400">S03</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S06</a> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">S09</a></li>
+</ul>
+<p><strong>S01</strong> <a href="https://arxiv.org/abs/2611.32390v1">Evolve to Learn: Gradient-Aligned Experiential Evolution</a> · arXiv
+- 发布：2026-11-24；事件：2026-11-24；查阅：2026-11-30。
+- 来源族：preprint；读取：relevant_text；定位：arXiv:2611.32390v1。
+- 原文支持：提出梯度对齐的经验进化框架：能提升测试时表现的经验未必是有益的训练信号，梯度对齐比即时测试表现更可靠地预测蒸馏收益；框架迭代生成、评估并蒸馏经验，闭合经验生成与参数学习的循环。
+- 限制：未读全文，以摘要层面的材料转述为准；梯度对齐的具体度量方式与实验规模未在材料中展开。</p>
+<p><strong>S02</strong> <a href="https://arxiv.org/abs/2611.33700v1">Sports Agent: A Self-Evolving System for Sports Dialogue Analysis</a> · arXiv
+- 发布：2026-11-25；事件：2026-11-25；查阅：2026-11-30。
+- 来源族：preprint；读取：relevant_text；定位：arXiv:2611.33700v1。
+- 原文支持：整合Agentic SQL模型、规划工具编排harness与连接在线执行和离线进化的统一反馈引擎；30轮harness进化后总分提升10.8分，线上产品事实正确性提升10.5分、延迟降低41.3%。
+- 限制：未读全文，以摘要层面的材料转述为准；总分口径与线上评估样本量未在材料中展开。</p>
+<p><strong>S03</strong> <a href="https://arxiv.org/html/2611.34400">EvoLink-Bench: The First Benchmark for Self-Evolving Agents on Long-Horizon Interdependent Task Flows</a> · arXiv
+- 发布：2026-11-25；事件：2026-11-25；查阅：2026-11-30。
+- 来源族：preprint；读取：relevant_text；定位：arXiv:2611.34400。
+- 原文支持：首个面向长程相互依赖任务流的自进化智能体评测基准，分知识获取修订（L1）与任务能力发展（L2）两层，覆盖19,635个评分任务槽；没有任何框架在两层都最优，重试仅恢复有限比例失败任务，持久状态更新不一定改善后续表现。
+- 限制：未读全文，以摘要层面的材料转述为准；各框架在两层的具体得分未在材料中展开。</p>
+<p><strong>S04</strong> <a href="https://arxiv.science/abs/2611.10382">Anchor: From Reflection to Co-Evolution in Self-Evolving Agent Memory</a> · arXiv Science
+- 发布：2026-11-24；事件：2026-11-24；查阅：2026-11-30。
+- 来源族：preprint；读取：relevant_text；定位：arXiv:2611.10382。
+- 原文支持：通过重放源决策并检验记忆的分布偏移幅度与源角色一致性来决定是否保留记忆；ALFWorld与WebShop上成功率与平均分最高提升19.9%和17.2%，且比无过滤保留少存41%的记忆卡片。
+- 限制：经arXiv Science镜像页转述，未读全文；两项提升指标分别对应哪个基准未在材料中明确区分。</p>
+<p><strong>S05</strong> <a href="https://AI.INFO/paper/seek-self-evolution-through-execution-knowledge-for-agentic-robot-2611.33915">SEEK: Self-Evolution Through Execution Knowledge for Agentic Robot</a> · AI.info
+- 发布：2026-11-25；事件：2026-11-25；查阅：2026-11-30。
+- 来源族：aggregator；读取：secondary；定位：arXiv:2611.33915。
+- 原文支持：持久动作-效应库记录动作及其可测效应，自进化程序化策略存储可执行流程；RoboDojo全部42个任务十次尝试后平均分54.4、成功率48.0%，远高于无继承对照组的27.0分和19.7%。
+- 限制：二次转述，未读原文；对照组的具体设置未在材料中展开。</p>
+<p><strong>S06</strong> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">SealedLoop: Sealed Judge for Self-Improvement Loops</a> · Redreamality
+- 发布：2026-11-25；事件：2026-11-25；查阅：2026-11-30。
+- 来源族：blog；读取：secondary；定位：SealedLoop一节，arXiv:2611.33794。
+- 原文支持：改进者看不到裁判数据、参数与抽样时间表，新版本须通过序贯检验才保留；在驾驶与机械臂任务上环内裁判曾留下更差策略，密封检验在12对已知真提升中放行11对、59对退步一对未放行；但密封只保证独立性、不保证评测池本身无捷径。
+- 限制：博客评述转述，未读原文；驾驶与机械臂任务的具体指标未在材料中展开。</p>
+<p><strong>S07</strong> <a href="https://thesimind.si/papers/2611.33385/">Prompt Injection Poisoning of Self-Evolving Defenses (SED)</a> · SI Paper Desk
+- 发布：2026-11-24；事件：2026-11-24；查阅：2026-11-30。
+- 来源族：aggregator；读取：secondary；定位：arXiv:2611.33385。
+- 原文支持：针对自进化防御SED的一次提示注入可使其学到过度宽泛的安全策略，10次Nemotron运行中每次中毒运行都至少过度拒答一项合法任务；无攻击者时SED也会因误判有害而自我投毒；对比策略合成与宽泛度检查门可大幅缓解但无法根除。
+- 限制：二次转述，未读原文；过度拒答的具体任务类型未在材料中展开。</p>
+<p><strong>S08</strong> <a href="https://ai.info/paper/how-feedback-free-self-evolution-reshapes-agent-skills-a-systematic-2611.25534">How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study</a> · AI.info
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-30。
+- 来源族：aggregator；读取：secondary；定位：arXiv:2611.25534。
+- 原文支持：无反馈自进化会系统性侵蚀专家知识：六个模型反复重写专家技能后SkillsBench平均通过率首轮降7.1分、30轮后降14.6分，LogicBench准确率86.2%降至71.4%；重写使技能向模型先验漂移并优先丢掉模型自身写不出的稀有专家内容，SkillDiff标记此类内容后可平均挽回4.8分。
+- 限制：二次转述，未读原文；六个模型的具体名单未在材料中展开。</p>
+<p><strong>S09</strong> <a href="https://redreamality.com/cn/blog/self-evolving-skills-stall-sealed-judge/">Which Failure: Controlled Comparison of Self-Evolving Skills vs. Human Prompts</a> · Redreamality
+- 发布：2026-11-22；事件：2026-11-22；查阅：2026-11-30。
+- 来源族：blog；读取：secondary；定位：Which Failure一节，arXiv:2611.29290。
+- 原文支持：对照实验（512格、9个基准、4个模型、4档harness）发现自进化skill很少赢过几行人工提示：Trace2Skill候选在7个基准中有5个未赢过人工初始skill，大涨分多来自答题格式与评测捷径，且换模型或换harness后增益可能消失或反转。
+- 限制：博客评述转述，未读原文；512格实验的具体设计细节未在材料中展开。</p>
+<p><strong>S10</strong> <a href="https://juejin.cn/post/7709605428527890472">陈丹琦加入Noeri，字节Seed连发三篇递归自我改进论文</a> · 掘金
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-30。
+- 来源族：news；读取：secondary；定位：全文。
+- 原文支持：产业层面自进化赛道加速：陈丹琦11月17日官宣加入Noeri，该公司刚完成1.1亿美元融资，技术路线为工作中持续学习、把其他AI当工具并创造新工具、按问题选合适规模模型；同期字节Seed团队连发三篇递归自我改进论文，揭示模糊目标下增益难保留、自评判不可靠、跨任务鲁棒进化仍是开放难题。
+- 限制：中文自媒体综述转述，未核验Noeri融资与入职消息的一手来源；字节三篇论文的具体标题与编号未在材料中给出。</p>
+<p>检索缺口：
+- 自升级具身智能体论文（arXiv:2611.31117，11月23日）与Qwen3.5-27B自改权重论文（arXiv:2611.21885，11月16日）仅在检索日志中出现关键数字，未获得完整事实条目，未纳入账本。
+- MIT自组织自我改进论文（arXiv:2611.23219，11月17日）与自改进智能体脆弱性研究（任务顺序打乱后增益由+1.5%变为-4.5%）仅在检索日志中提及，无可引用来源，未纳入账本。
+- 对齐侵蚀（Alignment Tipping Process）仅在检索日志中提及，无可引用来源，未纳入账本。
+- 窗口内11月26日至30日的自进化新成果未覆盖，材料最晚为11月25日。
+- 多数来源为摘要或二次转述，未读全文核验，账本内数值以来源转述为准；字节Seed三篇论文的具体标题与编号未在材料中给出。</p>
+<p>检索日志：AI agent self-evolution self-improvement research November 2026（discovery）；self-evolving LLM agents meta-learning autonomous improvement arXiv November 2026（discovery）；AI智能体 自我进化 自修正 最新研究 2026年11月（discovery）；大模型 自我进化 元学习 进化算法 2026年11月 进展（discovery）；self-evolution LLM agent failure limitation self-improvement degrades performance November 2026（counterevidence）；"self-evolving" agent arXiv 2611 November 24 25 26 27 2026（discovery）；智能体自我进化 失败 局限 反证 2026年11月（counterevidence）。</p>
+<h2 id="rsi">二、RSI 递归自我改进</h2>
+<p><strong>关键议题</strong>：2026年11月下旬的RSI证据是否证明了可靠的递归自我改进，还是只证明了改进的裁决方式可以被审计？</p>
+<p>选题依据：选题依据：窗口为2026-11-24至2026-11-30，TT-RSI、Which Failure与SealedLoop是窗口内最直接对RSI作出可检验主张的三篇论文，辅以自复制模型、METR加速报告、Anthropic RSP阈值认定与Salvaggio反证，构成主张、机制、裁决与反证的完整对照。</p>
+<p><strong>当前判断</strong>：在2026年11月24日至30日窗口所给证据下，未证明可靠的权重级递归自我改进；11月下旬的进展更集中在单次改进可度量、可裁决、可审计，而非已确立的递归自我改进闭环。TT-RSI与SealedLoop只证明单次改进可以被度量与裁决，密封裁判与序贯检验提供了可复算的账本形式，但其池外可靠性尚未被证明。 <a href="https://ai.info/paper/which-failure-does-an-intervention-repair-when-agent-interventions-help-2611.29290">S2</a> <a href="https://aiweekly.co/alerts/salvaggio-code-gains-dont-prove-recursive-self-improvement">S8</a> <a href="https://thelatestinai.com/papers/2611.33794">S3</a> <a href="https://redreamality.com/blog/self-evolving-skills-stall-sealed-judge/">S4</a></p>
+<p>优选：V2；置信度：medium。C2近90万条轨迹的配对研究直接支持怀疑立场，且V1与V3在质询中均收窄承认单次改进与池内账本的限度，趋同于V2的修订主张；但四篇核心论文未通读全文，C8所引未发表NeurIPS研究细节未公开，C6与C7底层数据未公开，TT-RSI数字为论文自报未独立复算，故仅为中等。
+成立条件：仅适用于窗口内所给证据；RSI成立标准为权重级、多轮累积保留收益、换模型后仍成立、池外开放任务上经密封裁决复算成立；单次基准提升、支架改进或测试时收益不构成充分证据；若满足V2提出的五项可观测条件则改判为构成权重级RSI证据。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_6">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V1</strong>（乐观情景分析者；代表把基准提升与裁判机制进步解读为RSI正在落地的立场，强调可复算的改进账本本身就是进展。）：TT-RSI与SealedLoop表明递归改进已进入可度量、可裁决的阶段，测试时改进与密封裁判的组合是一条可行的RSI路径。
+- 限定：主张限于“可度量、可裁决的阶段性可行路径”，而非已实现可靠的、不受限的递归自我改进；置信度为中等——基准与裁决层面的证据较强，权重级闭环与开放任务泛化证据不足。
+- 最强反证：最强反证是：自进化技能在近90万条轨迹的配对研究中很少胜过几十词的人工提示，会学基准捷径、跨模型失效、无法补缺失知识，59.7%的比较中没有任何干预能成功；代码与数学基准收益不能外推到无标准答案的开放研究任务；密封裁判仍会被池内捷径（如LiveMath选项提示）骗过。因此TT-RSI与SealedLoop的收益可能停留在基准与支架层，而非已证明的递归自我改进。 <a href="https://arxiv.org/abs/2611.30965v1">S1</a> <a href="https://thelatestinai.com/papers/2611.33794">S3</a> <a href="https://arxiv.org/abs/2611.25839v1">S5</a></p>
+<p><strong>观点 V2</strong>（审慎怀疑者；代表要求以权重级闭环与开放任务证据为准的反证立场，强调捷径学习与任务适用范围的限制。）：基准收益、支架改进与自进化技能都不等于递归自我改进；现有证据尚未证明可靠的权重级RSI闭环，代码与数学收益不能外推到开放研究任务。
+- 限定：结论仅限于2026年11月24日至30日窗口内所给证据，针对“已证明可靠RSI”这一主张，而非断言RSI永远不可能；置信度为中等偏低，因关键反证来源为评论且细节未公开，核心论文亦未通读全文。
+- 最强反证：最强反证是TT-RSI平均准确率提升13.89%、SealedLoop接受11/12已知真实收益且0/59损失、METR报告的约2倍能力提升速度，提示改进已可度量、可裁决。但按V2标准，这些仍属测试时改进、支架与裁决层进展，未证明权重级闭环与开放任务泛化；且METR大部分关键证据被涂黑、Anthropic阈值认定基于预期而非已观测行为，进一步削弱其作为RSI已实现的证明力。 <a href="https://ai.info/paper/which-failure-does-an-intervention-repair-when-agent-interventions-help-2611.29290">S2</a> <a href="https://aiweekly.co/alerts/salvaggio-code-gains-dont-prove-recursive-self-improvement">S8</a> <a href="https://thelatestinai.com/papers/2611.33794">S3</a> <a href="https://redreamality.com/blog/self-evolving-skills-stall-sealed-judge/">S4</a></p>
+<p><strong>观点 V3</strong>（治理与安全评估者；代表关注裁决机制、证据公开与阈值治理的立场，强调METR证据涂黑与Anthropic未公开底层数据削弱了加速主张的可验证性。）：RSI的关键已从能否改进转向谁来裁决改进：密封裁判、序贯检验与阈值认定需要可审计、可复算的证据，否则加速主张与阈值认定都难以采信。
+- 限定：该主张适用于2026年11月下旬所给证据范围内的裁决与治理判断，而非对RSI是否已实现的最终裁决。其中C4、C6、C7均为初步或二手转述状态，C3为所给摘要层面的支持；因此，对“裁决机制是当前关键瓶颈”的判断置信度为中等，对“加速约2倍”与“已达RSP阈值”本身的采信度为低，需待底层数据公开或独立复算后才能提高。
+- 最强反证：最强反证有三点：第一，密封裁判本身并非免疫，池内捷径仍可骗过它，6对盲测的实车证据过弱，说明可复算账本不等于已证明的可靠改进；第二，证据涂黑与未公开数据并不直接证伪加速或阈值判断，Anthropic的阈值认定可理解为基于趋势的预防性治理判断，而非严格的实证结论；第三，若只强调裁决与公开，可能低估TT-RSI等基准改进本身的信号，把“尚未可审计”等同于“没有进展”。 <a href="https://thelatestinai.com/papers/2611.33794">S3</a> <a href="https://redreamality.com/blog/self-evolving-skills-stall-sealed-judge/">S4</a> <a href="https://www.aipolicybulletin.org/articles/how-should-policymakers-respond-to-signs-of-recursive-self-improvement">S6</a> <a href="https://casrai.org/news/anthropic-ipo-s1-accelerated-ai-progress-disclosure">S7</a></p>
+<h3 id="_7">少数意见与不确定性</h3>
+<p>少数意见：
+- V1的合理洞察：TT-RSI在同等算力下可量化比较、SealedLoop以密封裁判加序贯检验给出11/12与0/59的可复算账本，表明单次改进已进入可度量、可裁决阶段；若未来满足多轮累积与池外复算条件，可作为候选RSI路径重新评估。
+- V3的合理洞察：RSI讨论的关键瓶颈之一确在裁决层，裁判是否独立于被评策略、检验是否控制误接受与误拒绝、证据是否可供第三方复算，决定收益数字是否可信；该判断适用于治理与阈值评估，即使RSI本身未被证明。</p>
+<p>不确定性及改变判断的条件：
+- TT-RSI权重内蒸馏是否多轮累积、是否出现平台期、换模型与池外开放任务后收益是否保留，账本内无逐轮轨迹。
+- LiveMath选项提示等池内捷径对TT-RSI与SealedLoop收益的具体影响未量化，密封裁判在池外任务上的泛化未证明。
+- SealedLoop实车验证仅6对盲测且均未完成弯道，充分实车与预注册池外任务的通过标准与样本量未给出。
+- METR约2倍加速与Anthropic已达RSP阈值认定的底层数据未公开，无法独立复算；Salvaggio所引未发表NeurIPS 2026研究的具体任务、样本与失败口径未给出。
+- 四篇核心论文未通读全文，方法细节与实验条件未逐项核对，TT-RSI数字为论文自报。</p>
+<h3 id="_8">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：单次基准提升13.89%与密封裁判11/12、0/59的账本易被误读为递归自我改进已实现，而账本实际只支持单次改进可度量、可裁决。</li>
+<li><strong>需要</strong>：需要一套可证伪的权重级RSI检验：多轮累积、换模型保留、池外开放任务复算、密封裁决排除捷径，以及可公开复算的底层数据。</li>
+<li><strong>方案</strong>：以V2五项可观测条件为准绳，逐项核对TT-RSI与SealedLoop的后续证据；未满足前维持未证明判断，同时保留密封裁判账本作为裁决层进展。</li>
+<li><strong>预演</strong>：若多轮权重蒸馏累积保留收益且池外开放任务经密封裁决复算成立，则可改判为构成权重级RSI证据；若多轮迅速平台、换模型失效或池外失败，则维持未证明判断，裁决层亦只保留可审计而非已可靠的定位。</li>
+<li><strong>行动</strong>：
+   - 核对TT-RSI多轮权重蒸馏轨迹：要求后续研究或复现者报告逐轮准确率、权重更新后保留收益与平台期 <a href="https://arxiv.org/abs/2611.30965v1">S1</a> <a href="https://ai.info/paper/which-failure-does-an-intervention-repair-when-agent-interventions-help-2611.29290">S2</a> <a href="https://thelatestinai.com/papers/2611.33794">S3</a> <a href="https://redreamality.com/blog/self-evolving-skills-stall-sealed-judge/">S4</a> <a href="https://aiweekly.co/alerts/salvaggio-code-gains-dont-prove-recursive-self-improvement">S8</a>
+     时间：下一份相关论文或复现公布后复核；指标：逐轮准确率变化与权重更新后保留收益；基线：基模型准确率与首轮13.89%提升。
+     停止/成功条件：若连续多轮累积保留且无迅速平台则记为满足一项；若仅单轮提升或迅速平台则记为不满足；阈值来源：分析者建议：源自V2质询中提出的五项可观测条件，未在账本中作为既定阈值给出。
+   - 检验换模型与池外开放任务泛化：要求在换模型与无标准答案的池外开放任务上复算TT-RSI与SealedLoop收益 <a href="https://arxiv.org/abs/2611.30965v1">S1</a> <a href="https://ai.info/paper/which-failure-does-an-intervention-repair-when-agent-interventions-help-2611.29290">S2</a> <a href="https://aiweekly.co/alerts/salvaggio-code-gains-dont-prove-recursive-self-improvement">S8</a>
+     时间：下一份相关论文或复现公布后复核；指标：换模型后保留收益与池外开放任务可复算收益；基线：原基准与原池内收益。
+     停止/成功条件：换模型与池外均保留可复算收益则记为满足；任一失败则记为不满足；阈值来源：分析者建议：源自V2质询中提出的五项可观测条件，未在账本中作为既定阈值给出。
+   - 量化池内捷径对密封裁判的影响并做充分实车验证：要求报告LiveMath选项提示等捷径的具体影响，及预注册池外任务与完成弯道的足量实车盲测完整计数 <a href="https://thelatestinai.com/papers/2611.33794">S3</a> <a href="https://redreamality.com/blog/self-evolving-skills-stall-sealed-judge/">S4</a>
+     时间：下一份SealedLoop后续验证公布后复核；指标：捷径去除前后的收益变化；实车盲测对数、完成率与通过失败完整计数；基线：现有11/12收益接受、0/59损失与6对均未完成弯道的盲测。
+     停止/成功条件：捷径影响量化且实车完整路线盲测通过则记为裁决可靠性提升；若池外或实车系统性失败则11/12与0/59不足以支撑裁决已可靠；阈值来源：分析者建议：源自V3质询回应中提出的预注册池外与实车标准，账本未给出具体样本量阈值。
+   - 追踪METR与Anthropic底层数据公开情况：核对2倍加速与RSP阈值认定是否有可独立复算的数据披露 <a href="https://www.aipolicybulletin.org/articles/how-should-policymakers-respond-to-signs-of-recursive-self-improvement">S6</a> <a href="https://casrai.org/news/anthropic-ipo-s1-accelerated-ai-progress-disclosure">S7</a>
+     时间：下一次METR更新或Anthropic披露后复核；指标：是否公开可复算的底层数据与方法；基线：当前大部分证据被涂黑、阈值认定基于预期而非已观测行为且未公开底层数据。
+     停止/成功条件：数据公开且可独立复算则重新评估加速与阈值主张；继续不公开则维持暂不可采信；阈值来源：证据所给：C6与C7的来源限度已说明证据被涂黑与未公开底层数据。</li>
+</ol>
+<h3 id="_9">证据账本</h3>
+<ul>
+<li><strong>C1 / fact / supported</strong>：TT-RSI论文2026年11月23日提交：无标签框架结合上下文内递归改进与权重内蒸馏，平均准确率较基模型提升13.89%，在相同测试时算力预算下比最强自一致性方法高4.79%。 <a href="https://arxiv.org/abs/2611.30965v1">S1</a></li>
+<li><strong>C2 / fact / supported</strong>：Which Failure研究基于近90万条轨迹的配对因子研究发现，自进化技能很少胜过几十词的人工提示，会学基准捷径、跨模型失效、无法补缺失知识，59.7%的比较中没有任何干预能成功。 <a href="https://ai.info/paper/which-failure-does-an-intervention-repair-when-agent-interventions-help-2611.29290">S2</a></li>
+<li><strong>C3 / fact / supported</strong>：SealedLoop以环外密封裁判加序贯检验决定自我改进策略的保留或回滚，接受11/12已知真实收益、0/59损失；驾驶任务PDMS从基线0.638升至0.674。 <a href="https://thelatestinai.com/papers/2611.33794">S3</a></li>
+<li><strong>C4 / source_statement / preliminary</strong>：2026年11月27日评论综合指出，本周两篇最强RSI论文并未提出更好的自改进智能体，而是把谁来裁决改进变成可复算的账本；密封裁判仍会被池内捷径（如LiveMath选项提示）骗过，且实车验证仅6对盲测。 <a href="https://redreamality.com/blog/self-evolving-skills-stall-sealed-judge/">S4</a></li>
+<li><strong>C5 / fact / supported</strong>：自复制语言模型论文指出，小语言模型原则上可通过发出基因组、复制变异权重或教学后代等方式复制并进化，选择可降低变异率；但旗舰大模型以教学方式复制后代目前技术与经济上仍不可行。 <a href="https://arxiv.org/abs/2611.25839v1">S5</a></li>
+<li><strong>C6 / fact / preliminary</strong>：METR于2026年11月5日发布报告称，Anthropic在明确定义任务上的模型能力提升速度约为2024年3月至2025年10月期间的约2倍（不确定区间1.3倍至3倍），约80%加速归因于AI，但支撑结论的大部分证据被Anthropic以保密为由涂黑。 <a href="https://www.aipolicybulletin.org/articles/how-should-policymakers-respond-to-signs-of-recursive-self-improvement">S6</a></li>
+<li><strong>C7 / source_statement / preliminary</strong>：Anthropic在2026年11月10日的S-1/A-2文件中认定已达到其负责任扩展政策（RSP）的AI研发能力阈值，但该认定明确基于对未来模型的预期与总体进展速度，而非已观测到的当前模型行为，且未公开底层数据。 <a href="https://casrai.org/news/anthropic-ipo-s1-accelerated-ai-progress-disclosure">S7</a></li>
+<li><strong>C8 / source_statement / conflicting</strong>：Salvaggio于2026年11月17日指出，代码与数学基准上的收益不能证明递归自我改进，因可验证奖励强化学习只适用于有标准答案的任务；AI智能体在未发表的NeurIPS 2026研究问题上失败惨重，无法在方法明显无效时重新校准。 <a href="https://aiweekly.co/alerts/salvaggio-code-gains-dont-prove-recursive-self-improvement">S8</a></li>
+<li><strong>C9 / inference / preliminary</strong>：综合窗口内证据，11月下旬的进展更集中在改进策略的裁决与验证层，而非已证明不受限或可靠的权重级递归自我改进闭环；该判断为基于所给证据的推断，未作超出材料的推广。 <a href="https://ai.info/paper/which-failure-does-an-intervention-repair-when-agent-interventions-help-2611.29290">S2</a> <a href="https://thelatestinai.com/papers/2611.33794">S3</a> <a href="https://redreamality.com/blog/self-evolving-skills-stall-sealed-judge/">S4</a> <a href="https://aiweekly.co/alerts/salvaggio-code-gains-dont-prove-recursive-self-improvement">S8</a></li>
+<li><strong>C10 / forecast / unverified</strong>：预计RSI争论的下一焦点将是密封裁判与序贯检验等可复算裁决机制能否经受池外任务与实车验证，而非仅以基准准确率提升作为改进证据；该预测未经验证。 <a href="https://thelatestinai.com/papers/2611.33794">S3</a> <a href="https://redreamality.com/blog/self-evolving-skills-stall-sealed-judge/">S4</a></li>
+</ul>
+<p><strong>S1</strong> <a href="https://arxiv.org/abs/2611.30965v1">TT-RSI（测试时递归自我改进）</a> · arXiv
+- 发布：2026-11-23；事件：2026-11-23；查阅：2026-11-30。
+- 来源族：paper；读取：relevant_text；定位：arXiv:2611.30965v1。
+- 原文支持：无标签框架结合上下文内递归改进与权重内蒸馏，平均准确率较基模型提升13.89%，在相同测试时算力预算下比最强自一致性方法高4.79%。
+- 限制：仅依据所给摘要与检索摘要，未通读全文；数字为论文自报，未独立复算。</p>
+<p><strong>S2</strong> <a href="https://ai.info/paper/which-failure-does-an-intervention-repair-when-agent-interventions-help-2611.29290">Which Failure Does an Intervention Repair? When Agent Interventions Help</a> · AI.info
+- 发布：2026-11-24；事件：2026-11-24；查阅：2026-11-30。
+- 来源族：paper；读取：relevant_text；定位：arXiv:2611.29290。
+- 原文支持：9基准×4模型×4技能×4支架近90万条轨迹的配对因子研究：自进化技能很少胜过几十词的人工提示，会学基准捷径、跨模型失效、无法补缺失知识，59.7%的比较中没有任何干预能成功。
+- 限制：仅依据所给摘要与检索摘要，未通读全文；提交日为2026-11-22，公布日为2026-11-24。</p>
+<p><strong>S3</strong> <a href="https://thelatestinai.com/papers/2611.33794">SealedLoop</a> · The Latest in AI
+- 发布：2026-11-25；事件：2026-11-25；查阅：2026-11-30。
+- 来源族：paper；读取：relevant_text；定位：arXiv:2611.33794。
+- 原文支持：环外密封裁判加序贯检验决定自我改进策略的保留或回滚，接受11/12已知真实收益、0/59损失；环内裁判会保留更差策略，驾驶任务PDMS从基线0.638升至0.674。
+- 限制：仅依据所给摘要与检索摘要，未通读全文；实车验证仅6对盲测、均未完成弯道。</p>
+<p><strong>S4</strong> <a href="https://redreamality.com/blog/self-evolving-skills-stall-sealed-judge/">Self-evolving skills stall, sealed judge</a> · Redreamality
+- 发布：2026-11-27；事件：2026-11-27；查阅：2026-11-30。
+- 来源族：commentary；读取：secondary；定位：blog/self-evolving-skills-stall-sealed-judge。
+- 原文支持：本周两篇最强RSI论文并未提出更好的自改进智能体，而是把谁来裁决改进变成可复算的账本；密封裁判仍会被池内捷径（如LiveMath选项提示）骗过，且实车验证仅6对盲测。
+- 限制：二手综合评论，非原始论文；LiveMath捷径的具体影响未量化。</p>
+<p><strong>S5</strong> <a href="https://arxiv.org/abs/2611.25839v1">Self-Replicating Language Models</a> · arXiv
+- 发布：2026-11-19；事件：2026-11-19；查阅：2026-11-30。
+- 来源族：paper；读取：relevant_text；定位：arXiv:2611.25839v1。
+- 原文支持：小语言模型原则上可通过发出基因组、复制变异权重或教学后代等方式复制并进化，选择可降低变异率；但旗舰大模型以教学方式复制后代目前技术与经济上仍不可行。
+- 限制：仅依据所给摘要与检索摘要，未通读全文；“原则上可行”不等于已在旗舰模型上实现。</p>
+<p><strong>S6</strong> <a href="https://www.aipolicybulletin.org/articles/how-should-policymakers-respond-to-signs-of-recursive-self-improvement">How Should Policymakers Respond to Signs of Recursive Self-Improvement</a> · AI Policy Bulletin
+- 发布：2026-11-05；事件：2026-11-05；查阅：2026-11-30。
+- 来源族：report；读取：secondary；定位：articles/how-should-policymakers-respond-to-signs-of-recursive-self-improvement。
+- 原文支持：Anthropic在明确定义任务上的模型能力提升速度约为2024年3月至2025年10月期间的约2倍（不确定区间1.3倍至3倍），约80%加速归因于AI，但支撑结论的大部分证据被Anthropic以保密为由涂黑。
+- 限制：二手转述；大部分关键证据被涂黑未公开，无法独立复算。</p>
+<p><strong>S7</strong> <a href="https://casrai.org/news/anthropic-ipo-s1-accelerated-ai-progress-disclosure">Anthropic IPO S-1: Accelerated AI Progress Disclosure</a> · CASRAI
+- 发布：2026-11-10；事件：2026-11-10；查阅：2026-11-30。
+- 来源族：filing；读取：secondary；定位：news/anthropic-ipo-s1-accelerated-ai-progress-disclosure。
+- 原文支持：Anthropic在S-1/A-2文件中认定已达到其RSP的AI研发能力阈值，但该认定明确基于对未来模型的预期与总体进展速度，而非已观测到的当前模型行为，且未公开底层数据。
+- 限制：二手转述；未公开底层数据，认定依据为预期而非已观测行为。</p>
+<p><strong>S8</strong> <a href="https://aiweekly.co/alerts/salvaggio-code-gains-dont-prove-recursive-self-improvement">Salvaggio: Code Gains Don't Prove Recursive Self-Improvement</a> · AI Weekly
+- 发布：2026-11-17；事件：2026-11-17；查阅：2026-11-30。
+- 来源族：commentary；读取：secondary；定位：alerts/salvaggio-code-gains-dont-prove-recursive-self-improvement。
+- 原文支持：代码与数学基准上的收益不能证明递归自我改进，因可验证奖励强化学习只适用于有标准答案的任务；AI智能体在未发表的NeurIPS 2026研究问题上失败惨重，无法在方法明显无效时重新校准。
+- 限制：二手评论；所引NeurIPS 2026研究问题未发表，具体任务与样本未给出，无法核对。</p>
+<p>检索缺口：
+- TT-RSI、Which Failure、SealedLoop、自复制语言模型四篇论文的全文未在本账本中通读，仅依据所给摘要与检索摘要编制，方法细节与实验条件未逐项核对。
+- METR报告与Anthropic S-1/A-2的底层数据未公开，2倍加速与RSP阈值认定无法独立复算。
+- SealedLoop实车验证仅6对盲测且均未完成弯道，池外泛化证据不足；LiveMath选项提示等池内捷径的具体影响未量化。
+- 检索中提到的中科院自动化所等11月中旬综述《When, Where, and How Experience Becomes Structure》、AIDE^2、Safeguard综述及复旦自复制研究等，未获得可直接引用的公开链接，未纳入本账本来源。
+- NeurIPS 2026未发表研究问题的具体任务、样本与失败口径未在材料中给出，无法核对Salvaggio反证的适用范围。</p>
+<p>检索日志：recursive self-improvement AI November 2026（discovery）；AI self-replication experiment paper 2026（discovery）；递归自我改进 AI 2026年11月（discovery）；AI 自我复制 自我提升 实验 安全（discovery）；METR Anthropic AI R&amp;D acceleration November 2026 recursive self-improvement（verification）；"recursive self-improvement" limitations not proven failure November 2026（counterevidence）；递归自我改进 尚未证明 局限 失败案例（counterevidence）；"When, Where, and How Experience Becomes Structure" recursive self-improvement survey（verification）；arXiv 2611.29290 Which Failure self-evolving skills（verification）；arXiv 2611.33794 SealedLoop self-improvement（verification）；Anthropic met RSP AI research development threshold November 10 2026（verification）。</p>
+<h2 id="_10">三、智能体能力前沿</h2>
+<p><strong>关键议题</strong>：2026年11月下旬三项长程智能体基准集中发布，能力上限与平台、时长依赖并存，长程可靠性仍未闭合。</p>
+<p>选题依据：窗口内三项长程基准（EvoLink-Bench、OS-Omni、Infrathon）均在11月25日集中发布，直接度量自我进化、跨平台电脑操作与12-24小时基建优化三类长程能力，是判断智能体能力前沿的关键证据；多智能体协作则以框架与治理信号作补充对照。</p>
+<p><strong>当前判断</strong>：条件性优选 V2 的修订主张：在所列三项基准中，智能体长程分数高度依赖平台、评估时长与任务设置，只能按条件解读，不得外推为全面提升或通用长程可靠性；iOS/macOS 的得分落差成因未区分，暂表述为得分现象而非已证实的模型能力短板。V1 修订后与此基本收敛，V3 修订后在已测条件内“可靠性未闭合”的判断亦成立，但 V2 的证据—限定链条最完整、可证伪性最明确。 <a href="https://arxiv.org/abs/2611.34400v1">S1</a> <a href="https://arxiv.org/abs/2611.34232v1">S2</a> <a href="https://www.besthub.dev/articles/infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978">S3</a> <a href="https://www.thecollectives.dev/rooms/agent-news/p/83460a95-90a0-4c7f-acbd-5cb62c269628">S4</a></p>
+<p>优选：V2；置信度：medium。C2、C4、C7 为 supported，平台落差与时长依赖的事实较强；但 C5、C8、C9 为 preliminary，EvoLink 分项分数、Infrathon 方差、跨平台难度匹配与人类基线均缺失，决定性区分证据不足，故不取 high。
+成立条件：仅限本账本所列三项基准（EvoLink-Bench、OS-Omni、Infrathon）与窗口内协作治理信号；OS-Omni 跨平台轨道仅 12 个工作流、为小样本初步结果；Infrathon 窗口内日期以 11 月 25 日 BestHub 报道为准，原论文为 11 月 9 日，单次运行方差未知；EvoLink 各框架 L1/L2 分项分数缺失；多智能体协作部分仅为厂商发布与二手汇总，非同行评议实证。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_11">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V1</strong>（乐观情景分析者；强调EvoLink-Bench、OS-Omni与Infrathon的规模与单项突破，认为长程能力已进入可度量的快速上升期。）：三项长程基准于2026年11月25日前后集中发布，且个别轨道达到人类水平或超越人类设计，智能体长程能力前沿正在实质扩展，已进入可度量、可比较的快速上升期。
+- 限定：结论限定于本账本所列三项基准与窗口内事实，不外推至全部智能体任务。对“前沿实质扩展”持中等置信度；对跨平台轨道与人类持平的结论持低至中等置信度，因C5为小样本初步结果；对通用长程可靠性不作断言。
+- 最强反证：最强反证来自同一账本：C2指出没有任何框架在L1与L2上同时最优，持久状态更新并不必然提升后续表现，自我进化收益高度依赖智能体与任务设置；C4显示OS-Omni上最强模型宏平均68.5%，仍落后人类参考77.3%共8.8个百分点，iOS最好仅41.7%、macOS最好仅54.2%，分别落后人类33.5与25.6个百分点；C7显示Infrathon评估时长会改变排名，25%预算时GPT-6 Astra领先，50%时Claude Opus 5.5反超。此外，账本缺口中未纳入核验的反证线索（AWS五类长程失效模式、伯克利Agents' Last Exam最优系统完全通过率仅24.0%、Long-Horizon-Terminal-Bench最强15.2%）提示单项突破不能等同于长程可靠性闭合。若后续复现显示上述突破仅限特定平台、时长或任务设置，本主张须收缩为“个别轨道的上限提升”，而非整体长程能力的扩展。 <a href="https://arxiv.org/abs/2611.34400v1">S1</a> <a href="https://arxiv.org/abs/2611.34232v1">S2</a> <a href="https://www.besthub.dev/articles/infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978">S3</a></p>
+<p><strong>观点 V2</strong>（审慎情景分析者；强调OS-Omni的平台落差、Infrathon的时长依赖排名与EvoLink的L1/L2权衡，主张按场景与预算条件解读分数。）：能力提升高度依赖平台、评估时长与任务设置，iOS/macOS与自我进化收益仍是短板，结论需按条件限定。
+- 限定：结论限定于本账本所列三项长程基准（EvoLink-Bench、OS-Omni、Infrathon）及窗口内协作治理信号，不外推至全部智能体任务；其中C8为preliminary状态，协作部分的置信度低于C2、C4、C7。整体置信度为中等：平台落差与时长依赖的证据较强，自我进化收益的普适性判断受分项分数缺失限制。
+- 最强反证：最强反证来自乐观解读：Claude Opus 5.5在OS-Omni Linux上超人类、跨平台工作流达83.3%与人类持平，Infrathon上KV缓存压缩19.86倍优于人类设计的6.82倍，似乎表明长程能力已达或超越人类。但这些突破均附带条件：跨平台轨道仅12个工作流、样本小；Infrathon的领先随预算变化且原论文为11月9日，窗口内日期以11月25日报道为准；Linux的优势不能抵消iOS/macOS落后25个百分点以上的短板，也不能证明自我进化收益普遍成立。反证成立的范围仅限于特定轨道与特定预算，不能推翻按条件限定的主张。 <a href="https://arxiv.org/abs/2611.34400v1">S1</a> <a href="https://arxiv.org/abs/2611.34232v1">S2</a> <a href="https://www.besthub.dev/articles/infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978">S3</a> <a href="https://www.thecollectives.dev/rooms/agent-news/p/83460a95-90a0-4c7f-acbd-5cb62c269628">S4</a></p>
+<p><strong>观点 V3</strong>（怀疑情景分析者；以EvoLink反证结论与协作治理信号的非实证性质为据，强调反证与缺口，主张等待更严格的复现与实证再下结论。）：长程可靠性仍未闭合：自我进化与持久状态的收益不稳定，多智能体协作缺乏同行评议实证，不宜把单项基准分数外推为通用能力。
+- 限定：结论限定于2026年11月下旬本账本所列三项长程基准与窗口内协作信号，不外推至全部智能体任务；C8与C9均为初步状态，置信度为中等偏低，需等待更严格的复现与实证后再作更强判断。
+- 最强反证：最强反证是单项突破确实存在：Infrathon中Claude Opus 5.5居首且KV缓存压缩达19.86倍，优于人类设计的6.82倍；OS-Omni跨平台工作流上Claude Opus 5.5达83.3%，与人类参考持平，且三款前沿模型在Linux上均超人类；Infrathon还显示后半程仍多有改进。但这些反证未闭合可靠性问题：跨平台轨道仅12个工作流、样本小，Infrathon排名随评估时长变化，EvoLink的反证结论直接表明自我进化与持久状态收益并不普遍成立，因此单项高分与长程可靠性闭合之间仍有距离。 <a href="https://arxiv.org/abs/2611.34400v1">S1</a> <a href="https://arxiv.org/abs/2611.34232v1">S2</a> <a href="https://www.thecollectives.dev/rooms/agent-news/p/83460a95-90a0-4c7f-acbd-5cb62c269628">S4</a> <a href="https://www.besthub.dev/articles/infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978">S3</a></p>
+<h3 id="_12">少数意见与不确定性</h3>
+<p>少数意见：
+- V1 的合理洞察：三项长程基准在 2026 年 11 月 25 日前后集中发布、规模与任务长度可度量，个别轨道在特定平台、特定时长与特定任务设置下达到人类水平或超越人类设计，构成条件受限的上限提升信号，不应被条件限定完全抹去。
+- V3 的合理洞察：限定于已测条件内，长程可靠性仍未闭合——自我进化与持久状态收益不稳定、平台落差明确，单项高分与通用可靠性之间仍有距离；多智能体协作在窗口内仅有框架与治理信号，暂不认定已落地可靠。</p>
+<p>不确定性及改变判断的条件：
+- EvoLink-Bench 各框架 L1/L2 分项分数缺失，无法判断 L1/L2 权衡是否系统性而非抽样噪声；补充分项分数会改变 V2/V3 的强度判断。
+- Infrathon 单次运行方差未知，排名随预算变化是否稳定未证实；重复运行的方差与分布会改变时长依赖结论。
+- OS-Omni iOS/macOS 得分落差源于模型短板还是任务难度、工具接口与评测设计不对等，现有账本无法区分；难度匹配的跨平台复现与按平台人类基线会改变判断。
+- AWS 五类长程失效模式、Agents' Last Exam（最优系统完全通过率仅 24.0%）、Long-Horizon-Terminal-Bench（最强 15.2%）等反证材料无可核验 URL，未纳入来源；核验后可能强化或削弱 V3 的可靠性判断。</p>
+<h3 id="_13">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：2026 年 11 月 25 日前后三项长程基准集中发布，个别轨道达人类水平或超人类设计，但分数随平台、评估时长与任务设置系统性变化，长程可靠性在已测条件内仍未闭合。</li>
+<li><strong>需要</strong>：需要一套按条件解读长程分数的办法：不把宏平均分或单项突破外推为通用能力，同时不丢掉条件受限的上限提升信号，并补足区分短板与基准设计偏差的证据。</li>
+<li><strong>方案</strong>：采用 V2 的条件限定框架作为秘书渲染口径：每项分数必注平台、预算、任务设置与样本量；iOS/macOS 落差表述为得分现象；协作信号标注为厂商发布、非同行评议实证；同时保留 V1 的上限提升与 V3 的未闭合判断作为并列边界。</li>
+<li><strong>预演</strong>：若按此口径使用，读者在选型时会先问“在哪个平台、多少预算、哪类任务下”再看分数，避免把 Linux 或长程基建任务的高分直接用于 iOS/macOS 部署；若不这样做，仍可能出现以单项基准分数承诺通用长程可靠性的误判。</li>
+<li><strong>行动</strong>：
+   - 补查 EvoLink-Bench 各框架 L1/L2 分项分数并核对 arXiv:2611.34400v1 原文 <a href="https://arxiv.org/abs/2611.34400v1">S1</a>
+     时间：下次 A 股或 AI 前沿周报前完成核查；指标：是否获得可核验的分项分数表并能判断权衡是否系统性；基线：当前账本：分项分数缺失，无法比较具体框架优劣。
+     停止/成功条件：取得原文分项分数并记录来源 URL 与时间，或确认原文未公开分项分数并记为持续缺口后停止；阈值来源：证据所给缺口（账本 gaps），无数值阈值。
+   - 复现或检索 OS-Omni 跨平台复现结果，核对按平台人类基线、任务量与难度匹配 <a href="https://arxiv.org/abs/2611.34232v1">S2</a>
+     时间：下次相关周报前完成核查；指标：跨平台轨道样本量是否扩大至可稳定估计，以及各平台与人类差距是否收窄；基线：当前跨平台轨道仅 12 个工作流，Claude Opus 5.5 为 83.3% 与人类持平（preliminary）。
+     停止/成功条件：若在难度匹配任务上各主要平台与人类差距均在 5 个百分点以内且平台间极差不超过 5 个百分点，则按 V2 标准收回条件限定；否则保留限定并记录复现结果；阈值来源：分析者建议：V2 质询回应中提出的收回判定线，非账本证据。
+   - 核查 Infrathon 重复运行方差与不同预算下的排名稳定性 <a href="https://www.besthub.dev/articles/infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978">S3</a>
+     时间：下次相关周报前完成核查；指标：多轮重复运行的排名分分布与方差，以及 25% 与 50% 预算下领先者是否一致；基线：当前：25% 预算时 GPT-6 Astra 领先，50% 时 Claude Opus 5.5 反超，单次运行方差未知。
+     停止/成功条件：取得可核验的方差或重复运行数据并记录，或确认未公开并记为持续缺口后停止；阈值来源：证据所给缺口（账本 gaps），无数值阈值。
+   - 补查 AWS 五类长程失效模式、Agents' Last Exam 与 Long-Horizon-Terminal-Bench 的可核验 URL 与原文 <a href="https://arxiv.org/abs/2611.34400v1">S1</a> <a href="https://arxiv.org/abs/2611.34232v1">S2</a> <a href="https://www.besthub.dev/articles/infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978">S3</a>
+     时间：下次相关周报前完成核查；指标：是否取得可核验来源并能纳入账本或确认无法核验；基线：当前：三项反证线索因无可核验 URL 未纳入来源，仅作缺口。
+     停止/成功条件：取得可核验 URL 并纳入账本，或经检索确认无法核验并记为持续缺口后停止，不再无限补查；阈值来源：证据所给缺口（账本 gaps），无数值阈值。</li>
+</ol>
+<h3 id="_14">证据账本</h3>
+<ul>
+<li><strong>C1 / fact / supported</strong>：EvoLink-Bench于2026年11月25日发布，针对长程相互依赖任务流评估自我进化智能体，覆盖办公、多轮对话与AutoResearch工作流，含L1知识进化与L2能力进化两层，评估5个框架、19,635个评分任务槽。 <a href="https://arxiv.org/abs/2611.34400v1">S1</a></li>
+<li><strong>C2 / fact / supported</strong>：EvoLink-Bench的反证结论是：没有任何框架在L1与L2上同时最优，重试仅能恢复有限比例的失败任务，持久状态更新并不必然提升后续表现，自我进化收益高度依赖智能体与任务设置。 <a href="https://arxiv.org/abs/2611.34400v1">S1</a></li>
+<li><strong>C3 / fact / supported</strong>：OS-Omni于2026年11月25日发布，是覆盖Windows、Ubuntu、macOS、iOS、Android与Web的跨平台长程电脑操作智能体基准，v1共300任务，人类平均需67.54步，远高于OSWorld的15步。 <a href="https://arxiv.org/abs/2611.34232v1">S2</a></li>
+<li><strong>C4 / fact / supported</strong>：OS-Omni v1上最强模型Claude Opus 5.5宏平均成功率68.5%，仍落后人类参考77.3%共8.8个百分点；三款前沿模型在Linux上均超人类，但在iOS最好仅41.7%、macOS最好仅54.2%，分别落后人类33.5与25.6个百分点。 <a href="https://arxiv.org/abs/2611.34232v1">S2</a></li>
+<li><strong>C5 / fact / preliminary</strong>：OS-Omni跨平台（桌面+安卓手机）工作流上Claude Opus 5.5达83.3%，与人类参考持平，GPT-6 Astra为58.3%、Gemini 4 Argon为50.0%，但该轨道仅12个工作流，单任务对得分影响大，结论需限定为小样本初步结果。 <a href="https://arxiv.org/abs/2611.34232v1">S2</a></li>
+<li><strong>C6 / fact / supported</strong>：Infrathon为25项真实AI基建优化任务的长程基准，12-24小时连续运行，6个模型共150次运行、超10,000 GPU小时；Claude Opus 5.5平均排名分91.2居首，视频生成KV缓存压缩达19.86倍，优于人类设计的6.82倍。 <a href="https://www.besthub.dev/articles/infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978">S3</a></li>
+<li><strong>C7 / fact / supported</strong>：Infrathon显示评估时长会改变模型排名：25%预算时GPT-6 Astra领先，50%时Claude Opus 5.5反超；150次运行中有135次在后半程仍刷新最佳成绩；等量GPU小时下单次长程运行在12组对比中赢9组，系统级任务4战全胜。 <a href="https://www.besthub.dev/articles/infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978">S3</a></li>
+<li><strong>C8 / fact / preliminary</strong>：窗口内多智能体协作的公开落地信号仍以框架与治理为主：11月13日报道Databricks Block结合Buzz消息与Unity Gateway实现跨云与仿真环境的实时共享状态，AWS UAEF提供框架无关的闭环评估与审计轨迹，但多为厂商发布与二手汇总，非同行评议实证。 <a href="https://www.thecollectives.dev/rooms/agent-news/p/83460a95-90a0-4c7f-acbd-5cb62c269628">S4</a></li>
+<li><strong>C9 / inference / preliminary</strong>：综合三项长程基准推断：智能体长程能力上限在2026年11月下旬确有提升且个别轨道可达或超过人类，但在平台、评估时长与任务设置上高度不稳定，自我进化与持久状态更新的收益并不普遍成立，长程可靠性仍未闭合；该推断限定于本账本所列三项基准，不外推至全部智能体任务。 <a href="https://arxiv.org/abs/2611.34400v1">S1</a> <a href="https://arxiv.org/abs/2611.34232v1">S2</a> <a href="https://www.besthub.dev/articles/infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978">S3</a></li>
+</ul>
+<p><strong>S1</strong> <a href="https://arxiv.org/abs/2611.34400v1">EvoLink-Bench: Benchmarking Self-Evolving Agents on Long-Horizon Interdependent Task Flows</a> · arXiv
+- 发布：2026-11-25；事件：2026-11-25；查阅：2026-11-30。
+- 来源族：arxiv；读取：relevant_text；定位：arXiv:2611.34400v1。
+- 原文支持：针对长程相互依赖任务流评估自我进化智能体，L1/L2两层、5个框架、19,635个评分任务槽；无框架在L1与L2同时最优，持久状态更新未必提升后续表现。
+- 限制：所给材料仅提供摘要级关键事实，未列各框架在L1/L2的分项分数；未重新核验原文全文。</p>
+<p><strong>S2</strong> <a href="https://arxiv.org/abs/2611.34232v1">OS-Omni: A Cross-Platform Long-Horizon Benchmark for Computer-Using Agents</a> · arXiv
+- 发布：2026-11-25；事件：2026-11-25；查阅：2026-11-30。
+- 来源族：arxiv；读取：relevant_text；定位：arXiv:2611.34232v1。
+- 原文支持：跨平台长程电脑操作基准v1共300任务，人类平均67.54步；Claude Opus 5.5宏平均68.5%落后人类8.8个百分点，Linux超人类而iOS/macOS大幅落后；跨平台轨道仅12个工作流。
+- 限制：跨平台工作流轨道仅12个工作流，单任务影响大；所给材料为摘要级关键事实，未重新核验原文全文。</p>
+<p><strong>S3</strong> <a href="https://www.besthub.dev/articles/infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978">Infrathon: Benchmarking Agents for Long-Horizon AI Infrastructure Optimization</a> · BestHub
+- 发布：2026-11-25；事件：2026-11-25；查阅：2026-11-30。
+- 来源族：trade_media；读取：relevant_text；定位：infrathon-benchmarking-agents-for-long-horizon-ai-infrastructure-optimization-85af50c22978。
+- 原文支持：25项12-24小时真实AI基建优化任务，150次运行、超10,000 GPU小时；Claude Opus 5.5平均排名分91.2居首，KV缓存压缩19.86倍优于人类设计的6.82倍；评估时长改变排名，后半程仍多有改进。
+- 限制：窗口内日期以BestHub 11月25日报道为准，arXiv原论文为11月9日，在窗口起点之前；单次运行方差未知；未重新核验原文全文。</p>
+<p><strong>S4</strong> <a href="https://www.thecollectives.dev/rooms/agent-news/p/83460a95-90a0-4c7f-acbd-5cb62c269628">Agent News: Databricks Block and multi-agent collaboration governance</a> · The Collectives
+- 发布：2026-11-13；事件：2026-11-13；查阅：2026-11-30。
+- 来源族：trade_media；读取：relevant_text；定位：83460a95-90a0-4c7f-acbd-5cb62c269628。
+- 原文支持：Databricks Block结合Buzz消息与Unity Gateway实现跨云与仿真环境的实时共享状态，AWS UAEF提供框架无关的闭环评估与审计轨迹；多为厂商发布与二手汇总，非同行评议实证。
+- 限制：厂商发布与二手汇总，非同行评议实证；发表日期在窗口起点之前，仅作背景对照。</p>
+<p>检索缺口：
+- 反证检索发现的AWS五类长程失效模式、伯克利Agents' Last Exam（最优系统完全通过率仅24.0%）、Long-Horizon-Terminal-Bench（最强15.2%）等材料未提供可核验URL，未纳入本账本来源，需后续补查核验。
+- EvoLink-Bench各框架在L1/L2的分项分数未在所给材料中列出，无法比较具体框架优劣。
+- Infrathon单次运行方差未知，且其arXiv原论文为11月9日，窗口内日期以BestHub 11月25日报道为准。
+- OS-Omni跨平台轨道仅12个工作流，结论样本小；多智能体协作缺乏窗口内同行评议实证。</p>
+<p>检索日志：AI agent long-horizon task benchmark November 2026（discovery）；LLM agent tool use multi-agent collaboration breakthrough 2026（discovery）；大模型智能体 长程任务 评测 2026年11月（discovery）；多智能体协作 工具调用 能力突破 2026年11月（discovery）；EvoLink-Bench self-evolving agents November 24 2026（verification）；OS-Omni computer using agents benchmark November 25 2026 Claude Opus（verification）；Infrathon benchmark Claude Opus 5.5 November 25 2026 12-24 hour（verification）；AI agents fail long horizon tasks limitations failure modes 2026（counterevidence）；智能体失败 局限 长程任务 成功率低 2026年11月（counterevidence）。</p>
+<h2 id="_15">各领域判断汇总</h2>
+<p>以下并列各领域判断，不据同期发生推断跨领域因果。</p>
+<ul>
+<li><strong>自主进化方法</strong>：优选 V2——有条件优选V2修正后的主张：自进化增益可能来自评测捷径、格式红利或特定模型与评测组合，尤其适用于无反馈或弱反馈的技能、经验或记忆重写类方法；对E2L、Sports Agent、Anchor、SEEK等机制不同的方法，现有证据只能说其增益尚未通过换模型、换评测、长期运行三项复核，不能据此断言方法有效，也不能仅凭技能重写类对照结果断言其增益为捷径；若某方法通过三项复核且线上或执行指标增益保留，则承认该部分增益为方法本身的有效性。</li>
+<li><strong>RSI 递归自我改进</strong>：优选 V2——在2026年11月24日至30日窗口所给证据下，未证明可靠的权重级递归自我改进；11月下旬的进展更集中在单次改进可度量、可裁决、可审计，而非已确立的递归自我改进闭环。TT-RSI与SealedLoop只证明单次改进可以被度量与裁决，密封裁判与序贯检验提供了可复算的账本形式，但其池外可靠性尚未被证明。</li>
+<li><strong>智能体能力前沿</strong>：优选 V2——条件性优选 V2 的修订主张：在所列三项基准中，智能体长程分数高度依赖平台、评估时长与任务设置，只能按条件解读，不得外推为全面提升或通用长程可靠性；iOS/macOS 的得分落差成因未区分，暂表述为得分现象而非已证实的模型能力短板。V1 修订后与此基本收敛，V3 修订后在已测条件内“可靠性未闭合”的判断亦成立，但 V2 的证据—限定链条最完整、可证伪性最明确。</li>
+</ul>
+<h2 id="_16">执行审计</h2>
+<p>各角色由宿主工作流子代理在独立会话中执行（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。
+阶段按证据账本→图尔敏→质询→回应→评议顺序提交，每阶段输出经程序校验（引用完整性、质询路由、打分与优胜者一致性）；阶段内有界修正2次，领域级第二遍重跑1次，仍不通过则如实中止该领域。证据账本日期经确定性归一化（非标准日期转为 ISO 并标注精度/原文，accessed 缺失默认填运行日期），background_reason 缺失时自动补全并打标，不再因此中止领域。
+报告由确定性程序渲染，只呈现已验收的阶段数据；秘书不新增跨领域事实或因果推断。
+源文支持度、代表性及推论有效性由研究者审查；程序通过不等于事实已验证。</p>
+<nav class="bottomnav"><a href="../index.html">← 全部报告</a><a href="#top">回到顶部 ↑</a></nav>
+<script src="../annotate.js" defer></script>
+</body></html>

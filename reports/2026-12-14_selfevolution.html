@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>智能体自主进化 · 韦青式专题研究（2026-12-14)</title><link rel="stylesheet" href="../style.css"></head>
+<body id="top">
+<div class="topbar"><a href="../index.html">← 全部报告</a></div>
+<p class="meta">2026-12-14 · selfevolution · 原文 Markdown 同名文件</p>
+<h1 id="2026-12-14">智能体自主进化 · 韦青式专题研究（2026-12-14)</h1>
+<details class="toc" open><summary>目录</summary>
+<ul>
+<li><a href="#2026-12-14">智能体自主进化 · 韦青式专题研究（2026-12-14)</a><ul>
+<li><a href="#_1">一、自主进化方法</a><ul>
+<li><a href="#_2">观点分歧</a></li>
+<li><a href="#_3">少数意见与不确定性</a></li>
+<li><a href="#_4">门罗五步</a></li>
+<li><a href="#_5">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#rsi">二、RSI 递归自我改进</a><ul>
+<li><a href="#_6">观点分歧</a></li>
+<li><a href="#_7">少数意见与不确定性</a></li>
+<li><a href="#_8">门罗五步</a></li>
+<li><a href="#_9">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_10">三、智能体能力前沿</a><ul>
+<li><a href="#_11">观点分歧</a></li>
+<li><a href="#_12">少数意见与不确定性</a></li>
+<li><a href="#_13">门罗五步</a></li>
+<li><a href="#_14">证据账本</a></li>
+</ul>
+</li>
+<li><a href="#_15">各领域判断汇总</a></li>
+<li><a href="#_16">执行审计</a></li>
+</ul>
+</li>
+</ul>
+</details>
+<p>范围：2026-12-08 至 2026-12-14。</p>
+<p>方法：OSINT 与证据账本 → 图尔敏独立首轮 → 轮转质询 → 只回应实际收到的质询并修订 → 独立评议（五维等权打分，优胜者须为合计最高分） → 确定性渲染 → 门罗五步行动。
+评分为启发式比较，不是真相概率。正文只呈现分析结论，不展示辩论实录全文；关键事实可追溯到来源名、URL 与时间。</p>
+<h2 id="_1">一、自主进化方法</h2>
+<p><strong>关键议题</strong>：自主进化方法能否在多代自修改中可靠累积能力增益，而非受验证瓶颈、能力波动与回归损害限制？</p>
+<p>选题依据：2026-12-08至2026-12-10集中出现系统级进化、无真值技能进化、验证器、递归harness、权重更新元分析、机器人跨日学习及验收治理等多条路线，且正反证据并存，适合检验增益是否可累积、验证是否成为共同瓶颈。</p>
+<p><strong>当前判断</strong>：条件性优选V2：现有证据尚不足以证明自主进化增益会跨代可靠累积或加速。材料覆盖的设置中已出现验证差距扩大、跨代波动、预测区间包含损失及接受测试不驱动增长，因此不能默认多代自进化单调进步；但这也不等于断言其普遍必然不稳定。 <a href="https://arxiv.org/abs/2612.12902v1">S3</a> <a href="https://arxiv.org/abs/2612.14010">S5</a> <a href="https://arxiv.org/abs/2612.14864">S6</a> <a href="https://aitop.news/item/70454">S9</a> <a href="https://arxiv.org/abs/2612.13587?context=cs">S2</a> <a href="https://arxiv.org/abs/2612.16674v1">S10</a></p>
+<p>优选：V2；置信度：medium。多类设置中的反证方向一致，且包含元分析与消融结果，足以否定增益必然累积；但全部材料为二手转述、未重新核验原文，缺少统一模型与预算对照、完整成本和长期真实部署复现，故不能提高置信度。
+成立条件：适用于本批材料覆盖的方法与任务，以及验证、选择和保留机制尚未随候选生成能力同步升级的情形。结论不外推为所有自进化路线长期必然平台、波动或倒退。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_2">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V1</strong>（乐观情景分析者；代表强调进化单位扩大与正向基准结果的解读，但其证据主要来自单项预印本或模拟环境。）：系统级进化与跨日记忆已在所测设置中显示可观增益；把角色、协调、技能、harness与记忆一并纳入进化对象，自主进化具备继续扩展的潜力，但尚未证明能长期稳定累积。
+- 限定：结论仅适用于材料所测基准、模拟环境和小样本任务；对“可继续扩展”的置信度为中等偏低，对稳定加速或真实部署长期累积的置信度低。
+- 最强反证：最强反证是验证能力可能跟不上候选生成：C2的作者已把大模型自验证认定为关键瓶颈，C4尚无重复自进化闭环，C7多数模型电机模式绝对水平仍低；若验证与选择不可靠，扩大进化对象也可能放大错误、波动与回归，而非累积增益。 <a href="https://arxiv.org/abs/2612.12732v1">S1</a> <a href="https://arxiv.org/abs/2612.13587?context=cs">S2</a> <a href="https://www.harness-hub.org/papers/toward-self-evolving-ai-agents-wireless-digital-twins-as-training-grounds">S4</a> <a href="https://arxiv.org/abs/2612.15352">S7</a></p>
+<p><strong>观点 V2</strong>（谨慎情景分析者；代表以反证、元分析和消融结果约束乐观外推的解读。）：现有证据尚不足以证明自主进化增益会跨代可靠累积或加速；在验证与选择能力未同步升级时，应把多代自进化视为可能平台、波动甚至倒退的不稳定过程，而非默认单调进步。
+- 限定：仅适用于本批材料所覆盖的方法与任务范围，置信度中等偏低：足以否定“增益必然累积或加速”的乐观外推，不足以断言自进化普遍无效或长期必然停滞。所有来源均为OSINT二手转述，未重新核验原文；长期多代、真实部署、统一预算比较及完整成本证据仍缺失。
+- 最强反证：最强反证是C6平均效应仍为正、C3中RVD能回收部分验证损失、C9中减少有害变更本身也可能支持净增益保留；因此不稳定不等于无进步，若验证器、回归控制与选择机制同步升级，跨代累积仍可能实现。现有材料尚未排除这一条件性乐观情景。 <a href="https://arxiv.org/abs/2612.12902v1">S3</a> <a href="https://arxiv.org/abs/2612.14010">S5</a> <a href="https://arxiv.org/abs/2612.14864">S6</a> <a href="https://aitop.news/item/70454">S9</a> <a href="https://arxiv.org/abs/2612.13587?context=cs">S2</a> <a href="https://arxiv.org/abs/2612.16674v1">S10</a></p>
+<p><strong>观点 V3</strong>（治理优先情景分析者；代表把验证与防回归置于能力生成之前的工程治理解读。）：在扩大自修改权限之前，应先建立验收架构：不可修改验收内核、智能体不可见的新输入、回归账本与噪声校准门控；决定多代自进化成败的关键更可能是能否可靠验收、保留增益并阻止回归，而非生成更多候选。
+- 限定：适用于多代自修改且存在可验证标签或可构造隐藏验收的场景；对无真值开放任务的适用性未证实。置信度中等偏低：方向有C9、C10与C11支撑，但缺原文核验、统一对照、成本与长期复现，不能断言验收架构必然带来能力增长。
+- 最强反证：最强反证是C9：接受测试本身不带来增长，保留全部提案增长相同，说明验收架构至多防损、未必创造增益；若生成候选本身无高质量改进或验收依赖的可验证标签不存在，先建门控可能只增加成本并误杀有效变更。C12亦承认平台期或波动的预测尚未被长期直接验证。 <a href="https://dujh22.github.io/LLMDailyDigestWeb/updates/2026-12-09/">S8</a> <a href="https://aitop.news/item/70454">S9</a> <a href="https://arxiv.org/abs/2612.16674v1">S10</a> <a href="https://arxiv.org/abs/2612.13587?context=cs">S2</a> <a href="https://arxiv.org/abs/2612.12902v1">S3</a> <a href="https://arxiv.org/abs/2612.14010">S5</a> <a href="https://arxiv.org/abs/2612.14864">S6</a></p>
+<h3 id="_3">少数意见与不确定性</h3>
+<p>少数意见：
+- V1的合理洞察：系统级进化、技能、harness与跨日记忆均出现正向结果，扩大进化对象可能增加发现有效候选改进的路径；适用于探索候选生成上限，但不能替代多代保留证据。
+- V3的合理洞察：在存在可验证标签或可构造隐藏验收、且自修改可能引入回归时，最低限度验收架构可减少有害变更并提高增益保留可靠性；其价值主要是防损，尚未证明能创造增益或适用于无真值开放任务。</p>
+<p>不确定性及改变判断的条件：
+- 相同模型、相同计算预算和相同轮数下，不同方法多代重复闭环的平均净增益、验证差距、回归率和完整成本如何；若多代净增益持续为正且不确定区间不再包含损失，将改变判断。
+- 验收架构减少的回归能否抵消调用、维护、延迟与误杀有效变更的成本；同预算有无验收架构的长期对照会决定V3顺序主张是否成立。
+- 依赖可验证标签的方法能否迁移到无真值开放任务，以及大模型自验证偏差能否被可靠校准。
+- 长期真实部署中记忆污染、安全投毒、过度拒绝等风险的发生率与缓解效果仍缺少本窗口内量化证据。</p>
+<h3 id="_4">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：关注多代自进化中候选增益与最终保留增益之间的差距，尤其是验证平台期、跨代波动和回归损害。</li>
+<li><strong>需要</strong>：需要在扩大自修改权限前，证明平均净增益能在统一预算下跨代保留，并计入验证、回滚和维护成本。</li>
+<li><strong>方案</strong>：以预注册的多代对照和最低限度验收架构验证累积性：固定模型、预算与轮数，设置隐藏验收、回归账本和有害变更记录，同时比较有无验收架构的净收益。</li>
+<li><strong>预演</strong>：若多代净增益持续为正、验证差距不再扩大且回归受控，可条件性扩大自修改权限；若增益平台、波动或成本抵消收益，则应停留在受控试验和防损治理阶段。</li>
+<li><strong>行动</strong>：
+   - 由研究团队在相同模型、计算预算、轮数和任务分布下运行多代重复闭环，报告平均净增益、验证差距、回归率与完整成本 <a href="https://arxiv.org/abs/2612.12902v1">S3</a> <a href="https://arxiv.org/abs/2612.14010">S5</a> <a href="https://arxiv.org/abs/2612.14864">S6</a> <a href="https://arxiv.org/abs/2612.13587?context=cs">S2</a> <a href="https://aitop.news/item/70454">S9</a> <a href="https://arxiv.org/abs/2612.16674v1">S10</a>
+     时间：下一轮方法评估周期内完成至少一次预注册对照；指标：多代平均净增益及其不确定区间、覆盖率与实现准确率差距、回归率、单位净增益成本；基线：单代结果、最高增益结果及无跨代保留的候选增益。
+     停止/成功条件：若净增益不确定区间仍包含损失、验证差距持续扩大或完整成本抵消收益，则停止宣称可靠累积并回到受控试验；阈值来源：分析者建议的判定标准，本批证据未给出统一阈值。
+   - 由工程团队同预算比较有无最低限度验收架构两组，记录减少的回归、误杀率、调用与维护成本 <a href="https://aitop.news/item/70454">S9</a> <a href="https://arxiv.org/abs/2612.16674v1">S10</a> <a href="https://arxiv.org/abs/2612.13587?context=cs">S2</a> <a href="https://arxiv.org/abs/2612.12902v1">S3</a> <a href="https://arxiv.org/abs/2612.14010">S5</a> <a href="https://arxiv.org/abs/2612.14864">S6</a>
+     时间：扩大自修改权限前的受控试验阶段；指标：跨代净增益、回归减少量、有害变更率、有效变更误杀率、验收总成本；基线：无验收架构或保留全部提案的对照组。
+     停止/成功条件：若验收组净增益和稳定性不优于对照组，或防损收益不能抵消成本与误杀，则放弃先验收后扩权的顺序主张；阈值来源：分析者建议，源于V2与V3辩论中提出的放弃条件，尚非证据已验证阈值。
+   - 由评估团队在无真值开放任务中单独验证自验证与门控方法的迁移效果，不与有标签任务结果合并 <a href="https://aitop.news/item/70454">S9</a> <a href="https://arxiv.org/abs/2612.16674v1">S10</a> <a href="https://arxiv.org/abs/2612.13587?context=cs">S2</a> <a href="https://arxiv.org/abs/2612.12902v1">S3</a> <a href="https://arxiv.org/abs/2612.14010">S5</a> <a href="https://arxiv.org/abs/2612.14864">S6</a>
+     时间：向开放任务部署前；指标：未见任务增益、自验证误判率、回归率、人工复核成本；基线：有可验证标签任务中的表现及无门控基线。
+     停止/成功条件：若误判或回归无法受控，或人工复核成本抵消增益，则不将有标签场景结论外推至开放任务；阈值来源：分析者建议，本批证据仅指出该迁移尚未证实。</li>
+</ol>
+<h3 id="_5">证据账本</h3>
+<ul>
+<li><strong>C1 / source_statement / preliminary</strong>：把完整多智能体系统而非单个智能体作为进化单位，可在所测三基准、三模型骨干上取得最高65.4%的提升，并报告新角色发现与协作重组。 <a href="https://arxiv.org/abs/2612.12732v1">S1</a></li>
+<li><strong>C2 / source_statement / preliminary</strong>：无真值验证器时，大模型批评与技能更新仍可带来GDPval最高5.0分、未见JobBench最高4.3分的提升，但作者把大模型自验证认定为可扩展自进化的关键瓶颈。 <a href="https://arxiv.org/abs/2612.13587?context=cs">S2</a></li>
+<li><strong>C3 / source_statement / preliminary</strong>：求解器候选能力增长可能快于固定验证器的选择能力：AppWorld十轮内覆盖率与实现准确率差距由8.7点扩至23.8点，RVD可回收其中一部分。 <a href="https://arxiv.org/abs/2612.12902v1">S3</a></li>
+<li><strong>C4 / source_statement / preliminary</strong>：验证修复微调与harness指令修改在无线数字孪生小样本任务中均报告大幅通过率提升，但尚无重复自进化闭环证据。 <a href="https://www.harness-hub.org/papers/toward-self-evolving-ai-agents-wireless-digital-twins-as-training-grounds">S4</a></li>
+<li><strong>C5 / source_statement / conflicting</strong>：递归harness改进并不必然累积：网页搜索智能体中进化创建者能力跨代波动，继续进化是否有效取决于任务，执行者增益未加速。 <a href="https://arxiv.org/abs/2612.14010">S5</a></li>
+<li><strong>C6 / source_statement / preliminary</strong>：权重更新式递归自改进的平均效应为正，但每个预测区间都包含损失，三轮时增量缩小且平均轨迹无加速。 <a href="https://arxiv.org/abs/2612.14864">S6</a></li>
+<li><strong>C7 / source_statement / preliminary</strong>：跨日记忆在六个模拟工作场所、连续10个工作日的机器人测试中带来一致改善，前五模型跨日增益为1.9%-6.1%，但多数模型电机模式绝对水平仍低。 <a href="https://arxiv.org/abs/2612.15352">S7</a></li>
+<li><strong>C8 / source_statement / preliminary</strong>：不可修改验收内核、连续统计检验、隔离补丁测试与智能体不可见新输入，被提出用于抑制能力倒退、奖励作弊和刷公开测试。 <a href="https://dujh22.github.io/LLMDailyDigestWeb/updates/2026-12-09/">S8</a></li>
+<li><strong>C9 / source_statement / conflicting</strong>：Seed Agent的接受测试未被消融证明能驱动增长；保留全部提案增长相同，其较可信价值是减少有害变更而非创造增益。 <a href="https://aitop.news/item/70454">S9</a></li>
+<li><strong>C10 / source_statement / preliminary</strong>：ErrorBook-RSI的双账本、手术式修复与噪声校准门控可减少多代回归并迁移到未见父代，但依赖可验证标签。 <a href="https://arxiv.org/abs/2612.16674v1">S10</a></li>
+<li><strong>C11 / inference / preliminary</strong>：综合本批材料，自主进化的主要约束正从能否生成改进，转向能否可靠验证、选择并保留改进，同时阻止回归与有害变更；这是对S2、S3、S5、S6、S9、S10的限定推断。 <a href="https://arxiv.org/abs/2612.13587?context=cs">S2</a> <a href="https://arxiv.org/abs/2612.12902v1">S3</a> <a href="https://arxiv.org/abs/2612.14010">S5</a> <a href="https://arxiv.org/abs/2612.14864">S6</a> <a href="https://aitop.news/item/70454">S9</a> <a href="https://arxiv.org/abs/2612.16674v1">S10</a></li>
+<li><strong>C12 / forecast / unverified</strong>：若验证器、隐藏验收与回归账本不能随候选生成能力同步升级，多代自进化更可能表现为平台期或波动，而非稳定加速；该预测尚未被本批材料直接长期验证。 <a href="https://arxiv.org/abs/2612.12902v1">S3</a> <a href="https://arxiv.org/abs/2612.14010">S5</a> <a href="https://arxiv.org/abs/2612.14864">S6</a> <a href="https://dujh22.github.io/LLMDailyDigestWeb/updates/2026-12-09/">S8</a> <a href="https://arxiv.org/abs/2612.16674v1">S10</a></li>
+</ul>
+<p><strong>S1</strong> <a href="https://arxiv.org/abs/2612.12732v1">ASGM多智能体系统自改进研究（OSINT描述题名）</a> · arXiv
+- 发布：2026-12-08；事件：2026-12-08；查阅：2026-12-14。
+- 来源族：预印本的OSINT转述；读取：secondary；定位：arXiv:2612.12732v1。
+- 原文支持：以完整多智能体系统的角色构成、协调策略与单体能力为开放式自改进单位，三个基准、三个模型骨干上最高提升65.4%，并报告自主发现新专业角色、重组协作以减少协调与任务验证失败。
+- 限制：仅依据所提供OSINT摘要，未重新核验原文；最高提升不等于平均提升，基准、成本与复现情况未在材料中展开。</p>
+<p><strong>S2</strong> <a href="https://arxiv.org/abs/2612.13587?context=cs">SkillOpt-GDP无真值技能自进化研究（OSINT描述题名）</a> · arXiv
+- 发布：2026-12-08；事件：2026-12-08；查阅：2026-12-14。
+- 来源族：预印本的OSINT转述；读取：secondary；定位：arXiv:2612.13587。
+- 原文支持：无真值验证器和评分量规时，以大模型批评轨迹、生成技能并验证更新；GDPval加权量规分最高提升5.0分，技能迁移到未见JobBench最高提升4.3分，作者认定大模型自验证是可扩展自进化的关键瓶颈。
+- 限制：仅依据所提供OSINT摘要，未重新核验原文；最高增益、批评模型偏差及跨任务稳定性未在材料中展开。</p>
+<p><strong>S3</strong> <a href="https://arxiv.org/abs/2612.12902v1">When Solver Progress Outruns Selection</a> · arXiv
+- 发布：2026-12-08；事件：2026-12-08；查阅：2026-12-14。
+- 来源族：预印本的OSINT转述；读取：secondary；定位：arXiv:2612.12902v1。
+- 原文支持：自进化求解器出现验证平台期：AppWorld十轮内候选池覆盖率与固定验证器实现准确率差距由8.7点扩至23.8点；回顾性验证器蒸馏RVD在相同候选池上比成对提示选择器高4.7点，LiveCodeBench高4.1点。
+- 限制：仅依据所提供OSINT摘要，未重新核验原文；结论限于所测任务与候选池，RVD的额外成本和泛化边界未在材料中展开。</p>
+<p><strong>S4</strong> <a href="https://www.harness-hub.org/papers/toward-self-evolving-ai-agents-wireless-digital-twins-as-training-grounds">Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds</a> · Harness Hub
+- 发布：2026-12-08；事件：2026-12-08；查阅：2026-12-14。
+- 来源族：研究页面OSINT转述；读取：secondary；定位：Harness Hub论文页。
+- 原文支持：经验证修复微调的NVIDIA-Nemotron-3-Nano-4B在35个未见布局任务上通过率由11%升至69%；冻结模型仅改harness指令则在20个任务上由45%升至75%。
+- 限制：材料明确指出样本小、无重复自进化闭环，属初步证据；仅依据OSINT摘要，未重新核验原文。</p>
+<p><strong>S5</strong> <a href="https://arxiv.org/abs/2612.14010">Improving the Improver</a> · arXiv
+- 发布：2026-12-08；事件：2026-12-08；查阅：2026-12-14。
+- 来源族：预印本的OSINT转述；读取：secondary；定位：arXiv:2612.14010。
+- 原文支持：网页搜索智能体的递归harness改进未可靠涌现：进化创建者虽可超过初始创建者，但能力跨代波动而非累积，继续进化创建者是否有效取决于任务，执行者增益也不加速。
+- 限制：仅依据所提供OSINT摘要，未重新核验原文；结论限于网页搜索智能体及该递归harness设置，不能直接外推所有自进化方法。</p>
+<p><strong>S6</strong> <a href="https://arxiv.org/abs/2612.14864">权重更新式递归自改进元分析（OSINT描述题名）</a> · arXiv
+- 发布：2026-12-09；事件：2026-12-09；查阅：2026-12-14。
+- 来源族：元分析预印本的OSINT转述；读取：secondary；定位：arXiv:2612.14864。
+- 原文支持：汇总55项研究720条结果序列：多轮循环使答对log odds提高0.35，在线强化学习循环提高0.63；但每个预测区间都包含损失，三轮时增量缩小且平均轨迹无加速，提示受基础模型覆盖限制。
+- 限制：仅依据所提供OSINT摘要，未重新核验原文；研究纳入标准、异质性与发表偏倚未在材料中展开。</p>
+<p><strong>S7</strong> <a href="https://arxiv.org/abs/2612.15352">Robot Daily Exam</a> · arXiv
+- 发布：2026-12-09；事件：2026-12-09；查阅：2026-12-14。
+- 来源族：预印本的OSINT转述；读取：secondary；定位：arXiv:2612.15352。
+- 原文支持：以六个模拟工作场所连续10个工作日测机器人智能体跨日自改进；电机模式下两个GPT-6.2模型约31.5%-31.7%，其余模型仅0.3%-6.6%，前五模型跨日增益为1.9%-6.1%，跨日记忆带来一致改善。
+- 限制：仅依据所提供OSINT摘要，未重新核验原文；为模拟环境，真实机器人部署、成本和长期记忆污染风险未在材料中展开。</p>
+<p><strong>S8</strong> <a href="https://dujh22.github.io/LLMDailyDigestWeb/updates/2026-12-09/">LLM-DailyDigest大模型研究日报2026-12-09</a> · LLM-DailyDigest大模型研究日报
+- 发布：2026-12-09；事件：2026-12-09；查阅：2026-12-14。
+- 来源族：中文科研日报二手汇总；读取：secondary；定位：2026-12-09日报页。
+- 原文支持：将递归改进归纳为改进对象—改进机制—验收目标框架；报道PESCO-RSI以不可修改验收内核、连续统计检验和隔离补丁测试阻止多代自修改中的能力倒退与奖励作弊，RSI-Exam以智能体不可见的新输入区分真实泛化与刷公开测试。
+- 限制：二手汇总，未重新核验PESCO-RSI与RSI-Exam原文；材料未给出可比较的量化效果、成本或失败率。</p>
+<p><strong>S9</strong> <a href="https://aitop.news/item/70454">Seed Agent保留样本与预注册消融报道（OSINT描述题名）</a> · AI热报
+- 发布：2026-12-09；事件：2026-12-09；查阅：2026-12-14。
+- 来源族：中文科技媒体二手报道；读取：secondary；定位：AI热报条目70454。
+- 原文支持：Seed Agent在十个密封种子、七个领域的保留样本上各领域中位数增幅32%-431%，但预注册消融显示接受测试本身不带来增长、保留全部提案增长相同，作者撤回测试驱动增长主张；其价值主要是减少有害变更。
+- 限制：二手报道，未重新核验原文；增幅基数、各领域绝对水平和测试成本未在材料中展开。</p>
+<p><strong>S10</strong> <a href="https://arxiv.org/abs/2612.16674v1">ErrorBook-RSI</a> · arXiv
+- 发布：2026-12-10；事件：2026-12-10；查阅：2026-12-14。
+- 来源族：预印本的OSINT转述；读取：secondary；定位：arXiv:2612.16674v1。
+- 原文支持：以双账本分离待修复回归与待保留增益，并做一次手术式修复和噪声校准门控：IMO-GradingBench比贪心选择高3.6个百分点，Peer Review三代回归减少4.0个百分点，元层进化在未见父代上削减近90%超额损失并零样本迁移。
+- 限制：材料明确指出依赖可验证标签；仅依据OSINT摘要，未重新核验原文，无标签开放任务中的适用性未证实。</p>
+<p>检索缺口：
+- 未取得并重新核验各预印本全文，所有来源在本账本中均为OSINT二手转述，结论因此以preliminary或conflicting为主。
+- 缺少统一基准下不同方法在相同模型、相同计算预算和相同轮数中的直接比较，65.4%、5.0分等最高增益不可横向排序。
+- 多数材料未报告完整成本，包括验证器调用、候选生成、人工标注、失败回滚和长期维护成本。
+- 缺少长期多代、真实部署环境中的复现证据；无线数字孪生样本小且无重复闭环，机器人结果限于模拟工作场所。
+- 无真值或不可验证标签的开放任务中，ErrorBook-RSI等依赖标签的方法能否迁移仍未证实。
+- 自进化记忆与安全策略投毒、过度拒绝等安全反证主要来自窗口前背景，缺少本窗口内的量化发生率与缓解效果。
+- PESCO-RSI与RSI-Exam仅有中文日报二手报道，缺少原文级量化效果、失败案例和验收成本。</p>
+<p>检索日志：AI agent self-evolving self-improvement research December 2026（discovery）；meta-learning evolutionary algorithm LLM agent December 2026 arxiv（discovery）；AI智能体 自我进化 自修正 2026年12月（discovery）；元学习 进化算法 大模型智能体 最新研究 2026（discovery）；self-improving AI agent failure limitations collapse December 2026（counterevidence）；"ErrorBook-RSI" recursive self-improvement December 10 2026（verification）；arXiv 2612.14864 weight-updating recursive self-improvement meta-analysis（counterevidence）；"Improving the Improver" recursive harness web search agents December 2026（counterevidence）；"ASGM" 多智能体 自我改进 65.4% 2026年12月（verification）；self-evolving agent poisoning over-refusal security December 2026 arxiv（counterevidence）；"SkillOpt-GDP" reference-free skill self-evolution December 8 2026 arxiv（verification）；"When Solver Progress Outruns Selection" self-evolving agents December 2026（verification）；递归自我改进 RSI 2026 综述 Seed Agent 元层修改无增益 12月9日（counterevidence）；"Robot Daily Exam" self-improving robot agents December 9 2026（verification）。</p>
+<h2 id="rsi">二、RSI 递归自我改进</h2>
+<p><strong>关键议题</strong>：2026年12月窗口内，递归自我改进（RSI）是否已从有限范围的自动化研究与脚手架改进，迈向持续、通用、完全自主的能力增长，并因此需要立即立法限制。</p>
+<p>选题依据：窗口内同时出现微软限制自主RSI的立法倡议、Anthropic Institute的RSI加速情景模型，以及多项直接测量RSI能力与反证的研究，政策紧迫性与实证成熟度之间形成可检验张力。</p>
+<p><strong>当前判断</strong>：条件性优选v2：截至2026年12月窗口证据，持续、通用、完全自主的完整RSI尚未被直接测量确立，以“加速拐点已临近”为由立即广泛限制自主RSI的实证前提不足；但这不排除预先建立窄口径、触发式、可审计的预防性治理框架。有限范围的工程层自我修改与自动化优化已有报告，其机制归因、成本回收和跨代保持仍未确立。 <a href="https://aifrontierpost.com/articles/microsoft-ai-safety-law-congress-halt-model-releases/">s1</a> <a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf">s2</a> <a href="https://arxiv.org/abs/2612.12838">s3</a> <a href="https://arxiv.org/abs/2612.14864">s4</a> <a href="https://arxiv.org/abs/2612.17333">s5</a> <a href="https://arxiv.org/abs/2612.12330">s6</a> <a href="https://arxiv.org/abs/2612.16328">s7</a> <a href="https://chenhuiyu.github.io/blog/recursive-self-improvement-zh/">s9</a></p>
+<p>优选：v2；置信度：medium。v2依托三项方向一致的直接测量，但相关研究仍为预印本或模拟闭环，且缺算力匹配对照；情景模型参数、闭源系统能力、法定定义与具体触发阈值均未解决。
+成立条件：适用于所提供窗口内公开可测系统与材料范围；不外推至未公开前沿系统，也不把机构倡议或情景预测当作能力实测。若出现算力匹配、隐藏留出集、多代连续运行且不衰减的独立证据，或AECI模型经敏感性检验仍稳健，应重新评估立法紧迫性。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_6">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 v1</strong>（前沿治理紧迫派（政策倡议者场景）；代表微软立法倡议与Anthropic Institute情景模型所支撑的预防性治理立场；其紧迫性依赖尚未实测的加速情景。）：治理须抢在能力拐点之前：应在2027年上半年以立法限制无有意义人类监督、无限算力的自主递归自我改进（RSI），并赋予政府叫停危险前沿模型发布的权力，因为情景模型显示2028年底即可能出现大幅能力跃升，事后纠正的空间可能不足。
+- 限定：仅适用于“预防性、针对无监督且算力不受限的自主RSI”的治理主张，不等于断言完整RSI已经到来，也不延伸到有限范围、受监督的自动化研究。置信度为中低至中等：立法时点与叫停权是倡议内容，2028年跃升依赖未实测且作者自带不确定性声明的情景模型；若模型参数或加速假设不成立，紧迫性须下调。
+- 最强反证：最强反证是c11所概括的冲突：直接测量显示递归增益不加速、研究闭环任务通过率低、隐藏输入泛化缺口明显，与情景模型给出的2028年大幅跃升并不一致。因此本立场不能声称拐点已被实测证实；其成立条件是接受预防原则——在不确定但后果可能不可逆时先设护栏——而非已有充分实证证明立即立法的前提已经满足。 <a href="https://aifrontierpost.com/articles/microsoft-ai-safety-law-congress-halt-model-releases/">s1</a> <a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf">s2</a> <a href="https://arxiv.org/abs/2612.12838">s3</a> <a href="https://arxiv.org/abs/2612.14864">s4</a> <a href="https://arxiv.org/abs/2612.17333">s5</a></p>
+<p><strong>观点 v2</strong>（实证怀疑派（基准与元分析研究者场景）；代表RSI-Exam、元分析与Mini-Frontier-Lab三项直接测量所支撑的怀疑立场；不否认有限范围改进。）：完整RSI尚未到来：现有直接测量不支持持续、通用、完全自主的递归能力增长已经形成，现阶段以“能力拐点已临近”为由立法限制自主RSI，实证前提不足；这不否认有限范围的自动化研究与Agent自我改进。
+- 限定：限定于2026年12月窗口内所提供证据及公开可测系统；对“完整RSI尚未被实证确立”置信度较高，对“因此不应立法”的规范性推论置信度中等，因为预防性治理还可诉诸风险不对称等非实证理由，本立场仅指出其紧迫性前提尚未被直接测量坐实。
+- 最强反证：最强反证是证据冲突本身：情景模型提示2028年底可能出现大幅跃升，而直接测量显示无加速、低通过率与泛化缺口（c11）；若模型参数成立、或公开基准低估了未公开系统的闭环能力，等待直接证据确立后再立法可能错过治理窗口。此外，有限范围改进已被承认（c10），其跨代累积是否会质变，现有材料未排除。 <a href="https://arxiv.org/abs/2612.12838">s3</a> <a href="https://arxiv.org/abs/2612.14864">s4</a> <a href="https://arxiv.org/abs/2612.17333">s5</a> <a href="https://arxiv.org/abs/2612.12330">s6</a> <a href="https://arxiv.org/abs/2612.16328">s7</a> <a href="https://chenhuiyu.github.io/blog/recursive-self-improvement-zh/">s9</a> <a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf">s2</a></p>
+<p><strong>观点 v3</strong>（工程增量派（Agent系统构建者场景）；代表Seed Agent、HarnessWeaver、ASGM与超进化等系统工作所支撑的立场；其中公司自报数字未经独立复现。）：有限RSI已在工程层发生：持久智能体状态改进、脚手架自组合与多智能体结构重写均报告显著提升；当前真正的分歧在机制归因、成本回收与能否跨代保持，而非有限范围内的改进是否存在。
+- 限定：仅限特定任务、领域与系统架构内的有限RSI，不外推为持续、通用、完全自主的递归能力增长。对“已报告的工程改进存在”置信度中等；对机制真实性、成本效益与跨代稳定性的置信度低。
+- 最强反证：最强反证来自证据内部：Seed Agent的验收测试未赚回成本、保留全部提案亦可获得相当增长，提示提升可能源于状态累积而非有效的自我筛选；HarnessWeaver改进的是脚手架与路由而非基础模型能力；c9明确指出递归运行研究循环不等于递归自我改进；c10亦判定持续、通用、完全自主的递归增长仍未充分验证。因此，本立场若被扩大为完整RSI已经到来，便超出了现有证据。 <a href="https://arxiv.org/abs/2612.12330">s6</a> <a href="https://arxiv.org/abs/2612.16328">s7</a> <a href="https://m.x-techcon.com/article/217557.html">s8</a> <a href="https://dujh22.github.io/LLMDailyDigestWeb/updates/2026-12-09/">s10</a> <a href="https://arxiv.org/abs/2612.12838">s3</a> <a href="https://arxiv.org/abs/2612.14864">s4</a> <a href="https://arxiv.org/abs/2612.17333">s5</a> <a href="https://chenhuiyu.github.io/blog/recursive-self-improvement-zh/">s9</a></p>
+<h3 id="_7">少数意见与不确定性</h3>
+<p>少数意见：
+- v1的合理洞察：即使完整RSI未被证实，立法定义、审计入口、算力硬上限和叫停条件也可能需要提前建立；其适用条件是采用窄口径触发式框架，而非把情景预测当作拐点实证。
+- v3的合理洞察：持久状态、脚手架组合和多智能体结构重写已报告可测提升，治理与评估不应只盯模型权重；其适用条件是把这些现象暂称有限工程改进，并以算力匹配和多代保持验证其是否构成严格RSI。</p>
+<p>不确定性及改变判断的条件：
+- AECI模型参数与敏感性未展开，69%情景及2028年底跃升时点是否稳健未知；公开敏感性分析会改变v1紧迫性评估。
+- 缺算力匹配、隐藏留出集和多代连续运行的联合验证，现有增益属新能力、状态累积、脚手架优化还是更多算力投入未明。
+- 公开基准与模拟闭环可能低估未公开前沿系统的真实研究闭环能力，独立审计数据会改变v2结论。
+- “有意义人类监督”、自主RSI边界和算力门槛尚无操作性定义，具体触发阈值、观察周期与立法提前量无材料支持。
+- 超进化等公司自报及ASGM数字缺独立复现；窗口内亦无新的AI自我复制实验，相关子题不能据此判定。</p>
+<h3 id="_8">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：政策倡议与2028年加速情景正在升温，但直接测量仍显示增益衰减、泛化缺口和极低研究闭环通过率，紧迫性与实证成熟度之间存在冲突。</li>
+<li><strong>需要</strong>：需要一套能区分有限工程改进与完整自主RSI的可观测标准，并判断预防性治理应准备到什么程度、何时触发实质限制。</li>
+<li><strong>方案</strong>：以v2的实证结论为当前基线，同时吸收v1的触发式治理准备和v3的工程层监测：先定义自修改范围、人类批准门、算力硬上限、审计日志与叫停条件，受监督且可审计的有限改进以报告监测为主，跨越预登记门槛后再施加实质限制。</li>
+<li><strong>预演</strong>：若多代算力匹配评估继续显示增益衰减且闭环通过率低位运行，则维持监测与框架准备；若独立评估显示增益不衰减、隐藏输入泛化成立且闭环成功率可复现上升，或系统跨越无批准自修改与算力扩张门槛，则启动更强限制。</li>
+<li><strong>行动</strong>：
+   - 由独立评估方开展算力匹配、隐藏留出集、多代连续运行的RSI评估，并公开逐代增益、成本、倒退与奖励作弊记录 <a href="https://arxiv.org/abs/2612.12838">s3</a> <a href="https://arxiv.org/abs/2612.14864">s4</a> <a href="https://arxiv.org/abs/2612.17333">s5</a> <a href="https://arxiv.org/abs/2612.12330">s6</a> <a href="https://arxiv.org/abs/2612.16328">s7</a> <a href="https://chenhuiyu.github.io/blog/recursive-self-improvement-zh/">s9</a> <a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf">s2</a>
+     时间：未来6个月内完成首轮，之后每季度复测；指标：逐代净增益、隐藏与可见输入差距、研究闭环专家门槛通过率、单位成本收益；基线：c3最高分48.7/100且隐藏输入普遍更低，c4增益逐轮缩小，c5最佳pass@1为3.4%。
+     停止/成功条件：若连续多代净增益不衰减且隐藏泛化与闭环通过率同步可复现改善，则升级治理触发评估；若仍衰减或预测区间含负收益，则维持当前判断；阈值来源：分析者建议的判定结构；具体数值阈值材料未给，须在评估前预登记。
+   - 由政策制定者与技术审计方共同发布自主RSI触发式治理定义草案，明确自修改范围、人类批准门、算力硬上限、审计日志和叫停条件 <a href="https://aifrontierpost.com/articles/microsoft-ai-safety-law-congress-halt-model-releases/">s1</a> <a href="https://arxiv.org/abs/2612.12838">s3</a> <a href="https://arxiv.org/abs/2612.14864">s4</a> <a href="https://arxiv.org/abs/2612.17333">s5</a> <a href="https://arxiv.org/abs/2612.12330">s6</a> <a href="https://arxiv.org/abs/2612.16328">s7</a> <a href="https://chenhuiyu.github.io/blog/recursive-self-improvement-zh/">s9</a>
+     时间：2027年上半年立法讨论前；指标：定义是否可观测、可审计，并能区分受监督有限改进与无批准的后继模型训练流程修改；基线：c1仅有倡议、无已提交法案，监督与算力门槛定义缺失。
+     停止/成功条件：若定义无法审计或会把受监督有限改进一并禁止，则不进入实质限制；若定义可执行且触发条件明确，则保留为预防性框架；阈值来源：分析者建议；具体算力数值材料未给，不得凭空设定。
+   - 由独立研究团队复现Seed Agent、HarnessWeaver与ASGM类结构重写结果，加入算力匹配、保留全部提案和无自我筛选等对照 <a href="https://arxiv.org/abs/2612.12330">s6</a> <a href="https://arxiv.org/abs/2612.16328">s7</a> <a href="https://dujh22.github.io/LLMDailyDigestWeb/updates/2026-12-09/">s10</a> <a href="https://arxiv.org/abs/2612.12838">s3</a> <a href="https://arxiv.org/abs/2612.14864">s4</a> <a href="https://arxiv.org/abs/2612.17333">s5</a> <a href="https://chenhuiyu.github.io/blog/recursive-self-improvement-zh/">s9</a>
+     时间：未来6个月内；指标：留出集净提升、成本回收、多代保持率及机制消融结果；基线：c6报告中位数提升+32%至+431%但未赚回成本，c7成功率由31.5%升至56.8%，c9自报最高提升65.4%。
+     停止/成功条件：若对照后净增益消失或不能跨代保持，则维持工程优化定性；若净增益稳定且机制可归因，则上调有限RSI证据等级；阈值来源：分析者建议；材料未给统一复现阈值，须预登记。</li>
+</ol>
+<h3 id="_9">证据账本</h3>
+<ul>
+<li><strong>c1 / source_statement / preliminary</strong>：微软2026-12-08倡议国会2027年上半年通过AI安全法，限制无有意义人类监督、无限算力的自主RSI，并赋予政府叫停危险前沿模型发布的权力；尚无已提交法案。 <a href="https://aifrontierpost.com/articles/microsoft-ai-safety-law-congress-halt-model-releases/">s1</a></li>
+<li><strong>c2 / forecast / preliminary</strong>：Anthropic Institute模型估计：若不主动放缓，AECI（当前约186）在69%情景下于2028年底超过300；作者同时强调数字不确定、模型可能多方面出错。 <a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf">s2</a></li>
+<li><strong>c3 / fact / supported</strong>：RSI-Exam 1.0中19个模型-脚手架系统最高分仅48.7/100，且所有系统隐藏输入得分均低于可见输入，存在泛化缺口。 <a href="https://arxiv.org/abs/2612.12838">s3</a></li>
+<li><strong>c4 / fact / supported</strong>：LLM递归自我改进元分析（55项研究720条序列）显示多轮增益逐轮缩小、平均轨迹无加速、所有预测区间包含负收益，且少有算力匹配对照。 <a href="https://arxiv.org/abs/2612.14864">s4</a></li>
+<li><strong>c5 / fact / supported</strong>：Mini-Frontier-Lab中8个前沿模型最佳专家门槛pass@1仅3.4%，作者称当前能力与完整RSI仍有明显差距。 <a href="https://arxiv.org/abs/2612.17333">s5</a></li>
+<li><strong>c6 / fact / supported</strong>：Seed Agent的持久智能体在七个领域留出集上中位数提升+32%至+431%，但验收测试未赚回成本，作者撤回“测试驱动增长”主张。 <a href="https://arxiv.org/abs/2612.12330">s6</a></li>
+<li><strong>c7 / fact / supported</strong>：HarnessWeaver以脚手架组合与模型路由在不训练参数下报告首次遭遇成功率由31.5%升至56.8%。 <a href="https://arxiv.org/abs/2612.16328">s7</a></li>
+<li><strong>c8 / source_statement / unverified</strong>：超进化自报以1400多GPU小时自主研发Samara-4B、深度检索推理成本降低93.4%，并开源RSI-Compass；无独立复现。 <a href="https://m.x-techcon.com/article/217557.html">s8</a></li>
+<li><strong>c9 / source_statement / preliminary</strong>：PESCO-RSI以不可修改验收内核防多代自修改倒退与奖励作弊，ASGM自报重写多智能体结构最高提升65.4%；递归运行研究循环不等于递归自我改进。 <a href="https://dujh22.github.io/LLMDailyDigestWeb/updates/2026-12-09/">s10</a></li>
+<li><strong>c10 / inference / preliminary</strong>：截至2026年12月，自动化研究与有限范围Agent自我改进已有实验证据，但持续、通用、完全自主的递归能力增长仍未得到充分验证。 <a href="https://arxiv.org/abs/2612.12838">s3</a> <a href="https://arxiv.org/abs/2612.14864">s4</a> <a href="https://arxiv.org/abs/2612.17333">s5</a> <a href="https://arxiv.org/abs/2612.12330">s6</a> <a href="https://arxiv.org/abs/2612.16328">s7</a> <a href="https://chenhuiyu.github.io/blog/recursive-self-improvement-zh/">s9</a></li>
+<li><strong>c11 / inference / conflicting</strong>：窗口内证据对“RSI已进入加速拐点”呈冲突状态：情景模型给出2028年大幅跃升的可能，而直接测量显示增益不加速、闭环任务通过率低、泛化缺口明显。 <a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf">s2</a> <a href="https://arxiv.org/abs/2612.12838">s3</a> <a href="https://arxiv.org/abs/2612.14864">s4</a> <a href="https://arxiv.org/abs/2612.17333">s5</a></li>
+</ul>
+<p><strong>s1</strong> <a href="https://aifrontierpost.com/articles/microsoft-ai-safety-law-congress-halt-model-releases/">Microsoft AI safety law: Congress halt model releases（引微软官方博客《AI safety can't wait》）</a> · AI Frontier Post
+- 发布：2026-12-08；事件：2026-12-08；查阅：2026-12-14。
+- 来源族：secondary_media；读取：secondary；定位：微软2026-12-08官方博客及白皮书的二手报道。
+- 原文支持：微软要求国会2027年上半年通过AI安全法，提出限制无有意义人类监督、无限算力的自主递归自我改进，并赋予政府叫停危险前沿模型发布的权力；尚无已提交法案。
+- 限制：基于所提供OSINT材料的二手转述，未重新核验微软原文；立法诉求不等于已提交法案或已生效限制。</p>
+<p><strong>s2</strong> <a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf">Recursive Self-Improvement and the Pace of AI Progress（Anthropic Institute Working Paper 2026-04）</a> · Anthropic Institute
+- 发布：2026-12-10；事件：2026-12-10；查阅：2026-12-14。
+- 来源族：research_institute_working_paper；读取：relevant_text；定位：工作论文2026-04，RSI经济模型与AECI情景估计。
+- 原文支持：模型估计若不主动放缓，AECI能力指数（当前约186）在69%情景下于2028年底超过300；作者强调数字不确定、模型可能多方面出错，观点不必然代表Anthropic。
+- 限制：情景模型而非实测；作者自带不确定性声明；基于所提供材料，未重新核验原文全文。</p>
+<p><strong>s3</strong> <a href="https://arxiv.org/abs/2612.12838">RSI-Exam 1.0（arXiv:2612.12838）</a> · arXiv
+- 发布：2026-12-08；事件：2026-12-08；查阅：2026-12-14。
+- 来源族：preprint_benchmark；读取：relevant_text；定位：arXiv:2612.12838，80项可执行研究任务。
+- 原文支持：80项任务（35公开/45私有、隐藏输入验收）中，19个模型-脚手架系统最高分GPT-6.2 Astra+Codex仅48.7/100，所有系统隐藏输入得分均低于可见输入，显示泛化缺口。
+- 限制：预印本基准，任务设计与评分口径决定外推范围；基于所提供材料，未重新核验原文。</p>
+<p><strong>s4</strong> <a href="https://arxiv.org/abs/2612.14864">Recursive Self-Improvement of LLMs: A Meta-Analysis（arXiv:2612.14864）</a> · arXiv
+- 发布：2026-12-09；事件：2026-12-09；查阅：2026-12-14。
+- 来源族：preprint_meta_analysis；读取：relevant_text；定位：arXiv:2612.14864，55项研究720条序列。
+- 原文支持：多轮循环使答对对数优势+0.35，但三轮增量逐轮缩小、平均轨迹无加速、所有预测区间包含负收益，且少有算力匹配对照，增益是否属新能力未明。
+- 限制：元分析受纳入研究异质性与算力匹配对照不足限制；基于所提供材料，未重新核验原文。</p>
+<p><strong>s5</strong> <a href="https://arxiv.org/abs/2612.17333">Mini-Frontier-Lab（arXiv:2612.17333）</a> · arXiv
+- 发布：2026-12-10；事件：2026-12-10；查阅：2026-12-14。
+- 来源族：preprint_benchmark；读取：relevant_text；定位：arXiv:2612.17333，29项长程LLM研发任务。
+- 原文支持：模拟前沿实验室闭环的29项任务中，8个前沿模型最佳达到专家门槛的pass@1仅3.4%，作者称当前能力与完整RSI之间仍有明显差距。
+- 限制：模拟闭环不等于真实实验室全流程；专家门槛与任务选择影响结论；基于所提供材料，未重新核验原文。</p>
+<p><strong>s6</strong> <a href="https://arxiv.org/abs/2612.12330">A Seed Agent That Improves Its Own State（arXiv:2612.12330）</a> · arXiv
+- 发布：2026-12-08；事件：2026-12-08；查阅：2026-12-14。
+- 来源族：preprint_experiment；读取：relevant_text；定位：arXiv:2612.12330，十种子预注册消融。
+- 原文支持：固定学习程序的持久智能体在七个领域留出集上中位数提升+32%至+431%，但验收测试未赚回成本、保留全部提案增长相当，作者撤回“测试驱动增长”主张。
+- 限制：提升幅度跨领域差异大；机制归因被作者自身消融削弱；基于所提供材料，未重新核验原文。</p>
+<p><strong>s7</strong> <a href="https://arxiv.org/abs/2612.16328">HarnessWeaver（arXiv:2612.16328）</a> · arXiv
+- 发布：2026-12-10；事件：2026-12-10；查阅：2026-12-14。
+- 来源族：preprint_experiment；读取：relevant_text；定位：arXiv:2612.16328，任务条件化脚手架组合与模型路由。
+- 原文支持：不训练参数的持续自我改进报告等权宏平均首次遭遇成功率由31.5%升至56.8%。
+- 限制：脚手架/路由层改进不等于模型权重或通用能力的递归增长；预印本，基于所提供材料，未重新核验原文。</p>
+<p><strong>s8</strong> <a href="https://m.x-techcon.com/article/217557.html">超进化智能（Hypervolve）M-RSI范式与RSI-Compass中文报道</a> · 科技区角（m.x-techcon.com）
+- 发布：2026-12-13；事件：2026-12-13；查阅：2026-12-14。
+- 来源族：secondary_media_company_claim；读取：secondary；定位：中文报道，公司自报成果。
+- 原文支持：报道称超进化提出M-RSI范式、发布工业级自进化研究系统并开源RSI-Compass，自报累计1400多GPU小时自主研发40亿参数多模态模型Samara-4B、深度检索推理成本降低93.4%。
+- 限制：公司自报，报道未给出独立复现；关键数字未经第三方验证。</p>
+<p><strong>s9</strong> <a href="https://chenhuiyu.github.io/blog/recursive-self-improvement-zh/">Recursive Self-Improvement综述（中文）</a> · Huiyu Chen博客
+- 发布：2026-12-10；事件：2026-12-10；查阅：2026-12-14。
+- 来源族：secondary_synthesis_blog；读取：secondary；定位：2026-12-10中文综述判断。
+- 原文支持：判断截至2026年12月，自动化研究与有限范围Agent自我改进已有实验证据，但持续、通用、完全自主的递归能力增长仍未得到充分验证；并引Waiting for Gödel指出演化后的editor未稳定产生更好修改。
+- 限制：个人综述的综合判断，非同行评审；所引Waiting for Gödel为窗口外背景材料。</p>
+<p><strong>s10</strong> <a href="https://dujh22.github.io/LLMDailyDigestWeb/updates/2026-12-09/">LLM-DailyDigest大模型研究日报2026-12-09</a> · LLM-DailyDigest
+- 发布：2026-12-09；事件：2026-12-09；查阅：2026-12-14。
+- 来源族：secondary_digest；读取：secondary；定位：2026-12-09日报，PESCO-RSI与ASGM汇总。
+- 原文支持：PESCO-RSI以不可修改验收内核防多代自修改能力倒退与奖励作弊；ASGM让多智能体系统重写角色与协作结构自报最高提升65.4%；日报强调递归运行研究循环不等于递归自我改进。
+- 限制：日报为二手汇总，ASGM数字为自报；未重新核验所汇总原文。</p>
+<p>检索缺口：
+- 窗口内未发现新的AI自我复制实验，自我复制子题无重大新实证。
+- 超进化M-RSI与Samara-4B等公司自报成果缺乏独立复现与第三方审计。
+- 元分析指出少有算力匹配对照，递归增益是否属新能力而非更多算力投入未明。
+- Anthropic Institute的AECI情景模型参数与敏感性未在所提供材料中展开，69%情景的稳健性无法独立评估。
+- 微软立法倡议尚无已提交法案文本，限制对象、监督与算力门槛的操作性定义缺失。
+- 多代自修改下能力倒退与奖励作弊的长期实测数据不足，PESCO-RSI等防护方案仅见二手汇总。
+- Amodei等待期等速度限制讨论主要为窗口外背景（11月30日-12月7日），窗口内延续讨论的原始文本未纳入。</p>
+<p>检索日志：recursive self-improvement AI December 2026（discovery）；AI self-replication self-improvement experiment paper December 2026（discovery）；递归自我改进 AI 2026年12月（discovery）；AI 自我复制 自我提升 安全 2026（discovery）；Microsoft AI Safety Can't Wait recursive self-improvement December 8 2026 law（verification）；Anthropic recursive self-improvement pace AI progress December 10 2026 AECI 300（verification）；"recursive self-improvement" limitations failure no acceleration meta-analysis December 2026（counterevidence）；超进化 Hypervolve M-RSI RSI-Compass 2026年12月 自进化（verification）；Mini-Frontier-Lab agents automate AI research December 10 2026 arxiv（counterevidence）；Dario Amodei Jared Kaplan speed limits recursive self-improvement December 2026 waiting period（verification）；RSI 递归自我改进 局限 反证 无加速 2026年12月9日 元分析（counterevidence）。</p>
+<h2 id="_10">三、智能体能力前沿</h2>
+<p><strong>关键议题</strong>：智能体能力前沿是否正从单次工具调用正确，转向长程可靠性、多智能体证据共享与可审计控制。</p>
+<p>选题依据：窗口内同时出现长程个人智能体、协作任务、多智能体通信、编码智能体与企业部署控制五类证据，可交叉检验能力提升与可靠性短板。</p>
+<p><strong>当前判断</strong>：条件性优选V1可靠性优先论：本窗口证据最支持的判断是，智能体前沿的约束已不主要在单次工具调用或单次答对，而在长程与协作任务的稳定完成率；高后果、长链路、难逆转且缺少人工复核、监控与撤回的部署，不应凭单次成功率获得自主执行资格。V2的证据共享协议与V3的受控编排是重要补充路径，但现有材料尚不足以证明二者已能把稳定完成率提升到可放行水平。 <a href="https://thesuperintelligencenews.com/articles/meta-psival-personal-agents-benchmark-muse-wonder-full-27-6-percent-pass-5-4-percent-reliable-december-11-2026">S1</a> <a href="https://arxiv.org/abs/2612.15271">S3</a> <a href="https://labs.scale.com/leaderboard/cooperation-bench">S4</a> <a href="https://itdaily.com/blogs/innovation/ey-ai-agents-control-wrong-decisions/">S9</a> <a href="https://aifrontierpost.com/articles/meta-psival-personal-agent-benchmark-27-percent/">S2</a> <a href="https://news.chathome.org/news/swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk-OIODCthM?locale=en">S5</a> <a href="https://www.wzjinhao.cn/news/132814">S10</a></p>
+<p>优选：V1；置信度：medium。C3、C4为supported且直接显示单次与稳定完成落差，C1、C9为preliminary二手材料并与之方向一致；但PSIVal封闭无外部复现，EY调研缺抽样与严重度，材料亦无生产故障率、人工介入率、统一成本延迟和可接受阈值，故方向判断中等置信、具体准入线低置信。
+成立条件：适用于高后果、长链路、错误不易逆转、涉及权限或协作节点且控制链不完整的任务；不否定低风险、可逆、只读、有人监督或可重试筛选的用途。若某具体任务与部署配置在代表性独立评测中达到预设的pass^k、严重失败率、人工介入率及监控撤回覆盖标准，应对该配置撤回限制。</p>
+<p>执行方式：宿主工作流子代理独立会话（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。</p>
+<h3 id="_11">观点分歧</h3>
+<p>以下为各立场精炼后的主张、限定与最强反证；完整辩论实录与评分保留在内部阶段数据中，正文不展开。</p>
+<p><strong>观点 V1</strong>（可靠性审慎情景分析者；代表以pass^k和失败后果而非单次成功率评估部署 readiness 的立场。）：可靠性优先论成立于限定范围内：面对高后果、长链路且缺少人工复核的任务，当前智能体尚不宜仅凭单次成功率获得自主执行资格，部署判断应优先看pass^k式的稳定完成率、失败后果及监控撤回能力。
+- 限定：结论仅适用于高后果、长链路、错误不易逆转且缺少人工复核或有效撤回机制的部署；不否定低风险、可逆、有人监督或可多次重试筛选的用途。基于现有材料，方向性置信度中等，对具体行业和任务的适用置信度较低。
+- 最强反证：最强反证是基准任务可能难于或不同于真实工作，且pass@5达51.4%、单次通过率达57.3%，说明重试、候选筛选和人工把关可能显著改善结果；同时PSIVal封闭且无外部复现，EY的99%又混合事件与险情、严重度未知。因此证据不足以断言智能体普遍不可用，只能支持在高后果场景提高准入门槛。 <a href="https://thesuperintelligencenews.com/articles/meta-psival-personal-agents-benchmark-muse-wonder-full-27-6-percent-pass-5-4-percent-reliable-december-11-2026">S1</a> <a href="https://arxiv.org/abs/2612.15271">S3</a> <a href="https://labs.scale.com/leaderboard/cooperation-bench">S4</a> <a href="https://itdaily.com/blogs/innovation/ey-ai-agents-control-wrong-decisions/">S9</a></p>
+<p><strong>观点 V2</strong>（多智能体协议乐观情景分析者；代表把架构与通信协议视为能力乘数、而非只堆模型数量的立场。）：协议增益论成立但范围有限：在证据被分散持有、且任务要求汇集原始事实时，多智能体的关键增益来自受约束的事实与证据共享协议；把智能体简单放进自由辩论或普通留言板，并不能保证获得同等增益。
+- 限定：置信度为中等偏低至中等，适用于证据可被拆分、原始事实可转发、正确答案依赖汇集分散信息的受控任务；对需要价值判断、权限协商、时机选择、隐私取舍或长程主动跟进的开放任务，只能作为待验证的架构假设，不能宣称自由辩论普遍无效，也不能宣称事实转发协议普遍带来同等幅度提升。
+- 最强反证：最强反证是证据基础薄弱且可能被任务设计放大：C5、C6主要来自同一实验的转述与解读，缺少独立复现；HiddenBench式任务天然奖励汇集隐藏事实，95.9%可能主要反映任务与协议高度匹配，而非一般多智能体协作规律。同时C6中即使证据全共享，团队也只答对29题，显示共享并不能消除推理、判断与协调失败；若后续独立复现在开放长程任务中发现普通留言板或自由辩论接近事实转发协议，或协议的成本、延迟与错误传播抵消收益，本主张应显著收窄。 <a href="https://news.chathome.org/news/swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk-OIODCthM?locale=en">S5</a> <a href="https://fervorai.dev/articles/ai-agent-teams-dont-need-more-debate-they-need-different-evidence/">S6</a> <a href="https://thesuperintelligencenews.com/articles/meta-psival-personal-agents-benchmark-muse-wonder-full-27-6-percent-pass-5-4-percent-reliable-december-11-2026">S1</a> <a href="https://aifrontierpost.com/articles/meta-psival-personal-agent-benchmark-27-percent/">S2</a> <a href="https://arxiv.org/abs/2612.15271">S3</a> <a href="https://itdaily.com/blogs/innovation/ey-ai-agents-control-wrong-decisions/">S9</a> <a href="https://www.wzjinhao.cn/news/132814">S10</a></p>
+<p><strong>观点 V3</strong>（企业工程治理情景分析者；代表生产部署中可审计性与权限控制优先于端到端自主的立场。）：企业落地应以状态机、工具权限、监控和撤回机制约束模型选择，编码分数提升不能替代治理闭环。
+- 限定：适用于企业生产部署，尤其涉及写权限、重大决策或难以逆转后果的场景；置信度为中等。对只读、低后果、可轻易撤回的任务，约束强度可相应降低。不能据此断言状态机方案已被证明能降低事件率，也不能把厂商或模型卡分数视为经独立验证的能力。
+- 最强反证：最强反证是：C8显示定向微调可使编码分数大幅上升，模型能力进步本身可能逐步缩小可靠性缺口，而状态机与权限收束可能牺牲灵活性、增加编排成本，且材料未证明其净收益；同时C9中99%包含险情、严重度不明，6%的口径也可能偏严。这一反证削弱的是受控编排的强度与成本收益结论，但不消除当前授权先行、监控与撤回滞后的治理缺口。 <a href="https://freakyjolly.com/zaya1-5-8b-diffusion-guide/">S7</a> <a href="https://huggingface.co/prithivMLmods/SWE-at-Scale-SFT-GGUF">S8</a> <a href="https://itdaily.com/blogs/innovation/ey-ai-agents-control-wrong-decisions/">S9</a> <a href="https://www.wzjinhao.cn/news/132814">S10</a></p>
+<h3 id="_12">少数意见与不确定性</h3>
+<p>少数意见：
+- V2协议增益论：在证据可拆分、原始事实可合法转发、答案依赖汇集分散信息的受控任务中，事实与证据共享协议可能显著优于普通留言板、自由辩论或独立投票（C5、C6）；其适用条件明确，但尚不能外推到开放式长程任务的pass^k提升。
+- V3受控编排论：在写权限、重大决策或难逆转的企业任务中，权限边界、审计、监控与撤回应为默认治理要求，状态机加工具注册表是候选实现（C9、C10）；但尚无对照证据证明其优于更自主的事实共享方案。</p>
+<p>不确定性及改变判断的条件：
+- PSIVal封闭且无公开任务、外部复现与跨厂商同条件结果，5.4%的pass^5能否代表真实长程工作未决；独立复现若显著缩小落差将改变判断。
+- 蜂群实验缺独立复现及向开放式长程工作的外推证据；同成本同延迟同人工介入下事实转发协议对pass^k的影响未决。
+- 受控编排与更自主事实共享方案缺同条件对照的严重事件率、撤回成功率、人工介入率、延迟与总成本数据。
+- EY调研缺抽样框、构成、措辞与事件严重度，99%事件或险情不能换算为严重故障发生率。
+- 材料无统一口径的生产故障率、人工介入率、延迟与总成本，也无跨任务通用的pass^k准入阈值。</p>
+<h3 id="_13">门罗五步</h3>
+<ol>
+<li><strong>关注</strong>：单次成功率明显高估稳定完成能力：PSIVal pass@5为51.4%而pass^5仅5.4%（C1），Cooperation Bench单次57.3%而三次全过38.7%（C4）。</li>
+<li><strong>需要</strong>：部署决策需要以pass^k、失败后果、人工介入与监控撤回能力为核心的准入证据，而非只看单次通过率或编码分数。</li>
+<li><strong>方案</strong>：以V1的可靠性门槛作放行原则，叠加V2的证据共享协议与V3的权限、审计、监控、撤回机制作为候选改进，并以同条件对照验证其净收益。</li>
+<li><strong>预演</strong>：若后续独立复现维持相近落差且协议与编排方案经对照证明能提高pass^k并降低严重失败，智能体可在分级治理下扩围；若不能，高后果长链路任务仍应保留人工复核与撤回控制。</li>
+<li><strong>行动</strong>：
+   - 由部署方在代表性任务集上独立复测候选配置，预先登记准入阈值并报告单次与稳定完成率落差 <a href="https://thesuperintelligencenews.com/articles/meta-psival-personal-agents-benchmark-muse-wonder-full-27-6-percent-pass-5-4-percent-reliable-december-11-2026">S1</a> <a href="https://arxiv.org/abs/2612.15271">S3</a> <a href="https://labs.scale.com/leaderboard/cooperation-bench">S4</a>
+     时间：下一次采购或上线评审前完成一轮复测；指标：pass^3或pass^5、严重失败率、人工介入率、监控与撤回覆盖率；基线：以同模型同任务的单次通过率、普通留言板或独立投票方案及未受控部署为对照。
+     停止/成功条件：达到预先登记的任务级风险容忍线才考虑放行；未达到或严重失败不可拦截则维持人工复核；阈值来源：分析者建议的决策规则；具体数值须由任务后果与组织风险容忍度预先设定，现有证据未给出统一阈值。
+   - 由评测方在开放式长程任务中同总成本、同延迟、同人工介入条件下对照事实转发协议与对照方案，并做独立复现 <a href="https://news.chathome.org/news/swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk-OIODCthM?locale=en">S5</a> <a href="https://fervorai.dev/articles/ai-agent-teams-dont-need-more-debate-they-need-different-evidence/">S6</a> <a href="https://thesuperintelligencenews.com/articles/meta-psival-personal-agents-benchmark-muse-wonder-full-27-6-percent-pass-5-4-percent-reliable-december-11-2026">S1</a> <a href="https://aifrontierpost.com/articles/meta-psival-personal-agent-benchmark-27-percent/">S2</a> <a href="https://arxiv.org/abs/2612.15271">S3</a> <a href="https://itdaily.com/blogs/innovation/ey-ai-agents-control-wrong-decisions/">S9</a> <a href="https://www.wzjinhao.cn/news/132814">S10</a>
+     时间：未来一个评测周期内；指标：pass^k、答对率、错误传播率、权限与隐私违规率、延迟、总成本、人工介入率；基线：等token预算下的普通留言板、自由辩论与独立投票。
+     停止/成功条件：若事实转发协议未显著提高pass^k或收益被成本与风险抵消，则将其限定为受控事实汇集任务的局部结论；阈值来源：分析者建议；显著性与非劣界限须在实验前预登记，现有证据未给出。
+   - 由企业工程团队在相同模型、任务、工具、权限和预算下配对对照状态机受控编排与更自主方案 <a href="https://itdaily.com/blogs/innovation/ey-ai-agents-control-wrong-decisions/">S9</a> <a href="https://www.wzjinhao.cn/news/132814">S10</a>
+     时间：生产试点扩围前；指标：pass^k、严重事件率、未授权或不可逆动作率、错误发现时间、撤回成功率与耗时、审计完整率、p95延迟、每成功任务总成本；基线：更自主的原始事实共享方案及无状态机约束的同模型部署。
+     停止/成功条件：若受控编排在安全性与撤回上不优于对照或成本延迟超预设非劣界限，则降格为可选工程偏好；高后果任务可要求未授权不可逆动作为零；阈值来源：分析者建议的治理示例；零容忍与非劣界限属组织治理选择，非现有证据推出的事实。</li>
+</ol>
+<h3 id="_14">证据账本</h3>
+<ul>
+<li><strong>C1 / source_statement / preliminary</strong>：PSIVal的37个长程场景中，最强模型平均通过率27.6%、pass@5为51.4%，但五次全过的pass^5仅5.4%，单次运行成本约23美元。 <a href="https://thesuperintelligencenews.com/articles/meta-psival-personal-agents-benchmark-muse-wonder-full-27-6-percent-pass-5-4-percent-reliable-december-11-2026">S1</a></li>
+<li><strong>C2 / source_statement / preliminary</strong>：PSIVal失败主要来自时机、权限、主动跟进和隐私判断；该基准封闭且无外部复现，不能用于跨厂商排名。 <a href="https://aifrontierpost.com/articles/meta-psival-personal-agent-benchmark-27-percent/">S2</a></li>
+<li><strong>C3 / fact / supported</strong>：Cooperation Bench含75个办公任务、11项服务和287个工具，22个模型中最佳者稳定解决38.7%任务，典型失败是不询问、不等待、不通知。 <a href="https://arxiv.org/abs/2612.15271">S3</a> <a href="https://labs.scale.com/leaderboard/cooperation-bench">S4</a></li>
+<li><strong>C4 / fact / supported</strong>：Cooperation Bench中GPT-6.2 Astra单次通过率57.3%而三次全过38.7%，Claude Fable 5.2为36.0%，单次成功与稳定完成之间存在明显落差。 <a href="https://labs.scale.com/leaderboard/cooperation-bench">S4</a></li>
+<li><strong>C5 / source_statement / preliminary</strong>：等token预算的HiddenBench实验中，普通留言板为36.9%，只转发原始事实的协议达95.9%，高出独立pass@n约31个百分点。 <a href="https://news.chathome.org/news/swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk-OIODCthM?locale=en">S5</a></li>
+<li><strong>C6 / source_statement / preliminary</strong>：同一蜂群实验显示，证据分散时通信团队答对22/60而独立投票12/60，证据全共享时团队29题而投票18题。 <a href="https://fervorai.dev/articles/ai-agent-teams-dont-need-more-debate-they-need-different-evidence/">S6</a></li>
+<li><strong>C7 / source_statement / unverified</strong>：ZAYA1.5-8B-Diffusion厂商自报SWE-bench Verified 61.1%、SWE-bench Pro v2 58.3%，但尚无独立测试。 <a href="https://freakyjolly.com/zaya1-5-8b-diffusion-guide/">S7</a></li>
+<li><strong>C8 / source_statement / preliminary</strong>：Qwen3.5-9B SWE-at-Scale SFT模型卡称，2720条多轮修复轨迹微调使SWE-bench Verified Pass@1由43.2%升至57.0%，SWE-bench Pro V2由47.98%升至55.45%。 <a href="https://huggingface.co/prithivMLmods/SWE-at-Scale-SFT-GGUF">S8</a></li>
+<li><strong>C9 / source_statement / preliminary</strong>：EY调研转述称，41%组织允许智能体作出或批准重大决策、99%遇过智能体事件或险情，但仅6%具备对多数智能体的监控、发现错误与撤回能力。 <a href="https://itdaily.com/blogs/innovation/ey-ai-agents-control-wrong-decisions/">S9</a></li>
+<li><strong>C10 / inference / preliminary</strong>：状态机限定合法动作、工具注册表限定权限、模型只选择下一步，代表一种把端到端自主收束为可审计编排的工程路径。 <a href="https://www.wzjinhao.cn/news/132814">S10</a></li>
+<li><strong>C11 / inference / preliminary</strong>：综合本窗口证据，当前瓶颈更像长程判断、协作礼仪、证据共享协议与部署控制，而非单纯事实、算术或单次工具调用。 <a href="https://thesuperintelligencenews.com/articles/meta-psival-personal-agents-benchmark-muse-wonder-full-27-6-percent-pass-5-4-percent-reliable-december-11-2026">S1</a> <a href="https://aifrontierpost.com/articles/meta-psival-personal-agent-benchmark-27-percent/">S2</a> <a href="https://arxiv.org/abs/2612.15271">S3</a> <a href="https://news.chathome.org/news/swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk-OIODCthM?locale=en">S5</a> <a href="https://itdaily.com/blogs/innovation/ey-ai-agents-control-wrong-decisions/">S9</a> <a href="https://www.wzjinhao.cn/news/132814">S10</a></li>
+<li><strong>C12 / forecast / preliminary</strong>：若后续独立复现维持相近落差，智能体评测与采购将更重视pass^k、权限边界、证据协议和可撤回性，而非只看单次通过率。 <a href="https://thesuperintelligencenews.com/articles/meta-psival-personal-agents-benchmark-muse-wonder-full-27-6-percent-pass-5-4-percent-reliable-december-11-2026">S1</a> <a href="https://arxiv.org/abs/2612.15271">S3</a> <a href="https://labs.scale.com/leaderboard/cooperation-bench">S4</a> <a href="https://news.chathome.org/news/swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk-OIODCthM?locale=en">S5</a> <a href="https://itdaily.com/blogs/innovation/ey-ai-agents-control-wrong-decisions/">S9</a></li>
+</ul>
+<p><strong>S1</strong> <a href="https://thesuperintelligencenews.com/articles/meta-psival-personal-agents-benchmark-muse-wonder-full-27-6-percent-pass-5-4-percent-reliable-december-11-2026">Meta PSIVal长程个人智能体评测结果转述</a> · The Superintelligence News转述Meta Superintelligence Labs
+- 发布：2026-12-11；事件：2026-12-11；查阅：2026-12-14。
+- 来源族：benchmark_secondary_report；读取：secondary；定位：OSINT材料key_facts第1条。
+- 原文支持：37个模拟数周至数月场景中，Muse Wonder Full平均通过率27.6%、pass@5为51.4%、pass^5为5.4%，单次运行成本约23美元。
+- 限制：二手转述，未在本账本中重新核验原文；封闭基准，不能据此跨厂商排名。</p>
+<p><strong>S2</strong> <a href="https://aifrontierpost.com/articles/meta-psival-personal-agent-benchmark-27-percent/">PSIVal失败模式与基准局限分析</a> · AI Frontier Post
+- 发布：2026-12-11；事件：2026-12-11；查阅：2026-12-14。
+- 来源族：benchmark_analysis；读取：secondary；定位：OSINT材料key_facts第2条。
+- 原文支持：失败主要源于时机、权限、主动跟进和隐私等判断问题，而非事实或算术；评测为Meta自有封闭基准，无公开排行榜和外部复现。
+- 限制：二手分析，失败分类口径与样本细节未在材料中展开。</p>
+<p><strong>S3</strong> <a href="https://arxiv.org/abs/2612.15271">Cooperation Bench论文摘要</a> · arXiv
+- 发布：2026-12-09；事件：2026-12-09；查阅：2026-12-14。
+- 来源族：academic_preprint；读取：abstract；定位：OSINT材料key_facts第3条。
+- 原文支持：基准含75个办公任务、11项服务和287个工具；22个模型中最佳模型仅稳定解决38.7%任务，失败模式为不询问、不等待、不通知。
+- 限制：仅依据材料所引摘要层信息；预印本结论仍需同行评审与外部复现。</p>
+<p><strong>S4</strong> <a href="https://labs.scale.com/leaderboard/cooperation-bench">Cooperation Bench排行榜</a> · Scale Labs
+- 发布：2026-12-14；事件：2026-12-14；查阅：2026-12-14。
+- 来源族：benchmark_leaderboard；读取：relevant_text；定位：OSINT材料key_facts第4条。
+- 原文支持：GPT-6.2 Astra单次通过率57.3%，三次全过38.7%；Claude Fable 5.2为36.0%。
+- 限制：排行榜口径随版本与运行设置变化；材料未提供置信区间和完整任务级结果。</p>
+<p><strong>S5</strong> <a href="https://news.chathome.org/news/swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk-OIODCthM?locale=en">Hugging Face智能体蜂群等预算通信实验转述</a> · AI News Hub转述Hugging Face
+- 发布：2026-12-11；事件：2026-12-11；查阅：2026-12-14。
+- 来源族：experiment_secondary_report；读取：secondary；定位：OSINT材料key_facts第5条。
+- 原文支持：等token预算下，HiddenBench普通留言板为36.9%，只转发原始事实的协议达95.9%，高出独立pass@n约31个百分点。
+- 限制：二手转述；任务构造、样本规模与外推到开放式工作的有效性未在材料中充分说明。</p>
+<p><strong>S6</strong> <a href="https://fervorai.dev/articles/ai-agent-teams-dont-need-more-debate-they-need-different-evidence/">多智能体收益来自证据共享的实验解读</a> · Fervor AI
+- 发布：2026-12-11；事件：2026-12-11；查阅：2026-12-14。
+- 来源族：experiment_analysis；读取：secondary；定位：OSINT材料key_facts第6条。
+- 原文支持：证据分散时通信团队答对22/60、独立投票12/60；证据全共享时团队29题、投票18题。
+- 限制：二手解读，与S5可能源于同一实验，不能视为独立复现。</p>
+<p><strong>S7</strong> <a href="https://freakyjolly.com/zaya1-5-8b-diffusion-guide/">ZAYA1.5-8B-Diffusion开源编码智能体模型介绍</a> · FreakyJolly
+- 发布：2026-12-10；事件：2026-12-10；查阅：2026-12-14。
+- 来源族：vendor_claim_report；读取：secondary；定位：OSINT材料key_facts第7条。
+- 原文支持：厂商自报SWE-bench Verified 61.1%、SWE-bench Pro v2 58.3%。
+- 限制：尚无独立测试；加速依赖专用运行时，成本与可部署性不能仅由分数推断。</p>
+<p><strong>S8</strong> <a href="https://huggingface.co/prithivMLmods/SWE-at-Scale-SFT-GGUF">Qwen3.5-9B SWE-at-Scale SFT模型卡</a> · Hugging Face模型卡
+- 发布：2026-12-13；事件：2026-12-13；查阅：2026-12-14。
+- 来源族：model_card；读取：relevant_text；定位：OSINT材料key_facts第8条。
+- 原文支持：模型卡称经2720条多轮软件修复轨迹微调后，SWE-bench Verified Pass@1由43.2%升至57.0%，SWE-bench Pro V2由47.98%升至55.45%。
+- 限制：模型卡自报结果，材料未提供独立复现、污染控制与完整评测设置。</p>
+<p><strong>S9</strong> <a href="https://itdaily.com/blogs/innovation/ey-ai-agents-control-wrong-decisions/">EY智能体决策授权与控制能力调研转述</a> · ITdaily转述EY调研
+- 发布：2026-12-11；事件：2026-12-11；查阅：2026-12-14。
+- 来源族：enterprise_survey；读取：secondary；定位：OSINT材料key_facts第9条。
+- 原文支持：1754名高管调研中，41%组织已允许智能体作出或批准重大决策，99%过去一年遇过智能体事件或险情，仅6%能对多数智能体监控、发现错误并撤回。
+- 限制：二手转述；抽样框、行业与地区构成、问题措辞及事件严重度未在材料中展开。</p>
+<p><strong>S10</strong> <a href="https://www.wzjinhao.cn/news/132814">以状态机和工具注册表约束智能体动作的工程实践</a> · 锦皓数字建站
+- 发布：2026-12-13；事件：2026-12-13；查阅：2026-12-14。
+- 来源族：engineering_practice；读取：secondary；定位：OSINT材料key_facts第10条。
+- 原文支持：文章提出以状态机限定合法动作、工具注册表限定权限、模型只做下一步选择，应对多步骤长链路中模型自作主张导致的崩溃。
+- 限制：单一工程实践观点，材料未提供对照实验或生产故障率数据。</p>
+<p>检索缺口：
+- PSIVal为封闭基准，缺少公开任务、外部复现与跨厂商同条件结果。
+- 蜂群实验主要来自同一实验的转述与解读，缺少独立复现及向开放式长程工作的外推证据。
+- ZAYA1.5-8B-Diffusion与Qwen3.5-9B SWE-at-Scale SFT均缺独立评测、污染控制和完整成本数据。
+- EY调研缺少抽样框、地区行业构成、问题措辞和事件严重度分布。
+- 中文材料以工程实践为主，缺少同期权威模型发布或可比基准。
+- 材料未提供统一口径的延迟、总成本、人工介入率和生产环境故障率，难以直接比较各方案。</p>
+<p>检索日志：AI agent long-horizon task benchmark December 2026（discovery）；multi-agent collaboration tool use agent evaluation December 2026（discovery）；大模型智能体 长程任务 工具使用 2026年12月（discovery）；多智能体协作 评测 突破 2026年12月（discovery）；AI agent failure reliability limitation benchmark December 11 2026（counterevidence）；智能体 失败 局限 可靠性 评测 2026年12月11日（counterevidence）；Cooperation Bench agent 38.7% December 2026 arXiv（verification）；agent swarm communication equal budget December 11 2026 HiddenBench（verification）。</p>
+<h2 id="_15">各领域判断汇总</h2>
+<p>以下并列各领域判断，不据同期发生推断跨领域因果。</p>
+<ul>
+<li><strong>自主进化方法</strong>：优选 V2——条件性优选V2：现有证据尚不足以证明自主进化增益会跨代可靠累积或加速。材料覆盖的设置中已出现验证差距扩大、跨代波动、预测区间包含损失及接受测试不驱动增长，因此不能默认多代自进化单调进步；但这也不等于断言其普遍必然不稳定。</li>
+<li><strong>RSI 递归自我改进</strong>：优选 v2——条件性优选v2：截至2026年12月窗口证据，持续、通用、完全自主的完整RSI尚未被直接测量确立，以“加速拐点已临近”为由立即广泛限制自主RSI的实证前提不足；但这不排除预先建立窄口径、触发式、可审计的预防性治理框架。有限范围的工程层自我修改与自动化优化已有报告，其机制归因、成本回收和跨代保持仍未确立。</li>
+<li><strong>智能体能力前沿</strong>：优选 V1——条件性优选V1可靠性优先论：本窗口证据最支持的判断是，智能体前沿的约束已不主要在单次工具调用或单次答对，而在长程与协作任务的稳定完成率；高后果、长链路、难逆转且缺少人工复核、监控与撤回的部署，不应凭单次成功率获得自主执行资格。V2的证据共享协议与V3的受控编排是重要补充路径，但现有材料尚不足以证明二者已能把稳定完成率提升到可放行水平。</li>
+</ul>
+<h2 id="_16">执行审计</h2>
+<p>各角色由宿主工作流子代理在独立会话中执行（首轮隔离）；模型身份以宿主记录为准，未证明跨模型认知独立。
+阶段按证据账本→图尔敏→质询→回应→评议顺序提交，每阶段输出经程序校验（引用完整性、质询路由、打分与优胜者一致性）；阶段内有界修正2次，领域级第二遍重跑1次，仍不通过则如实中止该领域。证据账本日期经确定性归一化（非标准日期转为 ISO 并标注精度/原文，accessed 缺失默认填运行日期），background_reason 缺失时自动补全并打标，不再因此中止领域。
+报告由确定性程序渲染，只呈现已验收的阶段数据；秘书不新增跨领域事实或因果推断。
+源文支持度、代表性及推论有效性由研究者审查；程序通过不等于事实已验证。</p>
+<nav class="bottomnav"><a href="../index.html">← 全部报告</a><a href="#top">回到顶部 ↑</a></nav>
+<script src="../annotate.js" defer></script>
+</body></html>
